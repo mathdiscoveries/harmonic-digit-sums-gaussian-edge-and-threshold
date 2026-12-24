@@ -33,7 +33,7 @@ proposition itself does not record it.
 
 | Written step | Lean | Status |
 |---|---|---|
-| 0.1–0.3 the statement and its reading | `Challenge.lean`; `sources/claims.md` | The nine compared theorems state (a)–(e). |
+| 0.1–0.3 the statement and its reading | `Challenge.lean`; `sources/target.md` | Eight results cover (a)–(e). The ninth, `harmonic_digit_sums_edge`, combines (a), the limit in (b), (c) and (d). The existence of window lengths is in `gaussian_edge`. |
 | 0.2: `Q_p ≤ n < p Q_p`, `1 ≤ m_p ≤ p − 1`, `c_p` an integer prime to `p` | `Qp_le`, `lt_mul_Qp`, `one_le_mp`, `mp_lt`, `cp_mul_Qp`, `coprime_cp` (`Basic`) | proved |
 | 0.2: for `p > √n`, `Q_p = p` and `m_p = ⌊n/p⌋` | `Qp_eq_self`, `mp_eq_div` (`Basic`) | proved |
 | 0.3: the admissible set is invariant under `x ↦ x + 1`, so `K` counts the admissible points of every interval `[a,a+1)` | see the section "Invariance and Remark 5.2" below | proved |
@@ -224,7 +224,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 | (7e) `(log u)^12 ≤ (48/e)^12 u^{1/4}` and the final bound | `lv12_le`, `err_le` (`EdgeCount`) | **replaced:** `(log u)^12 ≤ u^{1/4}` once `(log u)^48 ≤ u`, so `2η + 4/n ≤ (2C + 4) u^{5/4}/√n` for large `n` |
 | (d) | `count_of` (`EdgeCount`), `count` (`Main`) | proved |
 | (7f) the signed sumset is `V_2(n) − H_n` | `signedSumset_eq_of`, `mem_signedSumset_iff` (`EdgeSigned`) | proved |
-| (7f) the transfer of (b), (c), (d) | `signedProportion_eq`, `signed_edge_iff`, `ncard_signedSumset`, `signed_transfer_of` (`EdgeSigned`) | proved |
+| (7f) the transfer of the limit in (b), (c) and (d) at `r = 2` by translation by `−H_n` | `signedProportion_eq`, `signed_edge_iff`, `ncard_signedSumset`, `signed_transfer_of` (`EdgeSigned`) | proved |
 | (e) | `signedSumset_eq`, `signed_transfer` (`Main`) | proved |
 
 ## Section 5. Remarks

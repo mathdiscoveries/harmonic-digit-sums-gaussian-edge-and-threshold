@@ -10,7 +10,7 @@ question is which admissible points are attained, especially near the ends of th
 
 The tests at the primes `p > √n` force a cost: an attained point `x` is at least
 `X = ∑_{√n < p ≤ n} d_p(s_p(x))/p`. Here `s_p(x)` is the residue of `x` tested at `p`, `S_p` is the set
-of residues modulo `p` of the sums `∑_{j ≤ ⌊n/p⌋} a_j/j` with digits `a_j ∈ {0, …, r}`, and `d_p(s)` is
+of residues modulo `p` of the sums `∑_{1 ≤ j ≤ ⌊n/p⌋} a_j/j` with digits `a_j ∈ {0, …, r}`, and `d_p(s)` is
 the least real value of such a sum with residue `s`. With independent residues, the one at `p` uniform
 on `S_p`, `X` has mean `μ`, standard deviation `σ` and largest value `W`. Write `l = log n`, `u = log l` and `E = (u²/2 + u log u)/l`.
 
@@ -38,12 +38,14 @@ cites, are not assumed: they are replaced by proved results (see below).
 
 ## How the proof goes
 
-- *Part I, short covers.* Every residue modulo a large prime `p` is `∑_{b∈B} 1/b` for a set `B` of
-  integers at most `C log p · log log p · (log log log p)^12` with `∑ 1/b ≤ 1/2` (Theorem 2.6). The
-  proof uses random subset sums of inverses of auxiliary primes (a Fourier bound on `ZMod s`), a
-  projection to a rational grid, and an adaptive elimination of the grid denominators, in two rounds.
+- *Part I, short covers.* Theorem 2.6 follows Pengcheng Chen’s method for Theorem 1.3 of
+  [his rational grid paper](https://hexagonmath.org/pdf/2611.01225v1). For every sufficiently
+  large prime `p`, every residue modulo `p` is a sum of inverses of distinct integers
+  `1 ≤ b < p` with `b ≤ C log p · log log p · (log log log p)^12`. Their real reciprocals
+  sum to a number in `[1/4, 1/2]`. The proof uses random subset sums of inverses of auxiliary
+  primes, projection to a rational grid and two iterations of denominator elimination.
 - *Necessity and classes.* An attained point `x` satisfies `X(x) ≤ x`. The admissible points split
-  into classes, one for each residue tuple, and each class is a coset of `rad(L_n)/L_n · ℤ`.
+  into classes, one for each tuple of residues at all primes `p ≤ n`, and each class is a coset of `rad(L_n)/L_n · ℤ`.
 - *Completion (Proposition 4.1).* There is a constant `C > 0` such that for all sufficiently large `n`
   every admissible `x` with `X(x) + η ≤ x ≤ rH_n/2`, where `η = C u (log u)^12/√n`, lies in `V_r(n)`.
   The proof removes the large primes, fills greedily from the unused denominators, treats the powers
@@ -58,7 +60,7 @@ cites, are not assumed: they are replaced by proved results (see below).
 ## Departures from the written proof
 
 - The prime number theorem is not used. Chebyshev's bounds from Mathlib give the prime counts, and a
-  Mertens estimate `|∑_{p ≤ N} log p / p − log N| ≤ 21` is proved from them.
+  Mertens estimate `|∑_{p ≤ N} log p / p − log N| ≤ 21` for integers `N ≥ 1` is proved from them.
 - The Lindeberg–Feller theorem is not used. The package proves the central limit theorem for bounded,
   uniformly small, centred summands on a finite product, through characteristic functions and Lévy's
   continuity theorem from Mathlib.
@@ -73,8 +75,13 @@ lake build
 lake env lean Erdos317RecoverF4404376C/Verify.lean
 ```
 
-`Erdos317RecoverF4404376C/Sanity.lean` has witnesses for every hypothesis and a positive and a negative
-test for every definition.
+`Erdos317RecoverF4404376C/Sanity.lean` gives examples for the outer parameters, including
+`r ≥ 1` and, for `threshold`, `c > 0`. The first part of `gaussian_edge` proves that
+suitable window lengths exist. The limit applies to every sequence of intervals satisfying
+the stated conditions, including after translation in `signed_transfer`.
+
+The positive and negative tests of definitions in `Sanity.lean` are local checks.
+The comparator lists nine theorems and no separate definitions.
 
 ## Prior Work and Antecedents
 
@@ -87,11 +94,11 @@ test for every definition.
 - **P. Chen (2026)**, [Prime-power capacity, optimal approximation and critical height obstructions for Egyptian fractions](https://hexagonmath.org/pdf/2611.01293v1). Theorem 1.1. Prime-square correction for integer extrema.
 - **P. Chen and M. Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir.
 - **P. Chen (2026)**, [Arithmetic concentration and random matrix structure of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01300v2). Theorem 4.1. Gaussian projections conditional on modular labels.
-- **Pengcheng Chen (2026)**, *"Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"* (`https://hexagonmath.org/pdf/2611.01225v1`) — The case r = 1 at integer points near the upper edge, and the short cover of residues modulo a prime that the proof reproves.
+- **Pengcheng Chen (2026)**, *"Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"* (`https://hexagonmath.org/pdf/2611.01225v1`) — The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background.
 - **Ark Deliev and AI systems**, *"A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"* (`https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with`) — For r = 1, local admissibility decides membership away from the ends, with an unspecified constant at distance of order u²/l.
 - **Ark Deliev and AI systems**, *"A density-one lower bound for signed sums of reciprocals in Erdős problem 317"* (`https://isitsolved.com/journal/2612.00600`) — Signed sums near the centre of the range; the present results concern the ends.
-- *"Counting Egyptian fractions (arxiv:1906.11986)"* (`arXiv:1906.11986`) — Background prior-work reference surfaced in litsearch.
-- *"A lower bound for the number of Egyptian fractions (arxiv:2509.10030)"* (`arXiv:2509.10030`) — Background prior-work reference surfaced in litsearch.
-- *"On the denominators of signed harmonic sums (arxiv:2610.26622)"* (`arXiv:2610.26622`) — Background prior-work reference surfaced in litsearch.
+- **S. Bettin, L. Grenié and G. Molteni**, [Counting Egyptian fractions](https://arxiv.org/abs/1906.11986). Theorem 1.2 gives an upper bound for the number of distinct binary sums.
+- **S. Bettin, L. Grenié, G. Molteni and C. Sanna**, [A lower bound for the number of Egyptian fractions](https://arxiv.org/abs/2509.10030). Theorem 1 gives lower bounds for the number of distinct binary sums.
+- **Quan-Hui Yang**, [On the denominators of signed harmonic sums](https://arxiv.org/abs/2610.26622). Theorem 1.1.
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
