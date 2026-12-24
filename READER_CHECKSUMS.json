@@ -94,15 +94,15 @@
     },
     {
       "path": "Erdos317RecoverF4404376C/fidelity.json",
-      "source_sha256": "79b8e88d6d456becb3d05a2455d2ce0a338200354af92044ba9a451dbec931b8",
-      "source_lines": 395,
-      "reader_sha256": "848726f40af8c58080f1b2d12b1b6ed631e59b12abe09c469e973077d6d83c03",
+      "source_sha256": "a8648bf784b92bfed445c50e554d445275eaf985c9c8eadfb0eb4cb6c9458d59",
+      "source_lines": 388,
+      "reader_sha256": "499ae75549dbaec9c39f7fd0268cc8aea365f83b98f5ed5c87fe054a76e6598d",
       "reader_lines": 370,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "Erdos317RecoverF4404376C/receipt.json",
-      "source_sha256": "274f2fa383cdfc0728b6a5845eb453ef21faea5507302636b14a7ef8eefb2a53",
+      "source_sha256": "b7d48839a60bac300c172e9e6c6193c3a6106bad9d2547a231c3fc9723381314",
       "source_lines": 7256,
       "reader_sha256": "81d2b3b9b78cd24505ea486e15919a5f702e8fc5d3c68d6e3c98f346ae28d9ea",
       "reader_lines": 6864,
@@ -110,9 +110,9 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "8ea26c761757c00f6277a5b321dea29601499099ca50b7f566d600cc2e450346",
+      "source_sha256": "a89f8d89deac6a8be0bc10dba6fff7bb6778a4da261386f5a23a552fa485c4c9",
       "source_lines": 102,
-      "reader_sha256": "388ceedbce1227b5130075204a3ce1b4ad6fe3106aa2b1c76fa222fadd99128f",
+      "reader_sha256": "e7f29495b2caa984d9cc81a7834c1ac52d6bb46520c33921fe3fcfc3d3fc2120",
       "reader_lines": 104,
       "summary": "reader checksum note added"
     },

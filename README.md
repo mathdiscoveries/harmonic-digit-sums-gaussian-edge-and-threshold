@@ -45,7 +45,7 @@ cites, are not assumed: they are replaced by proved results (see below).
   sum to a number in `[1/4, 1/2]`. The proof uses random subset sums of inverses of auxiliary
   primes, projection to a rational grid and two iterations of denominator elimination.
 - *Necessity and classes.* An attained point `x` satisfies `X(x) ≤ x`. The admissible points split
-  into classes, one for each tuple of residues at all primes `p ≤ n`, and each class is a coset of `rad(L_n)/L_n · ℤ`.
+  into classes, one for each tuple of residues passing the local tests at all primes `p ≤ n`, and each class is a coset of `rad(L_n)/L_n · ℤ`.
 - *Completion (Proposition 4.1).* There is a constant `C > 0` such that for all sufficiently large `n`
   every admissible `x` with `X(x) + η ≤ x ≤ rH_n/2`, where `η = C u (log u)^12/√n`, lies in `V_r(n)`.
   The proof removes the large primes, fills greedily from the unused denominators, treats the powers
