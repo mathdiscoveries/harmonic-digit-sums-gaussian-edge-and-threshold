@@ -1,0 +1,21 @@
+name = "Erdos317RecoverF4404376C"
+version = "0.1.0"
+defaultTargets = ["Erdos317RecoverF4404376C", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Erdos317RecoverF4404376C"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

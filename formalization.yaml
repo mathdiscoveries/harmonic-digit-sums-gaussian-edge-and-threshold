@@ -1,0 +1,231 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Gaussian edge and sharp coverage for harmonic sums with bounded digits"
+  description: "For fixed r ≥ 1, V_r(n) is the set of sums a_1/1 + ... + a_n/n with digits a_k in {0,...,r}. A point is locally admissible when it passes the necessary congruence test modulo every prime p ≤ n. With l = log n, u = log l and E = (u²/2 + u log u)/l, the mean μ and maximum W of the forced prime cost are (r/2)E and rE up to O_r(u log log u/l), and its spread is σ = n^(-1/2) u^(3/2+o(1)). With L_n=lcm(1,...,n), for fixed real z and windows centred at μ+zσ with lengths h where h/σ→0 and hL_n/rad(L_n)→∞, the proportion of their admissible points lying in V_r(n) tends to Φ(z). For fixed real c>0, every admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n exactly when c>r/2. Also |V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n). The case r = 2 covers signed harmonic sums. Lean proves 9 of 9 compared statements without external hypotheses. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.PR"]
+  msc2020: ["11B75", "11D68", "11N37", "60F05"]
+
+sources:
+  - title: "A Gaussian edge and sharp coverage for harmonic sums with bounded digits"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
+    type: paper
+    location: "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page with the statement and its written proof. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"
+    authors:
+      - "Pengcheng Chen"
+    id: "https://hexagonmath.org/abs/2611.01225v1"
+    type: paper
+    location: "Hexagon 2611.01225v1 (2026), Theorem 1.1, Theorem 1.3, Proposition 6.2"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "The case r = 1 at integer points near the upper edge, and the short cover of residues modulo a prime that the proof reproves."
+  - title: "A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"
+    authors:
+      - "Ark Deliev"
+    id: "https://isitsolved.com/files/d353af4b5c2cc2e6d8454ff3bc5aa7fdfab02d73b0a076674c9e30c32d1710c5/iis-2612-00597.pdf"
+    type: paper
+    location: "Is it solved? 2612.00596v2 (2026), Theorems 1–3 and pp. 4–5"
+    relationship: background
+    author_endorsement: n/a
+    note: "The byline also credits work by AI systems. For r = 1, local admissibility decides membership away from the ends, with an unspecified constant at distance of order u²/l."
+  - title: "A density-one lower bound for signed sums of reciprocals in Erdős problem 317"
+    authors:
+      - "Ark Deliev"
+    id: "https://isitsolved.com/files/bcf275d927a2124c6f727ffb565b4b9abe81a5aa6d8b846d6f9a3d72c75430c3/iis-2612-00600.pdf"
+    type: paper
+    location: "Is it solved? 2612.00600 (2026), Theorem 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "The byline also credits work by AI systems. Signed sums near the centre of the range; the present results concern the ends."
+  - title: "Counting Egyptian fractions (arxiv:1906.11986)"
+    id: "arXiv:1906.11986"
+    type: paper
+    location: "https://arxiv.org/abs/1906.11986"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A lower bound for the number of Egyptian fractions (arxiv:2509.10030)"
+    id: "arXiv:2509.10030"
+    type: paper
+    location: "https://arxiv.org/abs/2509.10030"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the denominators of signed harmonic sums (arxiv:2610.26622)"
+    authors: ["Quan-Hui Yang"]
+    id: "arXiv:2610.26622"
+    type: paper
+    location: "https://arxiv.org/abs/2610.26622 (2026), Theorem 1.1"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+
+  - title: The number of distinct subsums of $\sum_{i=1}^N 1/i$
+    authors:
+    - M. N. Bleicher
+    - P. Erdős
+    id: https://doi.org/10.1090/S0025-5718-1975-0366795-4
+    type: paper
+    location: Math. Comp. 29 (1975), 29–42, Abstract
+    relationship: background
+    author_endorsement: not-contacted
+    note: Lower bounds for distinct binary sums.
+  - title: Distinct reciprocal subset sums
+    authors:
+    - S. D. Kominers
+    - J. Neu
+    id: https://github.com/joachimneu/distinct-reciprocal-subset-sums
+    type: other
+    location: Erdos320, software (2026), LargePrimeDecomposition.lean and CollisionLower.lean
+    relationship: background
+    author_endorsement: not-contacted
+    note: Binary decomposition and congruence collisions.
+  - title: On some questions of Erdős and Graham about Egyptian fractions
+    authors:
+    - E. S. Croot III
+    id: https://doi.org/10.1112/S0025579300007828
+    type: paper
+    location: Mathematika 46 (1999), 359–372, Main Theorem
+    relationship: background
+    author_endorsement: not-contacted
+    note: Initial run of attainable integers.
+  - title: Local capacity and thresholds for simultaneous Egyptian fraction packings
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01130v1
+    type: paper
+    location: Hexagon 2611.01130v1 (2026), Theorem 1
+    relationship: background
+    author_endorsement: not-contacted
+    note: Simultaneous rational targets.
+  - title: Rényi entropies of reciprocal subset sums
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01227v1
+    type: paper
+    location: Hexagon 2611.01227v1 (2026), Theorem 1.3 and Section 6
+    relationship: background
+    author_endorsement: not-contacted
+    note: Exceptional primes for injectivity.
+  - title: Recursive entropy and optimal modular coverage of harmonic subset sums
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01291v1
+    type: paper
+    location: Hexagon 2611.01291v1 (2026), Theorem 1.6
+    relationship: background
+    author_endorsement: not-contacted
+    note: Cost for prescribed residues.
+  - title: Prime-power capacity, optimal approximation and critical height obstructions for Egyptian fractions
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01293v1
+    type: paper
+    location: Hexagon 2611.01293v1 (2026), Theorem 1.1
+    relationship: background
+    author_endorsement: not-contacted
+    note: Prime-square correction for integer extrema.
+  - title: Robust multivariate local limit theorems for reciprocal subset sums
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01295v1
+    type: paper
+    location: Hexagon 2611.01295v1 (2026), Theorem 1.1
+    relationship: background
+    author_endorsement: not-contacted
+    note: The repository lists P. Chen. The linked paper is by Pengcheng Chen and Meihong Ai. It concerns independent labels with a protected reservoir.
+  - title: Arithmetic concentration and random matrix structure of reciprocal subset sums
+    authors:
+    - P. Chen
+    id: https://hexagonmath.org/abs/2611.01300v2
+    type: paper
+    location: Hexagon 2611.01300v2 (2026), Theorem 4.1
+    relationship: background
+    author_endorsement: not-contacted
+    note: Gaussian projections conditional on modular labels.
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "Erdos317RecoverF4404376C"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "Erdos317RecoverF4404376C/Verify.lean"
+  sanity_file: "Erdos317RecoverF4404376C/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 9
+  exact_claims: 9
+  total_claims: 9
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - id: "https://github.com/joachimneu/distinct-reciprocal-subset-sums"
+    relationship: independent
+    note: "Kominers and Neu study growth of the binary image. This library treats the fraction of admissible points attained in a shrinking interval for each fixed digit bound. It imports no code from that project."
+
+status:
+  scope: "All 9 compared statements, without an external hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      prompting_notes: "The statements and the proofs were written from the source statement and its written proof."
+  spend_usd: "not tracked"
+  notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "The statements are those of the source. The independent uniform residues U_p are modelled by the uniform probability on the finite set of residue tuples. An interval of length h_n centred at a is any set between the open and the closed interval with end points a ∓ h_n/2. The proof differs from the written one in several steps, listed in lean-proof.md: the prime number theorem is replaced by Chebyshev's bounds and a proved Mertens estimate, the Lindeberg–Feller theorem by a proved central limit theorem for bounded summands on a finite product, and several constants are larger."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "Erdos317RecoverF4404376C"
+  theorems:
+    - name: "mu_asymptotic"
+      informal: "(a) For every r ≥ 1, μ = (r/2)E + O_r(u log log u/l)."
+    - name: "W_asymptotic"
+      informal: "(a) For every r ≥ 1, W = rE + O_r(u log log u/l)."
+    - name: "sigma_asymptotic"
+      informal: "(a) For every r ≥ 1, σ = n^(-1/2) u^(3/2+ε_n) for all large n, with ε_n → 0."
+    - name: "gaussian_edge"
+      informal: "(b) Window lengths h_n with h_n/σ → 0 and h_n L_n/rad(L_n) → ∞ exist, and for every real z and every interval I_n of length h_n centred at μ + zσ, the proportion of locally admissible points of I_n that lie in V_r(n) tends to Φ(z)."
+    - name: "threshold"
+      informal: "(c) For every c > 0, every locally admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n if and only if c > r/2."
+    - name: "count"
+      informal: "(d) |V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n), where K is the number of locally admissible points of [0,1)."
+    - name: "signedSumset_eq"
+      informal: "(e) The signed harmonic sumset {∑ ε_k/k : ε_k ∈ {−1,0,1}} equals V_2(n) − H_n."
+    - name: "signed_transfer"
+      informal: "(e) The limit in (b), the threshold in (c) and the count in (d) for r = 2 transfer to the signed sums by translation by −H_n."
+    - name: "harmonic_digit_sums_edge"
+      informal: "For fixed r ≥ 1, the conjunction of (a), the limit in (b), (c) and (d). Window existence is in gaussian_edge."

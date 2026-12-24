@@ -1,0 +1,144 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": "Erdos317RecoverF4404376C/CoverFinal.lean",
+      "source_sha256": "2e9014a2356d50a15bb07140533f145d0e402760489ab1314e47a8d22c4d122d",
+      "source_lines": 372,
+      "reader_sha256": "2e9014a2356d50a15bb07140533f145d0e402760489ab1314e47a8d22c4d122d",
+      "reader_lines": 372,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b9c463f1d58808d05e66138e4f91d40d71e2be5f111339f32b5b71f7311186cd",
+      "dossier_code_sha256": "bb824efbef3cef7514eb09834b42cab49aed6c2e650ba7369502fb8ae3b03164",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          163,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          274,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Erdos317RecoverF4404376C/fidelity-packet-record.json",
+      "source_sha256": "cbf79b0af6aed263522015400fdfb6d05301442e251fca60e80b5cd3a2f88513",
+      "source_lines": 344,
+      "reader_sha256": "368585167cbb9277aa8070ddf5767f8ac59700084c89a30cad0d267a0996e8ae",
+      "reader_lines": 339,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Erdos317RecoverF4404376C/fidelity.json",
+      "source_sha256": "79b8e88d6d456becb3d05a2455d2ce0a338200354af92044ba9a451dbec931b8",
+      "source_lines": 395,
+      "reader_sha256": "234eb12f1d4f840806575889d8beec31303c70d382aef9d8fff7461d5692b8da",
+      "reader_lines": 370,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "Erdos317RecoverF4404376C/receipt.json",
+      "source_sha256": "274f2fa383cdfc0728b6a5845eb453ef21faea5507302636b14a7ef8eefb2a53",
+      "source_lines": 7256,
+      "reader_sha256": "81d2b3b9b78cd24505ea486e15919a5f702e8fc5d3c68d6e3c98f346ae28d9ea",
+      "reader_lines": 6864,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "0e62c81f5a6990520a1b1d744adc4a04ac34360d448750d007fbd40fcbc535fd",
+      "source_lines": 95,
+      "reader_sha256": "4c9ac846ef1931a78e0884be3d3ec90f9cf789eddd1b08daa9c4f9f42c4ef960",
+      "reader_lines": 97,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "b2ce4e7b049fdb219f9e6b369e5a9481c35e53aa18c2547dc8cb4d323d7c7df6",
+      "source_lines": 231,
+      "reader_sha256": "fc9a92467cae47c69457e121311f329c09457d281dde3449b6966ec4a6cbaf01",
+      "reader_lines": 231,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "7bda065b5f1117cbbe7fde424b0e96f4a7559c3d3e1aae9ceceb50494131caf5",
+      "source_lines": 218,
+      "reader_sha256": "1b83b18510fbcd50ced17232fbb674fcf113eee4b1e7c571f4cbfb78e231c0da",
+      "reader_lines": 220,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "939d4d7a21b326ed461562a15c3e21a2e644292956daf7d115adb2b7f67f2b36",
+      "source_lines": 1107,
+      "reader_sha256": "2579935da6430539d1a490f9306349c6c1c63e0d32b86ac1a326d5c7e99978e3",
+      "reader_lines": 1109,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

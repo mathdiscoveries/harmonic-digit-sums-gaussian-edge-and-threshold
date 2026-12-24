@@ -1,0 +1,370 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "4a525a7fdece71507a2f002a46e6cb85ed1183bdf6a66929b6c4cd7a0028d741",
+  "scope": {
+    "axiom_reports": 594,
+    "specification_definitions": 25,
+    "compared_theorems": 9,
+    "supporting": 585,
+    "note": "Verify.lean lists 594 distinct axiom queries for 9 compared theorems and 585 supporting theorems, including 77 sanity checks. Separately the comparator checks 25 definition entries. The packet lists 24 explicit definitions and the trusted Defs surface also contains E._proof_1. Definitions and generated helpers are not all individually queried. The ninth theorem groups earlier results and adds no claim."
+  },
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "μ=(r/2)E+O_r(u log log u/l)",
+      "lean_theorem": "Erdos317RecoverF4404376C.mu_asymptotic",
+      "lean_statement_sha256": "c4d4f4607be04af196239cce34be98ceca89a71bcd249bfb24c313778459f320",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.mu_asymptotic_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For each fixed positive natural r the error is the real difference from (r/2)E, bounded at infinity on exactly the stated iterated logarithm scale."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "W=rE+O_r(u log log u/l)",
+      "lean_theorem": "Erdos317RecoverF4404376C.W_asymptotic",
+      "lean_statement_sha256": "dd2ba76335f5d02ecf96bf7ee0be2db8c4179b12958740e10d657a5ad862f4ca",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.W_asymptotic_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "W is the attained maximum of X on the nonempty finite product. The coefficient is r and the same real error scale applies."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "σ=n^(-1/2)u^(3/2+o(1))",
+      "lean_theorem": "Erdos317RecoverF4404376C.sigma_asymptotic",
+      "lean_statement_sha256": "9adab38e1a01e03784bc3a400648c5432f5dd3b854f1c34f9986174821d5b455",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.sigma_asymptotic_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The exponent correction is a real sequence tending to zero. The identity holds eventually with real powers and implies eventual positivity."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "For every real z and every sequence of intervals I_n\ncentered at μ+zσ with lengths h_n satisfying h_n/σ→0 and h_n L_n/rad(L_n)→∞, the\nproportion of locally admissible points in I_n belonging to V_r(n) tends to Φ(z)",
+      "lean_theorem": "Erdos317RecoverF4404376C.gaussian_edge",
+      "lean_statement_sha256": "edd8ddfd346d1b09f7d4c2ce5b87392e7e85b22c40fd0eb58b4d21d8de02e05d",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.gaussian_edge_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The first conjunct supplies lengths. The second covers every fixed real z, both limits and all endpoint choices around the exact mean plus z times the standard deviation. The ratio counts distinct admissible sites."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "(c) For every c > 0, every locally admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n if and only if c > r/2.",
+      "lean_theorem": "Erdos317RecoverF4404376C.threshold",
+      "lean_statement_sha256": "8801331ff6f0ca40b6fc34ad9c2f04532c68f2e8304625828f2fdc4706eb2374",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.threshold_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "The full eventual coverage assertion for the closed interval is equivalent to the strict comparison for each positive real c. Equality is excluded."
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "(d) |V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n), where K is the number of locally admissible points of [0,1).",
+      "lean_theorem": "Erdos317RecoverF4404376C.count",
+      "lean_statement_sha256": "fd56200b9868deeb5f03bbd895fdb5b6dde5d7a94702f3cdc0e63b007a1ac7a4",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.count_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Distinct values are counted once. K counts admissible points in [0,1). The real ratio differs from rHₙ − 2μ by the stated order with real exponent 5/4."
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": true,
+      "informal_statement": "The signed harmonic sumset is\n{∑_{k≤n}ε_k/k : ε_k∈{−1,0,1}}, which equals V_2(n)−H_n",
+      "lean_theorem": "Erdos317RecoverF4404376C.signedSumset_eq",
+      "lean_statement_sha256": "06636f89eabfc440fc9f4f84fa9ec1f49eb39d45681e85972e3850403476607d",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "For every natural n, shifting digits by one gives exactly the translated image, including the empty sum at zero."
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "All assertions include the signed harmonic sumset by taking\nr=2 and translating by −H_n",
+      "lean_theorem": "Erdos317RecoverF4404376C.signed_transfer",
+      "lean_statement_sha256": "a2c26ec35cf09e6830a9192ed35f14eeb2abf730fe6d2b30c894bcf572f63e1c",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "At r = 2 the signed admission test adds Hₙ. The three conjuncts shift the window and interval, give the strict threshold 1 and retain K in the count. The first three estimates and the existence of widths specialize directly at 2."
+    },
+    {
+      "id": "Combined",
+      "claim_id": "Combined",
+      "is_main": false,
+      "informal_statement": "For fixed r ≥ 1, the conjunction of (a), the limit in (b), (c) and (d). Window existence is in gaussian_edge.",
+      "lean_theorem": "Erdos317RecoverF4404376C.harmonic_digit_sums_edge",
+      "lean_statement_sha256": "234c2d76f12286c5c7b9984871cfbc6ea304458d563de610f38e0eda40d769aa",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "Erdos317RecoverF4404376CSanity.harmonic_digit_sums_edge_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": false,
+      "justification": "The proof combines C1–C3, the limit from (gaussian_edge r hr).2, C5 and C6. Width existence remains in gaussian_edge. All six components already count under C1–C6."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "Erdos317RecoverF4404376C.E",
+      "kind": "division_operator",
+      "justification": "Both quotients are real. The constant 2 is positive and l n is positive eventually by tendsto_l."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.E",
+      "kind": "junk_value_api",
+      "justification": "The argument u n of the inner logarithm tends to infinity by tendsto_u. Early totalized values disappear in the limit."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.K",
+      "kind": "junk_value_api",
+      "justification": "Admissible points of [0,1) are on the finite grid b/L with 0 ≤ b < L. K_eq, Nsmall_pos and card_TF_pos give positive cardinality."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.LocallyAdmissible",
+      "kind": "division_operator",
+      "justification": "lcm_pos_real makes the real quotient legitimate. For every tested prime, coprime_cp and cp_ne_zero_zmod justify the modular inverse."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.Phi",
+      "kind": "division_operator",
+      "justification": "The exponent divides by real 2 and the normalizing inverse is taken at the positive square root of 2π."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.Phi",
+      "kind": "junk_value_api",
+      "justification": "Phi_eq_gaussianReal identifies the half-line integral with standard normal probability. The Gaussian density is integrable and 2π is positive."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.Qp",
+      "kind": "junk_value_api",
+      "justification": "The tests use primes p ≤ n, hence p ≥ 2 and n ≥ p. Qp_le and lt_mul_Qp bracket n by successive powers, giving the intended integer logarithm."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.W",
+      "kind": "junk_value_api",
+      "justification": "Tuples_finite and card_TF_pos give a finite nonempty image. exists_X_eq_W attests that the supremum is attained."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.W_asymptotic",
+      "kind": "division_operator",
+      "justification": "The scale divides in the reals by l n, eventually positive."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.W_asymptotic",
+      "kind": "junk_value_api",
+      "justification": "The arguments u and log u tend to infinity, so both nested real logarithms are on their positive domains eventually."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.W_asymptotic",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction W − rE has type ℝ after casting r. Both signs of the error are retained."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.X",
+      "kind": "division_operator",
+      "justification": "Each summand divides a real minimum by the real cast of a prime in largePrimes, hence by at least 2."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.count",
+      "kind": "division_operator",
+      "justification": "The cardinalities are cast before division. K_eq gives a positive divisor, √n is eventually positive and 5/4 is explicitly real."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.count",
+      "kind": "junk_value_api",
+      "justification": "V_finite excludes an infinite support. K is a finite grid count, and the square root receives a natural cast to a nonnegative real."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.count",
+      "kind": "nat_truncating_sub",
+      "justification": "Both the outer difference and rHₙ − 2μ use real operands. Negative errors are possible."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.cp",
+      "kind": "division_operator",
+      "justification": "Qp_pos and Qp_dvd_lcmUpto make this natural quotient exact. cp_mul_Qp recovers the lcm."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.d",
+      "kind": "junk_value_api",
+      "justification": "dSet_finite, dSet_nonempty and d_mem give an attained minimum for s in S. Only such residues enter X on the tuple product."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.digitResidue",
+      "kind": "division_operator",
+      "justification": "At the prime moduli used in S, every summed j satisfies 1 ≤ j ≤ mp n p < p by mp_lt, so j is a unit. The statement needs no inverse at a composite modulus."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.digitSum",
+      "kind": "division_operator",
+      "justification": "The real quotient uses the cast digit and an index in Icc 1 M. Even when M = 0 no zero denominator is summed."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.gaussian_edge",
+      "kind": "division_operator",
+      "justification": "Gauss.eventually_sigma_pos and primorial_pos justify the scales eventually. Half-widths divide by real 2. Gauss.exists_window constructs h = σ/l."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.gaussian_edge",
+      "kind": "nat_truncating_sub",
+      "justification": "The lower endpoint subtracts a real half-width from the real centre. It may be negative."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.harmonic_digit_sums_edge",
+      "kind": "division_operator",
+      "justification": "The conjunction uses the same real fractions as C1–C6. The logarithmic scale, σ and √n are positive eventually, while primorial and K are positive throughout."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.harmonic_digit_sums_edge",
+      "kind": "junk_value_api",
+      "justification": "eventually_scales puts the logarithms on their intended domains. V_finite and K_eq control the counts, and the real square root has nonnegative input."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.harmonic_digit_sums_edge",
+      "kind": "nat_truncating_sub",
+      "justification": "All error terms, window boundaries and reflected endpoints are real differences with the same casts as the individual theorems."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.l",
+      "kind": "junk_value_api",
+      "justification": "At infinity n is eventually greater than 1, so the natural logarithm is defined and positive. Its totalized value at zero is irrelevant."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mp",
+      "kind": "division_operator",
+      "justification": "The floor is intended. Qp_pos, Qp_le and mp_lt give 1 ≤ ⌊n/Qₚ⌋ < p for each prime p ≤ n."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mu",
+      "kind": "division_operator",
+      "justification": "ncard_Tuples and card_TF_pos give a positive population size cast to ℝ before division."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mu",
+      "kind": "junk_value_api",
+      "justification": "Tuples_finite and finsum_Tuples reduce the sum and cardinality to the finite product, with one tuple even for the empty product."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mu_asymptotic",
+      "kind": "division_operator",
+      "justification": "The coefficient r/2 uses a real cast, preserving odd r. The real error scale divides by the eventually positive l n."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mu_asymptotic",
+      "kind": "junk_value_api",
+      "justification": "tendsto_u and tendsto_lv give eventual positivity of u and log u for the two logarithms."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.mu_asymptotic",
+      "kind": "nat_truncating_sub",
+      "justification": "The mean and the whole leading term are real. Their difference is signed."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.proportion",
+      "kind": "division_operator",
+      "justification": "Both counts are cast to reals. An empty denominator gives the stated zero convention. Gauss.count_window_true gives positivity once hL/rad(L) exceeds 1."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.proportion",
+      "kind": "junk_value_api",
+      "justification": "The interval sandwich bounds the admissible grid and every subset counted in the numerator. count_window gives finiteness."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.sigma",
+      "kind": "division_operator",
+      "justification": "The real mean square divides by the positive full population size given by ncard_Tuples and card_TF_pos."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.sigma",
+      "kind": "junk_value_api",
+      "justification": "Tuples_finite gives finite counts and sums. The average of squared real deviations is nonnegative, as required for the real square root."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.sigma",
+      "kind": "nat_truncating_sub",
+      "justification": "X and mu take real values, so a negative deviation is retained before squaring."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.sigma_asymptotic",
+      "kind": "division_operator",
+      "justification": "Both 1/2 and 3/2 are explicitly real in Challenge and Main. sigma_eq_rpow uses n > 0, u > 1 and σ > 0 eventually."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signedProportion",
+      "kind": "division_operator",
+      "justification": "signedProportion_eq translates both counts to the unsigned ratio at r = 2. That denominator is eventually positive for eligible widths and the empty ratio is zero."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signedProportion",
+      "kind": "junk_value_api",
+      "justification": "Translation by Hₙ preserves finiteness. The signed window counts are of subsets of a bounded translated lattice."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signedSumset",
+      "kind": "division_operator",
+      "justification": "Signed integers are cast to reals before division and indices range from 1 through n. The empty sum uses no division."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signedSumset_eq",
+      "kind": "nat_truncating_sub",
+      "justification": "The image map subtracts the rational harmonic number cast to ℝ from a real sum. Negative signed sums are included."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signed_transfer",
+      "kind": "division_operator",
+      "justification": "At r = 2 the same positive primorial and K apply. σ and √n are positive eventually. The half-widths and exponent 5/4 use real division and l is eventually positive."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signed_transfer",
+      "kind": "junk_value_api",
+      "justification": "ncard_signedSumset identifies a finite translated support. K_eq controls the positive finite denominator. The root has nonnegative argument n."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.signed_transfer",
+      "kind": "nat_truncating_sub",
+      "justification": "The shift by Hₙ, both interval endpoints and both count differences are real, so all negative values survive."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.threshold",
+      "kind": "division_operator",
+      "justification": "The scale divides by l n in ℝ, eventually positive. Casting r before halving preserves the exact boundary for odd r."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.threshold",
+      "kind": "nat_truncating_sub",
+      "justification": "The reflected endpoint subtracts a real cutoff from r times a real harmonic number. There is no truncation at zero."
+    },
+    {
+      "declaration": "Erdos317RecoverF4404376C.u",
+      "kind": "junk_value_api",
+      "justification": "The inner log receives n > 1 eventually and tends to infinity. Thus the outer log also has positive input eventually."
+    }
+  ],
+  "external_hypotheses": [],
+  "open_problems": []
+}

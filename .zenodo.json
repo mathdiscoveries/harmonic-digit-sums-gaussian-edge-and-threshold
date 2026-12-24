@@ -1,0 +1,63 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "A Gaussian edge and sharp coverage for harmonic sums with bounded digits",
+  "description": "For fixed r ≥ 1, V_r(n) is the set of sums a_1/1 + ... + a_n/n with digits a_k in {0,...,r}. A point is locally admissible when it passes the necessary congruence test modulo every prime p ≤ n. With l = log n, u = log l and E = (u²/2 + u log u)/l, the mean μ and maximum W of the forced prime cost are (r/2)E and rE up to O_r(u log log u/l), and its spread is σ = n^(-1/2) u^(3/2+o(1)). With L_n=lcm(1,...,n), for fixed real z and windows centred at μ+zσ with lengths h where h/σ→0 and hL_n/rad(L_n)→∞, the proportion of their admissible points lying in V_r(n) tends to Φ(z). For fixed real c>0, every admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n exactly when c>r/2. Also |V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n). The case r = 2 covers signed harmonic sums. Lean proves 9 of 9 compared statements without external hypotheses. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Egyptian fractions",
+    "harmonic sums",
+    "unit fractions",
+    "central limit theorem",
+    "Erdős problem 317",
+    "math.NT",
+    "math.PR",
+    "MSC 2020: 11B75",
+    "MSC 2020: 11D68",
+    "MSC 2020: 11N37",
+    "MSC 2020: 60F05"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/pdf/2611.01225v1",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://isitsolved.com/journal/2612.00600",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1090/S0025-5718-1975-0366795-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/S0025579300007828",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}
