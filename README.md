@@ -69,6 +69,21 @@ cites, are not assumed: they are replaced by proved results (see below).
 
 ## Building
 
+Use Lean `v4.35.0` from `lean-toolchain`. The Mathlib tag `v4.35.0` in `lakefile.toml`
+resolves in `lake-manifest.json` to `56a005855ea17e0b0958f73ec801ae140b0a1679`.
+
+The declaration names in the list above have the namespace `Erdos317RecoverF4404376C`.
+For example, the first entry in `comparator.json` is `Erdos317RecoverF4404376C.mu_asymptotic`.
+To locate its statement, proof and axiom report, follow the same path for all nine entries.
+
+| File | What to look for |
+|---|---|
+| [Challenge.lean](Challenge.lean) | The definitions and nine theorem statements with placeholder proofs. |
+| [Solution.lean](Solution.lean) | A public import of [Erdos317RecoverF4404376C.lean](Erdos317RecoverF4404376C.lean), which in turn publicly imports `Erdos317RecoverF4404376C.Main`. |
+| [Main.lean](Erdos317RecoverF4404376C/Main.lean) | Proofs under the same names, using the definitions in [Defs.lean](Erdos317RecoverF4404376C/Defs.lean). |
+| [Verify.lean](Erdos317RecoverF4404376C/Verify.lean) | The first nine axiom queries follow the order in `comparator.json` and use the proved library. |
+| [axioms.out](Erdos317RecoverF4404376C/axioms.out) | The recorded answers. The field `axioms_stdout_sha256` in [receipt.json](Erdos317RecoverF4404376C/receipt.json) identifies this file. |
+
 ```sh
 lake exe cache get
 lake build
@@ -85,8 +100,12 @@ The comparator lists nine theorems and no separate definitions.
 
 ## Prior Work and Antecedents
 
+The companion [paper and archive](https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold)
+correspond to the first source in `formalization.yaml`. The package includes the
+[statement](sources/target.md) and [written proof](sources/proof.md).
+
 - **M. N. Bleicher and P. Erdős (1975)**, [The number of distinct subsums of $\sum_{i=1}^N 1/i$](https://doi.org/10.1090/S0025-5718-1975-0366795-4). Abstract. Lower bounds for distinct binary sums.
-- **S. D. Kominers and J. Neu (2026)**, [Distinct reciprocal subset sums](https://github.com/joachimneu/distinct-reciprocal-subset-sums). LargePrimeDecomposition.lean and CollisionLower.lean. Binary decomposition and congruence collisions.
+- **S. D. Kominers and J. Neu (2026)**, [Distinct reciprocal subset sums](https://github.com/joachimneu/distinct-reciprocal-subset-sums). See Proposition 3.1, `LargePrimeDecomposition.lean` and `CollisionLower.lean` (entry C11 in [the search log](sources/litsearch.md)). Binary decomposition and congruence collisions.
 - **E. S. Croot III (1999)**, [On some questions of Erdős and Graham about Egyptian fractions](https://doi.org/10.1112/S0025579300007828). Main Theorem. Initial run of attainable integers.
 - **P. Chen (2026)**, [Local capacity and thresholds for simultaneous Egyptian fraction packings](https://hexagonmath.org/pdf/2611.01130v1). Theorem 1. Simultaneous rational targets.
 - **P. Chen (2026)**, [Rényi entropies of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01227v1). Theorem 1.3 and Section 6. Exceptional primes for injectivity.
@@ -94,7 +113,7 @@ The comparator lists nine theorems and no separate definitions.
 - **P. Chen (2026)**, [Prime-power capacity, optimal approximation and critical height obstructions for Egyptian fractions](https://hexagonmath.org/pdf/2611.01293v1). Theorem 1.1. Prime-square correction for integer extrema.
 - **P. Chen and M. Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir.
 - **P. Chen (2026)**, [Arithmetic concentration and random matrix structure of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01300v2). Theorem 4.1. Gaussian projections conditional on modular labels.
-- **Pengcheng Chen (2026)**, *"Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"* (`https://hexagonmath.org/pdf/2611.01225v1`) — The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background.
+- **Pengcheng Chen (2026)**, [Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations](https://hexagonmath.org/abs/2611.01225v1). Entry C3 in [the search log](sources/litsearch.md) links to the [PDF of this version](https://hexagonmath.org/pdf/2611.01225v1). The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background.
 - **Ark Deliev and AI systems**, *"A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"* (`https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with`) — For r = 1, local admissibility decides membership away from the ends, with an unspecified constant at distance of order u²/l.
 - **Ark Deliev and AI systems**, *"A density-one lower bound for signed sums of reciprocals in Erdős problem 317"* (`https://isitsolved.com/journal/2612.00600`) — Signed sums near the centre of the range; the present results concern the ends.
 - **S. Bettin, L. Grenié and G. Molteni**, [Counting Egyptian fractions](https://arxiv.org/abs/1906.11986). Theorem 1.2 gives an upper bound for the number of distinct binary sums.

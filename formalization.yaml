@@ -23,7 +23,7 @@ sources:
     location: "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion archive page with the statement and its written proof. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion archive corresponds to sources/target.md and sources/proof.md in this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"
     authors:
       - "Pengcheng Chen"
@@ -32,7 +32,7 @@ sources:
     location: "Hexagon 2611.01225v1 (2026), Theorem 1.1, Theorem 1.3, Proposition 6.2"
     relationship: background
     author_endorsement: n/a
-    note: "The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background."
+    note: "Entry C3 in sources/litsearch.md links to https://hexagonmath.org/pdf/2611.01225v1. The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background."
   - title: "A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"
     authors:
       - "Ark Deliev"
@@ -92,7 +92,7 @@ sources:
     - J. Neu
     id: https://github.com/joachimneu/distinct-reciprocal-subset-sums
     type: other
-    location: Erdos320, software (2026), LargePrimeDecomposition.lean and CollisionLower.lean
+    location: Erdos320, software (2026), Proposition 3.1, LargePrimeDecomposition.lean and CollisionLower.lean
     relationship: background
     author_endorsement: not-contacted
     note: Binary decomposition and congruence collisions.
@@ -184,7 +184,7 @@ verification:
 related_formalizations:
   - id: "https://github.com/joachimneu/distinct-reciprocal-subset-sums"
     relationship: independent
-    note: "Kominers and Neu study growth of the binary image. This library treats the fraction of admissible points attained in a shrinking interval for each fixed digit bound. It imports no code from that project."
+    note: "The project of S. D. Kominers and J. Neu is entry C11 in sources/litsearch.md. It studies growth of the binary image. This library treats the fraction of admissible points attained in a shrinking interval for each fixed digit bound. It imports no code from that project."
 
 status:
   scope: "All 9 compared statements, without an external hypothesis."
@@ -197,7 +197,7 @@ automation:
     - method: agent
       models: []
       framework: "Lean 4 and Mathlib"
-      tool_setup: "Lean checks the proofs and reports the axioms of the compared statements."
+      tool_setup: "Lean v4.35.0 with Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679. Solution.lean imports Erdos317RecoverF4404376C, which re-exports the proofs in Erdos317RecoverF4404376C.Main. Verify.lean queries the axioms of the proved library."
       prompting_notes: "The statements and the proofs were written from the source statement and its written proof."
   spend_usd: "not tracked"
   notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
