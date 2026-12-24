@@ -18,12 +18,12 @@ sources:
   - title: "A Gaussian edge and sharp coverage for harmonic sums with bounded digits"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
+    id: "https://doi.org/10.5281/zenodo.25616476"
     type: paper
-    location: "https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
+    location: "https://doi.org/10.5281/zenodo.25616476"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion archive corresponds to sources/target.md and sources/proof.md in this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion archive corresponds to sources/target.md and sources/proof.md in this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold."
   - title: "Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"
     authors:
       - "Pengcheng Chen"
