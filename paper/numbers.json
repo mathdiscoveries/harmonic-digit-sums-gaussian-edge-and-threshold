@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "reflection",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "collision",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "classes": {
+      "auxiliary": false,
+      "key": "classes",
+      "note": "Different fractional parts",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "image": {
+      "auxiliary": false,
+      "key": "image",
+      "note": "Distinct binary sums at height six",
+      "ratio": null,
+      "raw": "52",
+      "tex": "52",
+      "word": "fifty-two"
+    }
+  }
+}
