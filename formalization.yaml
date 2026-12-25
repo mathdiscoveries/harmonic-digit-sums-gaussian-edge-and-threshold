@@ -52,7 +52,7 @@ sources:
     author_endorsement: n/a
     note: "The byline also credits work by AI systems. Signed sums near the centre of the range; the present results concern the ends."
   - title: "Counting Egyptian fractions (arxiv:1906.11986)"
-    authors: ["S. Bettin", "L. Grenié", "G. Molteni"]
+    authors: ["S. Bettin", "L. Grenié", "G. Molteni", "C. Sanna"]
     id: "arXiv:1906.11986"
     type: paper
     location: "https://arxiv.org/abs/1906.11986"
