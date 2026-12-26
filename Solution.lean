@@ -5,4 +5,4 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Erdos317RecoverF4404376C
+public import HarmonicDigitSumsGaussianEdgeAndThreshold

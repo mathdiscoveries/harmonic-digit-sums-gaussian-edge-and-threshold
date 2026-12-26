@@ -3,7 +3,7 @@
 > This package omits the external script described here.
 
 Claim: A Gaussian lower edge and the sharp threshold c = r/2 for harmonic sums with digits 0..r
-Pod: erdos-317-recover-f4404376c7bc; role: novelty.
+Role: novelty.
 Written with the external script (the literature-search skill).
 
 ## Budget
@@ -15,8 +15,8 @@ Written with the external script (the literature-search skill).
 | 2026-12-24T00:15:34Z | hexagon |  |  | reciprocal subset sums | 15 | 10 | records/20261224T001534Z-hexagon-reciprocal-subset-sums.json |
 | 2026-12-24T00:17:05Z | datacite |  |  | Erdős AND (conjecture OR harmonic sums) | 810 | 10 | records/20261224T001705Z-datacite-erd-s-and-conjecture-or-harmonic-sums.json |
 | 2026-12-24T00:18:50Z | oeis |  |  | distinct sums of reciprocals | 10+ | 10 | records/20261224T001850Z-oeis-distinct-sums-of-reciprocals.json |
-| 2026-12-24T00:20:43Z | scholar | erdos-317-recover-f4404376c7bc | novelty | random harmonic sums Gaussian support probability local limit |  | 10 | records/20261224T002038Z-scholar-random-harmonic-sums-gaussian-support-pr.json |
-| 2026-12-24T00:22:38Z | core | erdos-317-recover-f4404376c7bc | novelty | iterated sumsets reciprocal subset sums congruence obstructions | 1014453 | 10 | records/20261224T002231Z-core-iterated-sumsets-reciprocal-subset-sums.json |
+| 2026-12-24T00:20:43Z | scholar |  | novelty | random harmonic sums Gaussian support probability local limit |  | 10 | records/20261224T002038Z-scholar-random-harmonic-sums-gaussian-support-pr.json |
+| 2026-12-24T00:22:38Z | core |  | novelty | iterated sumsets reciprocal subset sums congruence obstructions | 1014453 | 10 | records/20261224T002231Z-core-iterated-sumsets-reciprocal-subset-sums.json |
 | 2026-12-24T00:24:34Z | hexagon |  |  | Egyptian fractions | 17 | 10 | records/20261224T002434Z-hexagon-egyptian-fractions.json |
 | 2026-12-24T00:26:09Z | hexagon |  |  | signed sums of reciprocals | 3 | 3 | records/20261224T002609Z-hexagon-signed-sums-of-reciprocals.json |
 | 2026-12-24T00:27:21Z | hexagon |  |  | Old and New Problems and Results in Combinatorial Number Theory | 0 | 0 | records/20261224T002721Z-hexagon-old-and-new-problems-and-results-in-comb.json |
@@ -24,8 +24,8 @@ Written with the external script (the literature-search skill).
 | 2026-12-24T01:15:12Z | hexagon |  |  | reciprocal subset sums | 16 | 10 | records/20261224T011512Z-hexagon-reciprocal-subset-sums.json |
 | 2026-12-24T01:16:45Z | datacite |  |  | Erdős AND (conjecture OR harmonic sums) | 811 | 10 | records/20261224T011645Z-datacite-erd-s-and-conjecture-or-harmonic-sums.json |
 | 2026-12-24T01:18:33Z | oeis |  |  | distinct sums of reciprocals | 10+ | 10 | records/20261224T011833Z-oeis-distinct-sums-of-reciprocals.json |
-| 2026-12-24T01:20:19Z | scholar | erdos-317-recover-f4404376c7bc | novelty | random harmonic sums Gaussian support probability local limit |  | 10 | records/20261224T012011Z-scholar-random-harmonic-sums-gaussian-support-pr.json |
-| 2026-12-24T01:22:28Z | core | erdos-317-recover-f4404376c7bc | novelty | iterated sumsets reciprocal subset sums congruence obstructions | 1014453 | 10 | records/20261224T012220Z-core-iterated-sumsets-reciprocal-subset-sums.json |
+| 2026-12-24T01:20:19Z | scholar |  | novelty | random harmonic sums Gaussian support probability local limit |  | 10 | records/20261224T012011Z-scholar-random-harmonic-sums-gaussian-support-pr.json |
+| 2026-12-24T01:22:28Z | core |  | novelty | iterated sumsets reciprocal subset sums congruence obstructions | 1014453 | 10 | records/20261224T012220Z-core-iterated-sumsets-reciprocal-subset-sums.json |
 
 ## Candidates
 

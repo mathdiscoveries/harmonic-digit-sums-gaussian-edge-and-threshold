@@ -20,9 +20,9 @@ public import Mathlib.NumberTheory.Primorial
 /-!
 # Harmonic sums with digits `0, …, r`: the statement
 
-The definitions below are word for word those of `Erdos317RecoverF4404376C.Defs`;
+The definitions below are word for word those of `HarmonicDigitSumsGaussianEdgeAndThreshold.Defs`;
 the theorems state every main claim. The proofs here are placeholders; the proved
-theorems are in the library `Erdos317RecoverF4404376C`. All logarithms are natural (`Real.log`). Throughout, `n` is the
+theorems are in the library `HarmonicDigitSumsGaussianEdgeAndThreshold`. All logarithms are natural (`Real.log`). Throughout, `n` is the
 cut-off of the harmonic sums and `r` the largest digit.
 
 * `l n = log n`, `u n = log (log n)`, `E n = (u² / 2 + u log u) / l`.
@@ -50,7 +50,7 @@ cut-off of the harmonic sums and `r` the largest digit.
 
 @[expose] public section
 
-namespace Erdos317RecoverF4404376C
+namespace HarmonicDigitSumsGaussianEdgeAndThreshold
 
 open Finset
 
@@ -286,4 +286,4 @@ theorem harmonic_digit_sums_edge (r : ℕ) (hr : 1 ≤ r) :
       =O[atTop] (fun n : ℕ => u n ^ (5 / 4 : ℝ) / Real.sqrt n)) :=
   sorry
 
-end Erdos317RecoverF4404376C
+end HarmonicDigitSumsGaussianEdgeAndThreshold

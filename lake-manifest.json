@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "Erdos317RecoverF4404376C",
+ "name": "HarmonicDigitSumsGaussianEdgeAndThreshold",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

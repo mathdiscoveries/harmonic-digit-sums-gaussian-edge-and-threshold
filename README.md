@@ -72,25 +72,25 @@ cites, are not assumed: they are replaced by proved results (see below).
 Use Lean `v4.35.0` from `lean-toolchain`. The Mathlib tag `v4.35.0` in `lakefile.toml`
 resolves in `lake-manifest.json` to `56a005855ea17e0b0958f73ec801ae140b0a1679`.
 
-The declaration names in the list above have the namespace `Erdos317RecoverF4404376C`.
-For example, the first entry in `comparator.json` is `Erdos317RecoverF4404376C.mu_asymptotic`.
+The declaration names in the list above have the namespace `HarmonicDigitSumsGaussianEdgeAndThreshold`.
+For example, the first entry in `comparator.json` is `HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic`.
 To locate its statement, proof and axiom report, follow the same path for all nine entries.
 
 | File | What to look for |
 |---|---|
 | [Challenge.lean](Challenge.lean) | The definitions and nine theorem statements with placeholder proofs. |
-| [Solution.lean](Solution.lean) | A public import of [Erdos317RecoverF4404376C.lean](Erdos317RecoverF4404376C.lean), which in turn publicly imports `Erdos317RecoverF4404376C.Main`. |
-| [Main.lean](Erdos317RecoverF4404376C/Main.lean) | Proofs under the same names, using the definitions in [Defs.lean](Erdos317RecoverF4404376C/Defs.lean). |
-| [Verify.lean](Erdos317RecoverF4404376C/Verify.lean) | The first nine axiom queries follow the order in `comparator.json` and use the proved library. |
-| [axioms.out](Erdos317RecoverF4404376C/axioms.out) | The recorded answers. The field `axioms_stdout_sha256` in [receipt.json](Erdos317RecoverF4404376C/receipt.json) identifies this file. |
+| [Solution.lean](Solution.lean) | A public import of [HarmonicDigitSumsGaussianEdgeAndThreshold.lean](HarmonicDigitSumsGaussianEdgeAndThreshold.lean), which in turn publicly imports `HarmonicDigitSumsGaussianEdgeAndThreshold.Main`. |
+| [Main.lean](HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean) | Proofs under the same names, using the definitions in [Defs.lean](HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean). |
+| [Verify.lean](HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean) | The first nine axiom queries follow the order in `comparator.json` and use the proved library. |
+| [axioms.out](HarmonicDigitSumsGaussianEdgeAndThreshold/axioms.out) | The recorded answers. The field `axioms_stdout_sha256` in [receipt.json](HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json) identifies this file. |
 
 ```sh
 lake exe cache get
 lake build
-lake env lean Erdos317RecoverF4404376C/Verify.lean
+lake env lean HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean
 ```
 
-`Erdos317RecoverF4404376C/Sanity.lean` gives examples for the outer parameters, including
+`HarmonicDigitSumsGaussianEdgeAndThreshold/Sanity.lean` gives examples for the outer parameters, including
 `r ≥ 1` and, for `threshold`, `c > 0`. The first part of `gaussian_edge` proves that
 suitable window lengths exist. The limit applies to every sequence of intervals satisfying
 the stated conditions, including after translation in `signed_transfer`.

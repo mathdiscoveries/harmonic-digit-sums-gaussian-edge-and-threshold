@@ -1,4 +1,4 @@
-# Formalization Status (`Erdos317RecoverF4404376C`)
+# Formalization Status (`HarmonicDigitSumsGaussianEdgeAndThreshold`)
 
 **Remaining barriers: 0. No compared theorem has an external hypothesis.**
 

@@ -11,124 +11,34 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "Erdos317RecoverF4404376C/CoverFinal.lean",
-      "source_sha256": "2e9014a2356d50a15bb07140533f145d0e402760489ab1314e47a8d22c4d122d",
-      "source_lines": 372,
-      "reader_sha256": "2e9014a2356d50a15bb07140533f145d0e402760489ab1314e47a8d22c4d122d",
-      "reader_lines": 372,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "b9c463f1d58808d05e66138e4f91d40d71e2be5f111339f32b5b71f7311186cd",
-      "dossier_code_sha256": "bb824efbef3cef7514eb09834b42cab49aed6c2e650ba7369502fb8ae3b03164",
-      "dossier_doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          144,
-          false,
-          "decl_doc"
-        ],
-        [
-          158,
-          false,
-          "decl_doc"
-        ],
-        [
-          163,
-          false,
-          "decl_doc"
-        ],
-        [
-          218,
-          false,
-          "decl_doc"
-        ],
-        [
-          274,
-          false,
-          "decl_doc"
-        ]
-      ]
-    },
-    {
-      "path": "Erdos317RecoverF4404376C/fidelity-packet-record.json",
-      "source_sha256": "cbf79b0af6aed263522015400fdfb6d05301442e251fca60e80b5cd3a2f88513",
-      "source_lines": 344,
-      "reader_sha256": "368585167cbb9277aa8070ddf5767f8ac59700084c89a30cad0d267a0996e8ae",
-      "reader_lines": 339,
-      "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "Erdos317RecoverF4404376C/fidelity.json",
-      "source_sha256": "a8648bf784b92bfed445c50e554d445275eaf985c9c8eadfb0eb4cb6c9458d59",
-      "source_lines": 388,
-      "reader_sha256": "499ae75549dbaec9c39f7fd0268cc8aea365f83b98f5ed5c87fe054a76e6598d",
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/fidelity.json",
+      "source_sha256": "e541f7586c144b94f84fd8651a371664729f09a1534f5461d1c9323f4648ca7a",
+      "source_lines": 398,
+      "reader_sha256": "add6d6ec749c73d6733d677cefa88e92225dbc37a988f4e85c72b694f890bcb8",
       "reader_lines": 370,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
-      "path": "Erdos317RecoverF4404376C/receipt.json",
-      "source_sha256": "b7d48839a60bac300c172e9e6c6193c3a6106bad9d2547a231c3fc9723381314",
-      "source_lines": 7256,
-      "reader_sha256": "81d2b3b9b78cd24505ea486e15919a5f702e8fc5d3c68d6e3c98f346ae28d9ea",
-      "reader_lines": 6864,
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json",
+      "source_sha256": "75cf7912f6f2703b2542a88e0336ef543efe237990db8b31cbf8aa3adaccbd74",
+      "source_lines": 7257,
+      "reader_sha256": "c15e4fd026dea488071fe10817fa0131697d560060afaf7ed6dc2bbcac771f2c",
+      "reader_lines": 6865,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "9f090aba8db8d3d4a7a6b59edfbe0f12c5f98de2c704468a1b34c20e5e3b10fa",
+      "source_sha256": "e1300f7f0f1c77e3bd8eb7a89d83b731198448df342bc7e2d34bd6ff06dc1a17",
       "source_lines": 121,
-      "reader_sha256": "54dce97b0bcc6a94a306e49581bb2b181d3beae8a1311031f12fdc62ae67b7d4",
+      "reader_sha256": "9341390274e836004db0da935a4d31af8db93fde10ded1f59c61600e97547527",
       "reader_lines": 123,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "fc6ce52bdc344a5cce843385899c2ba70660005211fc1bb7597fe3fa623dfcd2",
+      "source_sha256": "bc781057314a441c59f0ebce935b4ec78808a1de212192e40bb4e3a0ede171f2",
       "source_lines": 234,
-      "reader_sha256": "a5da17d0d9f6b7593257771a2ddb1a06824a7d0ce625d5a74c492c50961a5875",
+      "reader_sha256": "115d537c2b8cf07a3c5a1fe0a90ceb579b307554b8776e5f7a1f8d15a35be9e9",
       "reader_lines": 234,
       "summary": "standalone reader metadata export"
     },
@@ -136,7 +46,7 @@
       "path": "sources/litsearch.md",
       "source_sha256": "7bda065b5f1117cbbe7fde424b0e96f4a7559c3d3e1aae9ceceb50494131caf5",
       "source_lines": 218,
-      "reader_sha256": "1b83b18510fbcd50ced17232fbb674fcf113eee4b1e7c571f4cbfb78e231c0da",
+      "reader_sha256": "a7e9c62cfbe9a54cf25e7379b763f190a21fc49e436651e5a7b91d1969880977",
       "reader_lines": 220,
       "summary": "standalone reader metadata export"
     },

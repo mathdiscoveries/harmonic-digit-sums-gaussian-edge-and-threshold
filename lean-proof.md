@@ -5,8 +5,8 @@ every separate argument of it, with the Lean theorem that proves it or replaces 
 **replaced** says exactly what Lean proves instead; in each such case the Lean statement is what
 the later steps use.
 
-All theorems are in the namespace `Erdos317RecoverF4404376C` (the helpers of `EdgeGauss.lean` in
-`Erdos317RecoverF4404376C.Gauss`). Module names are given without the prefix.
+All theorems are in the namespace `HarmonicDigitSumsGaussianEdgeAndThreshold` (the helpers of `EdgeGauss.lean` in
+`HarmonicDigitSumsGaussianEdgeAndThreshold.Gauss`). Module names are given without the prefix.
 
 ## Two departures that run through the whole proof
 
@@ -237,7 +237,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 
 ## Invariance and Remark 5.2
 
-All in `Remarks` (namespace `Erdos317RecoverF4404376C.Remarks`).
+All in `Remarks` (namespace `HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks`).
 
 | Written step | Lean | Status |
 |---|---|---|

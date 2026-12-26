@@ -2,15 +2,15 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Erdos317RecoverF4404376C.mu_asymptotic",
-    "Erdos317RecoverF4404376C.W_asymptotic",
-    "Erdos317RecoverF4404376C.sigma_asymptotic",
-    "Erdos317RecoverF4404376C.gaussian_edge",
-    "Erdos317RecoverF4404376C.threshold",
-    "Erdos317RecoverF4404376C.count",
-    "Erdos317RecoverF4404376C.signedSumset_eq",
-    "Erdos317RecoverF4404376C.signed_transfer",
-    "Erdos317RecoverF4404376C.harmonic_digit_sums_edge"
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge"
   ],
   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
   "enable_nanoda": false

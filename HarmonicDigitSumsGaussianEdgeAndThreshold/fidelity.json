@@ -1,0 +1,370 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "573c3c388404aabef06b4b09866a84d5547500977da7e8f270506831f70bd904",
+  "scope": {
+    "axiom_reports": 594,
+    "specification_definitions": 25,
+    "compared_theorems": 9,
+    "supporting": 585,
+    "note": "Verify.lean queries 9 compared theorems and 585 supporting theorems including 77 sanity declarations. The comparator checks 25 definition entries, comprising 24 source definitions and E._proof_1. The 119 trusted definition entries are a separate inventory. No standalone axiom report is inferred for an unlisted helper or definition."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "μ=(r/2)E+O_r(u log log u/l)",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
+      "lean_statement_sha256": "406b6fbfe1bb08b5bcbe5a5f31b56f8a3adab94a763642b46e71a99d7fe88f70",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Fixed natural r ≥ 1 is outside the estimate. The real factor r/2 multiplies E, with the stated iterated-log error.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.mu_asymptotic_nonvacuous",
+      "claim_id": "C1"
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "W=rE+O_r(u log log u/l)",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
+      "lean_statement_sha256": "db7e6f6715a801a30508ed46c297d3d0880af26e25a7815612f9f447defc3e40",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The maximum on the finite nonempty tuple space has coefficient r and the same absolute error scale.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.W_asymptotic_nonvacuous",
+      "claim_id": "C2"
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "σ=n^(-1/2)u^(3/2+o(1))",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic",
+      "lean_statement_sha256": "c4736cdcb681f092e0df4858598461792731235de717fc96d8787bc3cfa470bd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "An eventual equality with real exponents and a real sequence tending to zero implements the little-o exponent.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.sigma_asymptotic_nonvacuous",
+      "claim_id": "C3"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "For every real z and every sequence of intervals I_n\ncentered at μ+zσ with lengths h_n satisfying h_n/σ→0 and h_n L_n/rad(L_n)→∞, the\nproportion of locally admissible points in I_n belonging to V_r(n) tends to Φ(z)",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
+      "lean_statement_sha256": "47c459dd5cb028a2f06a2b84e0f8974b5b2059e54a812b674ef4e9371a40a358",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Both limits, arbitrary z, and every choice between the open and closed windows are quantified. A separate conjunct supplies lengths.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.gaussian_edge_nonvacuous",
+      "claim_id": "C4"
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "(c) For each integer r ≥ 1 and fixed real c > 0, every locally admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n if and only if c > r/2.",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
+      "lean_statement_sha256": "9b886de76b12326998d7fd5ff52e598a1d6b7c1b6635b0c58ddb163ba30d04d5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The equivalence encloses eventual coverage of the entire closed interval. The strict real inequality excludes equality.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.threshold_nonvacuous",
+      "claim_id": "C5"
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "(d) For each integer r ≥ 1, |V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n), where K is the number of locally admissible points of [0,1).",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
+      "lean_statement_sha256": "251a54b8fdf8250747294c64020da144bb3767fa772e932cb70abfbeb77f15b7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The real ratio counts distinct values per admissible fractional part. The deviation from rHₙ − 2μ has exponent 5/4 over √n.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.count_nonvacuous",
+      "claim_id": "C6"
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "The signed harmonic sumset is\n{∑_{k≤n}ε_k/k : ε_k∈{−1,0,1}}, which equals V_2(n)−H_n",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq",
+      "lean_statement_sha256": "4b8ac876c6b3162c7bd9af7d0eb9e64efa4319091e3042ac5c52e266c9523e29",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Subtracting one from each digit sends the ternary range bijectively to the signed digits and subtracts Hₙ from each sum.",
+      "claim_id": "C7"
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "\"All assertions include the signed harmonic sumset by taking\nr=2 and translating by −H_n\", with \"a point y of it is called locally admissible\nwhen y+H_n is locally admissible for r=2\"",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
+      "lean_statement_sha256": "1ae55259802e39c27e70c0a072081ae3d2374a27a4037624fde38a3fc12f46f4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "At r = 2 the translation preserves site counts and shifts the window and both endpoints. The cutoff is 1. C1–C3 and existence of lengths specialize directly.",
+      "claim_id": "C8"
+    },
+    {
+      "id": "C1-C6",
+      "is_main": false,
+      "informal_statement": "`harmonic_digit_sums_edge` restates C1–C6 as one conjunction (of C4 it has the quoted limit; that window\nlengths exist is stated only in `gaussian_edge`).",
+      "lean_theorem": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
+      "lean_statement_sha256": "ff2d088bff9765384d743c38d907c5bbe5f185b8416cb7b017aeef4baa65a152",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "This conjunction uses the limit projected from gaussian_edge and the five other unsigned statements. It adds no independent claim.",
+      "nonvacuous_witness": "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.harmonic_digit_sums_edge_nonvacuous",
+      "claim_id": "C1-C6"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.E",
+      "kind": "division_operator",
+      "justification": "Both quotients are real. The constant 2 is positive, and l and u tend to infinity, so the denominator l and argument of log u are positive eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.E",
+      "kind": "junk_value_api",
+      "justification": "Both quotients are real. The constant 2 is positive, and l and u tend to infinity, so the denominator l and argument of log u are positive eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.K",
+      "kind": "junk_value_api",
+      "justification": "Admissible points in [0,1) lie on a finite grid of denominator L. K_eq, Nsmall_pos and card_TF_pos give a positive count, also witnessed by zero."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible",
+      "kind": "division_operator",
+      "justification": "The real denominator L is positive by lcm_pos_real. At each tested prime cp_ne_zero_zmod makes the inverse a unit, so the real point is precisely a rational grid site with the stated residues."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Phi",
+      "kind": "division_operator",
+      "justification": "The density uses real division by 2 and the reciprocal of √(2π) with 2π positive. Phi_eq_gaussianReal identifies the integral with the normal probability, and Phi_zero checks the half mass."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Phi",
+      "kind": "junk_value_api",
+      "justification": "The density uses real division by 2 and the reciprocal of √(2π) with 2π positive. Phi_eq_gaussianReal identifies the integral with the normal probability, and Phi_zero checks the half mass."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Qp",
+      "kind": "junk_value_api",
+      "justification": "The prime tests require 2 ≤ p ≤ n. Qp_le and lt_mul_Qp place n between Qp and the next power, excluding degenerate log bases."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W",
+      "kind": "junk_value_api",
+      "justification": "Tuples_finite and the zero tuple give a finite nonempty image. exists_X_eq_W gives attainment of this real supremum."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
+      "kind": "division_operator",
+      "justification": "The deviation W − rE is real and signed. The comparison quotient divides by log n, with log n and both nested log arguments positive eventually by growth of u."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
+      "kind": "junk_value_api",
+      "justification": "The deviation W − rE is real and signed. The comparison quotient divides by log n, with log n and both nested log arguments positive eventually by growth of u."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
+      "kind": "nat_truncating_sub",
+      "justification": "The deviation W − rE is real and signed. The comparison quotient divides by log n, with log n and both nested log arguments positive eventually by growth of u."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.X",
+      "kind": "division_operator",
+      "justification": "Every summand is a real cost divided by a prime exceeding √n, hence by a positive number. With no such primes the sum is zero."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
+      "kind": "division_operator",
+      "justification": "V_finite and K_eq give a finite numerator and positive denominator. The ratio and both differences are real. The exponent is explicitly (5 / 4 : ℝ) and √n is positive eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
+      "kind": "junk_value_api",
+      "justification": "V_finite and K_eq give a finite numerator and positive denominator. The ratio and both differences are real. The exponent is explicitly (5 / 4 : ℝ) and √n is positive eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
+      "kind": "nat_truncating_sub",
+      "justification": "V_finite and K_eq give a finite numerator and positive denominator. The ratio and both differences are real. The exponent is explicitly (5 / 4 : ℝ) and √n is positive eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.cp",
+      "kind": "division_operator",
+      "justification": "Qp_dvd_lcmUpto and Qp_pos make the natural division exact. cp_mul_Qp recovers L and cp_ne_zero_zmod gives invertibility at p."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.d",
+      "kind": "junk_value_api",
+      "justification": "On each residue used in a tuple, dSet_nonempty and dSet_finite give a finite nonempty fiber of values. d_mem attains its infimum."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.digitResidue",
+      "kind": "division_operator",
+      "justification": "For a prime block every index satisfies 1 ≤ j ≤ mp < p by mp_lt. Thus each inverted residue is nonzero in the field modulo p."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.digitSum",
+      "kind": "division_operator",
+      "justification": "The index interval starts at 1. The digit is cast to a real before division, so every denominator used is positive and no quotient is rounded."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
+      "kind": "division_operator",
+      "justification": "All endpoints and differences are real. Gauss.eventually_sigma_pos makes h/σ ordinary division on the tail. The prime product and 2 are positive, and hL/rad → ∞ forces positive widths eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
+      "kind": "nat_truncating_sub",
+      "justification": "All endpoints and differences are real. Gauss.eventually_sigma_pos makes h/σ ordinary division on the tail. The prime product and 2 are positive, and hL/rad → ∞ forces positive widths eventually."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
+      "kind": "division_operator",
+      "justification": "The six components use real differences and real halves and quarters. Growth of u validates nested logs, positive √n and σ hold eventually, the prime product is positive, and V_finite and K_eq validate the real count ratio."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
+      "kind": "junk_value_api",
+      "justification": "The six components use real differences and real halves and quarters. Growth of u validates nested logs, positive √n and σ hold eventually, the prime product is positive, and V_finite and K_eq validate the real count ratio."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
+      "kind": "nat_truncating_sub",
+      "justification": "The six components use real differences and real halves and quarters. Growth of u validates nested logs, positive √n and σ hold eventually, the prime product is positive, and V_finite and K_eq validate the real count ratio."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.l",
+      "kind": "junk_value_api",
+      "justification": "The natural input is cast to a real. At n ≥ 2 it is positive and log n is positive, so the early value at zero cannot affect the limit."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mp",
+      "kind": "division_operator",
+      "justification": "Qp_pos and Qp_le justify the intended natural floor of n/Qp. one_le_mp and mp_lt give exactly the required digit range."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu",
+      "kind": "division_operator",
+      "justification": "Tuples_finite and card_TF_pos ensure a finite positive population. finsum_Tuples and mu_eq implement a real uniform average over it."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu",
+      "kind": "junk_value_api",
+      "justification": "Tuples_finite and card_TF_pos ensure a finite positive population. finsum_Tuples and mu_eq implement a real uniform average over it."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
+      "kind": "division_operator",
+      "justification": "The cast precedes division by 2 even at odd r. The signed deviation and error quotient are real, and eventually l > 0 and u > 1 make the nested logarithms well defined."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
+      "kind": "junk_value_api",
+      "justification": "The cast precedes division by 2 even at odd r. The signed deviation and error quotient are real, and eventually l > 0 and u > 1 make the nested logarithms well defined."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
+      "kind": "nat_truncating_sub",
+      "justification": "The cast precedes division by 2 even at odd r. The signed deviation and error quotient are real, and eventually l > 0 and u > 1 make the nested logarithms well defined."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.proportion",
+      "kind": "division_operator",
+      "justification": "The bounded window meets finitely many lattice sites. Gauss.count_window_true and Gauss.ratio_bounds give a positive lower bound once hL/rad > 1. Real division returns the stipulated zero at an empty window."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.proportion",
+      "kind": "junk_value_api",
+      "justification": "The bounded window meets finitely many lattice sites. Gauss.count_window_true and Gauss.ratio_bounds give a positive lower bound once hL/rad > 1. Real division returns the stipulated zero at an empty window."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
+      "kind": "division_operator",
+      "justification": "Centered differences use real subtraction. The positive finite tuple count divides a sum of real squares, so sigma_sq_eq and sigma_nonneg give the population standard deviation."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
+      "kind": "junk_value_api",
+      "justification": "Centered differences use real subtraction. The positive finite tuple count divides a sum of real squares, so sigma_sq_eq and sigma_nonneg give the population standard deviation."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
+      "kind": "nat_truncating_sub",
+      "justification": "Centered differences use real subtraction. The positive finite tuple count divides a sum of real squares, so sigma_sq_eq and sigma_nonneg give the population standard deviation."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic",
+      "kind": "division_operator",
+      "justification": "The constants 1/2 and 3/2 are explicitly real in Challenge. Positive n and u on the tail validate the real powers, as used in sigma_eq_rpow."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
+      "kind": "division_operator",
+      "justification": "Translation by Hₙ takes the two site sets bijectively to the unsigned sets by signedProportion_eq. Thus counts are finite on bounded windows and their real denominator is eventually positive under the two limits."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
+      "kind": "junk_value_api",
+      "justification": "Translation by Hₙ takes the two site sets bijectively to the unsigned sets by signedProportion_eq. Thus counts are finite on bounded windows and their real denominator is eventually positive under the two limits."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset",
+      "kind": "division_operator",
+      "justification": "The integer coefficient is cast to ℝ before division, retaining its sign. Each k in the summation lies between 1 and n."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq",
+      "kind": "nat_truncating_sub",
+      "justification": "The map subtracts harmonic n after casting to ℝ. This real translation permits negative values, as required by the signed digits."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
+      "kind": "division_operator",
+      "justification": "All shifts, differences and ratios are real. The translated counts use ncard_signedSumset and K_eq at r = 2. The prime product is positive, σ, l and √n are positive eventually, and 5/4 is explicitly real."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
+      "kind": "junk_value_api",
+      "justification": "All shifts, differences and ratios are real. The translated counts use ncard_signedSumset and K_eq at r = 2. The prime product is positive, σ, l and √n are positive eventually, and 5/4 is explicitly real."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
+      "kind": "nat_truncating_sub",
+      "justification": "All shifts, differences and ratios are real. The translated counts use ncard_signedSumset and K_eq at r = 2. The prime product is positive, σ, l and √n are positive eventually, and 5/4 is explicitly real."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
+      "kind": "division_operator",
+      "justification": "Real endpoint subtraction preserves the entire closed interval. The comparison uses real r/2, and log n is positive at every n ≥ 2."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
+      "kind": "nat_truncating_sub",
+      "justification": "Real endpoint subtraction preserves the entire closed interval. The comparison uses real r/2, and log n is positive at every n ≥ 2."
+    },
+    {
+      "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.u",
+      "kind": "junk_value_api",
+      "justification": "The inner logarithm tends to infinity. For n ≥ 2 its value is positive and the outer natural logarithm is defined. The early totalized values do not affect any limit."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": []
+}

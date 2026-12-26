@@ -67,7 +67,7 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Theorem 1 gives lower bounds for the number of distinct binary sums."
-  - title: "On the denominators of signed harmonic sums (arxiv:2610.26622)"
+  - title: "On the denominators of signed harmonic sums"
     authors: ["Quan-Hui Yang"]
     id: "arXiv:2610.26622"
     type: paper
@@ -164,12 +164,12 @@ sources:
 lean:
   version: "leanprover/lean4:v4.35.0"
   mathlib_version: "v4.35.0"
-  target: "Erdos317RecoverF4404376C"
+  target: "HarmonicDigitSumsGaussianEdgeAndThreshold"
   challenge_file: "Challenge.lean"
   solution_file: "Solution.lean"
   comparator_config: "comparator.json"
-  verify_file: "Erdos317RecoverF4404376C/Verify.lean"
-  sanity_file: "Erdos317RecoverF4404376C/Sanity.lean"
+  verify_file: "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean"
+  sanity_file: "HarmonicDigitSumsGaussianEdgeAndThreshold/Sanity.lean"
 
 verification:
   status: "verified"
@@ -198,7 +198,7 @@ automation:
     - method: agent
       models: []
       framework: "Lean 4 and Mathlib"
-      tool_setup: "Lean v4.35.0 with Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679. Solution.lean imports Erdos317RecoverF4404376C, which re-exports the proofs in Erdos317RecoverF4404376C.Main. Verify.lean queries the axioms of the proved library."
+      tool_setup: "Lean v4.35.0 with Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679. Solution.lean imports HarmonicDigitSumsGaussianEdgeAndThreshold, which re-exports the proofs in HarmonicDigitSumsGaussianEdgeAndThreshold.Main. Verify.lean queries the axioms of the proved library."
       prompting_notes: "The statements and the proofs were written from the source statement and its written proof."
   spend_usd: "not tracked"
   notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
@@ -212,7 +212,7 @@ review:
   notes: "No human mathematician has yet refereed the proof."
 
 alignment:
-  namespace: "Erdos317RecoverF4404376C"
+  namespace: "HarmonicDigitSumsGaussianEdgeAndThreshold"
   theorems:
     - name: "mu_asymptotic"
       informal: "(a) For every r ≥ 1, μ = (r/2)E + O_r(u log log u/l)."
