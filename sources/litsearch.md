@@ -218,3 +218,9 @@ C49 — Maximizes size of a minimal signed relation, with the target fixed at ze
 C50 — Estimates the support size deficit of a primitive zero relation, not the edge of possible values.
 
 C51 — Repeated denominators are allowed and the sum capped at one. The digit bound here is fixed independently of n.
+
+## Corrections
+
+Added on 2026-12-27. The rows above stand as they were written.
+
+- Candidate C7: Robust Multivariate Local Limit Theorems for Reciprocal Subset Sums (hexagonmath.org 2611.01295v1) is by Pengcheng Chen and Meihong Ai, not P. Chen alone.
