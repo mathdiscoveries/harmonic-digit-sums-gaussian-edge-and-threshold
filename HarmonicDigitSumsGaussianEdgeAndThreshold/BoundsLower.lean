@@ -161,7 +161,7 @@ theorem lower_at {r n Z : ℕ} (hyn : n ≤ (n / Z) ^ 2) :
     have h := (mem_largePrimes.1 (hPsub hp))
     exact mp_eq_div h.1 h.2.1 h.2.2
   constructor
-  · -- the tuple `σ_p` at every prime
+  · -- the tuple `σ_p` at every large prime, `0` at the other primes
     let t : (p : ℕ) → ZMod p := fun p => if p ∈ largePrimes n then sigmaP r n p else 0
     have ht : t ∈ TF r n := by
       rw [TF, mem_boxF]; intro p

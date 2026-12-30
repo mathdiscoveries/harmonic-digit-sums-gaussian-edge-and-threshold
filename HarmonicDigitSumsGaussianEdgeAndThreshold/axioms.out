@@ -9,6 +9,43 @@
 'HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.Phi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.eventually_finite_nonempty_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_finite_of_subset_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_intCast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_infinite_of_not_bddAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_infinite_of_not_bddBelow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.mem_S_of_mp_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_two_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.no_admissible_Icc_eighth_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.sixth_not_mem_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.neg_five_thirds_not_mem_signedSumset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.neg_five_thirds_signedAdmissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.d_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.E0_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HarmonicDigitSumsGaussianEdgeAndThreshold.d_div_le_dilate_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'HarmonicDigitSumsGaussianEdgeAndThreshold.AL_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HarmonicDigitSumsGaussianEdgeAndThreshold.AL_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HarmonicDigitSumsGaussianEdgeAndThreshold.AL_sub_AP_le' depends on axioms: [propext, Classical.choice, Quot.sound]

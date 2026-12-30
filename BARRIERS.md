@@ -10,11 +10,11 @@ the axioms `propext`, `Classical.choice` and `Quot.sound`.
 | 1 | `mu_asymptotic` | proved | `BoundsW`, `BoundsLower`, `EdgeA`, `Main` |
 | 2 | `W_asymptotic` | proved | `BoundsW`, `BoundsLower`, `EdgeA`, `Main` |
 | 3 | `sigma_asymptotic` | proved | `BoundsW`, `BoundsVar`, `EdgeSigma`, `EdgeA`, `Main` |
-| 4 | `gaussian_edge` | proved | `CLT`, `ClassesC`, `EdgeGauss`, `Main` |
+| 4 | `gaussian_edge` | proved | `CLT`, `ClassesC`, `EdgeGauss`, `EdgeWindow`, `Main` |
 | 5 | `threshold` | proved | `ClassesC`, `EdgeThreshold`, `Main` |
 | 6 | `count` | proved | `ClassesC`, `EdgeCount`, `Main` |
 | 7 | `signedSumset_eq` | proved | `EdgeSigned`, `Main` |
-| 8 | `signed_transfer` | proved | `EdgeSigned`, `Main` |
+| 8 | `signed_transfer` | proved | `EdgeSigned`, `EdgeWindow`, `Main` |
 | 9 | `harmonic_digit_sums_edge` | proved | `Main` |
 
 The library proves the short cover (`Cover*`), completion (`Completion*`), prime sums (`Mertens`,
@@ -35,4 +35,4 @@ edge uses the central limit theorem. The signed sumset identity follows directly
 
 ## Prior work
 
-Chen’s short modular cover (2611.01225v1, Theorem 1.3) supplies the height and real mass interval used in the article. The library proves the cover. The binary interior result of Deliev and collaborators (2612.00596v2) and Chen’s packing theorem (2611.01130v1) are antecedents. Neither is a hypothesis of the compared results.
+Pengcheng Chen’s short modular cover (2611.01225v1, Theorem 1.3) supplies the height and real mass interval used in the article. The library proves the cover. The binary interior result of Ark Deliev and AI systems (2612.00596v2) and Chen’s packing theorem (2611.01130v1) are antecedents. Neither is a hypothesis of the compared results.

@@ -104,8 +104,10 @@ theorem ncard_signedSumset (n : ℕ) : (signedSumset n).ncard = (V 2 n).ncard :=
   rw [signedSumset_eq_of]
   exact Set.ncard_image_of_injective _ (sub_left_injective)
 
-/-- Part (e): assertions (b), (c), (d) for `r = 2`, translated by `−H_n`. The hypotheses are the
-instances `r = 2` of the second part of `gaussian_edge`, of `threshold` and of `count`. -/
+/-- Part (e): the window limit of (b), and (c) and (d), for `r = 2`, translated by `−H_n`. The
+hypotheses are, at `r = 2`, the limit in the second part of `gaussian_edge` (without its
+statement that the windows hold admissible points), `threshold` and `count`. `signed_transfer`
+in `Main` adds that the translated windows hold admissible points. -/
 theorem signed_transfer_of
     (hG : ∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ),
       Tendsto (fun n => h n / sigma 2 n) atTop (𝓝 0) →

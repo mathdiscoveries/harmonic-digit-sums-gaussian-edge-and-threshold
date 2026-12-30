@@ -34,8 +34,8 @@ cut-off of the harmonic sums and `r` the largest digit.
   the set of residues `∑_{j ≤ m_p} a_j / j mod p` with digits `0 ≤ a_j ≤ r`.
 * `LocallyAdmissible r n x`: `x = b / L_n` with `b ∈ ℤ` and `b / c_p mod p ∈ S_p`
   for every prime `p ≤ n`.
-* `d r n p s`: the least real value `∑_{j ≤ m_p} a_j / j` over digit vectors of
-  residue `s`.
+* `d r n p s`: for `s ∈ S_p`, the least real value `∑_{j ≤ m_p} a_j / j` over digit
+  vectors of residue `s`; for `s ∉ S_p` no vector has residue `s`, and the value is `0`.
 * `X`, `mu`, `sigma`, `W`: the forced cost `X = ∑_{√n < p ≤ n} d_p(U_p) / p` of
   independent uniform residues `U_p ∈ S_p`, its mean, its standard deviation and
   its largest value.
@@ -66,8 +66,9 @@ noncomputable def E (n : ℕ) : ℝ := (u n ^ 2 / 2 + u n * Real.log (u n)) / l 
 noncomputable def digitSum (M : ℕ) (a : ℕ → ℕ) : ℝ :=
   ∑ j ∈ Icc 1 M, (a j : ℝ) / j
 
-/-- The residue `∑_{1 ≤ j ≤ M} a_j · j⁻¹` in `ZMod p`, where `j⁻¹` is the inverse
-of `j` modulo `p` (used only for `M < p`, where every such `j` is invertible). -/
+/-- The sum `∑_{1 ≤ j ≤ M} a_j · j⁻¹` in `ZMod p`, with Mathlib's `ZMod` inverse `j⁻¹`
+(defined for all natural `p` and `M`). The local tests use it for a prime `p` and
+`M = m_p < p`, where every such `j` is invertible modulo `p` and `j⁻¹` is its inverse. -/
 def digitResidue (p M : ℕ) (a : ℕ → ℕ) : ZMod p :=
   ∑ j ∈ Icc 1 M, (a j : ZMod p) * (j : ZMod p)⁻¹
 
@@ -138,8 +139,10 @@ noncomputable def K (r n : ℕ) : ℕ :=
   Set.ncard {x : ℝ | LocallyAdmissible r n x ∧ 0 ≤ x ∧ x < 1}
 
 /-- The proportion of locally admissible points of `I` that belong to `V_r(n)`:
-their number divided by the number of locally admissible points of `I` (and `0`
-when `I` has none). -/
+their number divided by the number of locally admissible points of `I`. It is meant
+for a set `I` with at least one and only finitely many locally admissible points;
+when `I` has none or infinitely many, the count `Set.ncard` in the denominator is
+`0` and the value is `0`. -/
 noncomputable def proportion (r n : ℕ) (I : Set ℝ) : ℝ :=
   (Set.ncard {x | x ∈ I ∧ LocallyAdmissible r n x ∧ x ∈ V r n} : ℝ) /
     (Set.ncard {x | x ∈ I ∧ LocallyAdmissible r n x} : ℝ)
@@ -153,13 +156,16 @@ noncomputable def Phi (z : ℝ) : ℝ :=
 def signedSumset (n : ℕ) : Set ℝ :=
   {y | ∃ ε : ℕ → ℤ, (∀ k, -1 ≤ ε k ∧ ε k ≤ 1) ∧ ∑ k ∈ Icc 1 n, (ε k : ℝ) / k = y}
 
-/-- A point `y` is locally admissible for the signed sums when `y + H_n` is
-locally admissible for `r = 2`. -/
+/-- A real `y`, whether or not it lies in the signed sumset, is locally admissible
+for the signed sums when `y + H_n` is locally admissible for `r = 2`. Such a `y` is
+rational, since `y + H_n = b / L_n` and `H_n` is rational. -/
 def SignedLocallyAdmissible (n : ℕ) (y : ℝ) : Prop :=
   LocallyAdmissible 2 n (y + harmonic n)
 
 /-- The proportion of signed-admissible points of `I` that belong to the signed
-sumset: their number divided by the number of signed-admissible points of `I`. -/
+sumset: their number divided by the number of signed-admissible points of `I`
+(`0` when that count `Set.ncard` is `0`, which it is when `I` has none or
+infinitely many). -/
 noncomputable def signedProportion (n : ℕ) (I : Set ℝ) : ℝ :=
   (Set.ncard {y | y ∈ I ∧ SignedLocallyAdmissible n y ∧ y ∈ signedSumset n} : ℝ) /
     (Set.ncard {y | y ∈ I ∧ SignedLocallyAdmissible n y} : ℝ)

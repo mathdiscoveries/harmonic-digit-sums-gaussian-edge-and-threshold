@@ -16,6 +16,7 @@ public import HarmonicDigitSumsGaussianEdgeAndThreshold.CoverBaseC
 public import HarmonicDigitSumsGaussianEdgeAndThreshold.PrimeSumsA
 public import HarmonicDigitSumsGaussianEdgeAndThreshold.StepFour
 public import HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks
+public import HarmonicDigitSumsGaussianEdgeAndThreshold.EdgeWindow
 
 /-!
 # The main theorems
@@ -71,8 +72,9 @@ theorem sigma_asymptotic (r : ℕ) (hr : 1 ≤ r) :
 `h_n / σ → 0` and `h_n · L_n / rad(L_n) → ∞` exist. For every real `z`, every such
 sequence `h_n`, and every sequence of intervals `I_n` of length `h_n` centred at
 `μ + zσ` (open, closed or half-open: any set between the open and the closed
-interval with these end points), the proportion of locally admissible points of
-`I_n` that belong to `V_r(n)` tends to `Φ(z)`. -/
+interval with these end points), `I_n` contains at least one and only finitely
+many locally admissible points for all large `n`, and the proportion of locally
+admissible points of `I_n` that belong to `V_r(n)` tends to `Φ(z)`. -/
 theorem gaussian_edge (r : ℕ) (hr : 1 ≤ r) :
     (∃ h : ℕ → ℝ, Tendsto (fun n => h n / sigma r n) atTop (𝓝 0) ∧
         Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop) ∧
@@ -81,9 +83,16 @@ theorem gaussian_edge (r : ℕ) (hr : 1 ≤ r) :
       Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop →
       (∀ n, Set.Ioo (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2)) →
-      Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z)) :=
-  gaussian_edge_of cover_prop r hr (completion r hr)
+      (∀ᶠ n in atTop, {x | x ∈ I n ∧ LocallyAdmissible r n x}.Finite ∧
+          {x | x ∈ I n ∧ LocallyAdmissible r n x}.Nonempty) ∧
+        Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z)) :=
+  have hG := gaussian_edge_of cover_prop r hr (completion r hr)
     (sigma_sq_lower cover_prop r hr (completion r hr))
+  ⟨hG.1, fun z h I h1 h2 hI =>
+    ⟨eventually_finite_nonempty_of_tendsto
+      (A := fun n => {x | x ∈ I n ∧ LocallyAdmissible r n x ∧ x ∈ V r n})
+      (B := fun n => {x | x ∈ I n ∧ LocallyAdmissible r n x}) (hG.2 z h I h1 h2 hI),
+      hG.2 z h I h1 h2 hI⟩⟩
 
 /-- **(c), the sharp threshold.** Fix an integer `r ≥ 1` and a real `c > 0`. For all
 sufficiently large `n`, every locally admissible point of
@@ -109,10 +118,12 @@ theorem signedSumset_eq (n : ℕ) :
 /-- **(e), the assertions for signed sums.** Assertions (b), (c) and (d) for `r = 2`,
 translated by `−H_n`, with `μ = mu 2 n`, `σ = sigma 2 n` and `K = K 2 n`, and with a
 point `y` called locally admissible when `y + H_n` is locally admissible for
-`r = 2`. (i) For every real `z`, every sequence `h_n` with `h_n / σ → 0` and
-`h_n · L_n / rad(L_n) → ∞`, and every sequence of intervals `I_n` of length `h_n`
-centred at `μ + zσ − H_n` (any set between the open and the closed interval), the
-proportion of admissible points of `I_n` in the signed sumset tends to `Φ(z)`.
+`r = 2`, whether or not `y` is a signed sum. (i) For every real `z`, every sequence
+`h_n` with `h_n / σ → 0` and `h_n · L_n / rad(L_n) → ∞`, and every sequence of
+intervals `I_n` of length `h_n` centred at `μ + zσ − H_n` (any set between the open
+and the closed interval), `I_n` contains at least one and only finitely many
+admissible points for all large `n`, and the proportion of admissible points of
+`I_n` in the signed sumset tends to `Φ(z)`.
 (ii) For every real `c > 0`: for all large `n` every admissible point of
 `[c·u²/l − H_n, H_n − c·u²/l]` is a signed sum, if and only if `c > 1` (`= r/2`).
 (iii) `|signed sumset| / K = 2·H_n − 2μ + O(u^(5/4) / √n)`. -/
@@ -124,22 +135,32 @@ theorem signed_transfer :
             (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) - h n / 2)
             (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) + h n / 2)) →
-      Tendsto (fun n => signedProportion n (I n)) atTop (𝓝 (Phi z))) ∧
+      (∀ᶠ n in atTop, {y | y ∈ I n ∧ SignedLocallyAdmissible n y}.Finite ∧
+          {y | y ∈ I n ∧ SignedLocallyAdmissible n y}.Nonempty) ∧
+        Tendsto (fun n => signedProportion n (I n)) atTop (𝓝 (Phi z))) ∧
     (∀ c : ℝ, 0 < c →
       ((∀ᶠ n in atTop, ∀ y ∈ Set.Icc (c * u n ^ 2 / l n - (harmonic n : ℝ))
             ((harmonic n : ℝ) - c * u n ^ 2 / l n),
           SignedLocallyAdmissible n y → y ∈ signedSumset n) ↔ 1 < c)) ∧
     (fun n : ℕ => ((signedSumset n).ncard : ℝ) / (K 2 n : ℝ) - (2 * (harmonic n : ℝ) - 2 * mu 2 n))
       =O[atTop] (fun n : ℕ => u n ^ (5 / 4 : ℝ) / Real.sqrt n) :=
-  signed_transfer_of (gaussian_edge 2 (by norm_num)).2
+  have hS := signed_transfer_of
+    (fun z h I h1 h2 hI => ((gaussian_edge 2 (by norm_num)).2 z h I h1 h2 hI).2)
     (fun c hc => threshold 2 (by norm_num) c hc) (count 2 (by norm_num))
+  ⟨fun z h I h1 h2 hI =>
+    ⟨eventually_finite_nonempty_of_tendsto
+      (A := fun n => {y | y ∈ I n ∧ SignedLocallyAdmissible n y ∧ y ∈ signedSumset n})
+      (B := fun n => {y | y ∈ I n ∧ SignedLocallyAdmissible n y}) (hS.1 z h I h1 h2 hI),
+      hS.1 z h I h1 h2 hI⟩, hS.2⟩
 
 /-- **The whole statement for fixed `r ≥ 1`.** (a) `μ − (r/2)·E` and `W − r·E` are
 `O(u · log log u / l)`, and `σ = n^(-1/2) · u^(3/2 + ε_n)` for large `n` with
 `ε_n → 0`; (b) for every real `z`, every sequence `h_n` with `h_n / σ → 0` and
 `h_n · L_n / rad(L_n) → ∞`, and every sequence of intervals `I_n` of length `h_n`
-centred at `μ + zσ` (any set between the open and the closed interval), the
-proportion of locally admissible points of `I_n` in `V_r(n)` tends to `Φ(z)`;
+centred at `μ + zσ` (any set between the open and the closed interval), `I_n`
+contains at least one and only finitely many locally admissible points for all
+large `n`, and the proportion of locally admissible points of `I_n` in `V_r(n)`
+tends to `Φ(z)`;
 (c) for every real `c > 0`, every locally admissible point of
 `[c·u²/l, r·H_n − c·u²/l]` lies in `V_r(n)` for all large `n` if and only if
 `c > r/2`; (d) `|V_r(n)| / K − (r·H_n − 2μ) = O(u^(5/4) / √n)`. -/
@@ -155,7 +176,9 @@ theorem harmonic_digit_sums_edge (r : ℕ) (hr : 1 ≤ r) :
       Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop →
       (∀ n, Set.Ioo (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2)) →
-      Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z))) ∧
+      (∀ᶠ n in atTop, {x | x ∈ I n ∧ LocallyAdmissible r n x}.Finite ∧
+          {x | x ∈ I n ∧ LocallyAdmissible r n x}.Nonempty) ∧
+        Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z))) ∧
     (∀ c : ℝ, 0 < c →
       ((∀ᶠ n in atTop, ∀ x ∈ Set.Icc (c * u n ^ 2 / l n)
             ((r : ℝ) * (harmonic n : ℝ) - c * u n ^ 2 / l n),

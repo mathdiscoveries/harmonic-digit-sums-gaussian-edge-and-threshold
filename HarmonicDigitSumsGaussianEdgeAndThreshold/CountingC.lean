@@ -114,7 +114,7 @@ theorem log_card_numSet_le {r Z Y : ℕ} (hr : 1 ≤ r) (hZ : 1 ≤ Z) (hYZ : Y 
   have h3 := log_lcmUpto_le Y
   linarith
 
-/-- `√n = exp (log n / 2)`, in the form used to compare with `log √n = l / 2`. -/
+/-- `log √n = l / 2` for every natural `n`, used to compare with `l = log n`. -/
 theorem log_sqrt_nat {n : ℕ} : Real.log (Real.sqrt n) = l n / 2 :=
   Real.log_sqrt (Nat.cast_nonneg n)
 

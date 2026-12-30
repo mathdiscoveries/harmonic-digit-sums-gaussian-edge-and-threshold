@@ -14,10 +14,12 @@ For a top height `y` and a bottom `J`, the prime powers `q = s^a ∈ (J, y]` are
 decreasing order. The residual is `N / K_q` with an integer numerator `N`. At `q` a cover
 `B` modulo `s` of the residue `t_q · (qρ)` is subtracted as `∑_{b ∈ B} 1/(q t_q b)`; the new
 numerator is divisible by `s`, so the residual becomes a numerator over `K_{q-1} = K_q / s`.
-The descent is written as an induction on `m` from `J` up to `y`: the statement at `m`
-says that every residual `N / K_m` in `[budget, 1)` is a sum of distinct unit fractions
-with denominators dividing `K_m` and at most `3 y Ψ(y)`. Here `budget y J m` is the
-largest total that the levels in `(J, m]` can subtract.
+The descent `grid_descent` is an induction on `m` from `J` up to `y`. It assumes a cover
+function `Ψ` with `Ψ(q)(√q + 2) < q` for every real `q > J₁`, where `J₁ ≤ J`, and
+`K_J ≤ y`. Under these assumptions, for `J ≤ m ≤ y`, every residual `N / K_m` in
+`[budget y J m, 1)` is a sum of distinct unit fractions with denominators dividing `K_m`
+and at most `3 y Ψ(y)`. Here `budget y J m` is the largest total that the levels in
+`(J, m]` can subtract.
 -/
 
 @[expose] public section

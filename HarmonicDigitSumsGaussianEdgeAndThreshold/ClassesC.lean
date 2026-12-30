@@ -58,8 +58,8 @@ theorem locallyAdmissible_div_iff {r n : ℕ} {b : ℤ} :
   · intro h
     exact ⟨b, rfl, h⟩
 
-/-- Step 1d: `δ = rad(L_n) / L_n ≤ 4 / n`, since `L_n / rad(L_n)` is divisible by
-`Q_2 / 2 = 2^(⌊log₂ n⌋ − 1)` and `2^(⌊log₂ n⌋ + 1) > n`. -/
+/-- Step 1d: `δ = rad(L_n) / L_n ≤ 4 / n`. For `n ≥ 2`, `L_n / rad(L_n)` is divisible by
+`Q_2 / 2 = 2^(⌊log₂ n⌋ − 1)` and `2^(⌊log₂ n⌋ + 1) > n`; for `n = 1`, `δ = 1`. -/
 theorem delta_le (n : ℕ) (hn : 1 ≤ n) :
     (primorial n : ℝ) / (Nat.lcmUpto n : ℝ) ≤ 4 / n := by
   set Q := ∏ p ∈ Nat.primesLE n, p ^ (Nat.log p n - 1)

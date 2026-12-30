@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean",
-  "declarations_verified": 594,
-  "axioms_stdout_sha256": "e683ef3a38fe4acc2d864a7a100e5961c2cf0accf86dd7f3852129d580ca817f",
+  "declarations_verified": 609,
+  "axioms_stdout_sha256": "30b58af967db2d857e3ef4f29ffface582e3b4ef47a1c0be00e6df2e0a3c3e66",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 139,
+      "line": 140,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.K",
       "api": "Set.ncard",
@@ -52,7 +52,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 98,
+      "line": 99,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible",
       "snippet": "∃ b : ℤ, x = (b : ℝ) / (Nat.lcmUpto n : ℝ) ∧",
@@ -69,7 +69,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 151,
+      "line": 154,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Phi",
       "snippet": "∫ t in Set.Iic z, (Real.sqrt (2 * Real.pi))⁻¹ * Real.exp (-(t ^ 2) / 2)",
@@ -86,7 +86,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 151,
+      "line": 154,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Phi",
       "api": "Real.sqrt",
@@ -102,7 +102,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 82,
+      "line": 83,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.Qp",
       "api": "Nat.log",
@@ -117,7 +117,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 134,
+      "line": 135,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W",
       "api": "sSup",
@@ -133,7 +133,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 184,
+      "line": 190,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
       "snippet": "(fun n : ℕ => u n * Real.log (Real.log (u n)) / l n)",
@@ -148,7 +148,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 184,
+      "line": 190,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
       "api": "Real.log",
@@ -163,7 +163,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 183,
+      "line": 189,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic",
       "snippet": "(fun n : ℕ => W r n - (r : ℝ) * E n) =O[atTop]",
@@ -174,7 +174,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 120,
+      "line": 121,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.X",
       "snippet": "∑ p ∈ largePrimes n, d r n p (t p) / p",
@@ -189,7 +189,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 222,
+      "line": 231,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
       "snippet": "(fun n : ℕ => ((V r n).ncard : ℝ) / (K r n : ℝ) - ((r : ℝ) * (harmonic n : ℝ) - 2 * mu r n))",
@@ -204,7 +204,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 222,
+      "line": 231,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
       "api": ".ncard",
@@ -221,7 +221,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 222,
+      "line": 231,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.count",
       "snippet": "(fun n : ℕ => ((V r n).ncard : ℝ) / (K r n : ℝ) - ((r : ℝ) * (harmonic n : ℝ) - 2 * mu r n))",
@@ -232,7 +232,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 89,
+      "line": 90,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.cp",
       "snippet": "def cp (n p : ℕ) : ℕ := Nat.lcmUpto n / Qp n p",
@@ -247,7 +247,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 105,
+      "line": 106,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.d",
       "api": "sInf",
@@ -292,7 +292,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 201,
+      "line": 208,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
       "snippet": "(∃ h : ℕ → ℝ, Tendsto (fun n => h n / sigma r n) atTop (𝓝 0) ∧",
@@ -307,7 +307,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 206,
+      "line": 213,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge",
       "snippet": "(∀ n, Set.Ioo (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2) ⊆ I n ∧",
@@ -318,7 +318,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 269,
+      "line": 284,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
       "snippet": "((fun n : ℕ => mu r n - (r / 2 : ℝ) * E n) =O[atTop]",
@@ -333,7 +333,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 270,
+      "line": 285,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
       "api": "Real.log",
@@ -351,7 +351,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 269,
+      "line": 284,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge",
       "snippet": "((fun n : ℕ => mu r n - (r / 2 : ℝ) * E n) =O[atTop]",
@@ -377,7 +377,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 85,
+      "line": 86,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mp",
       "snippet": "def mp (n p : ℕ) : ℕ := n / Qp n p",
@@ -392,7 +392,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 125,
+      "line": 126,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu",
       "snippet": "(∑ᶠ t ∈ Tuples r n, X r n t) / (Tuples r n).ncard",
@@ -407,7 +407,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 125,
+      "line": 126,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu",
       "api": ".ncard",
@@ -423,7 +423,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 176,
+      "line": 182,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
       "snippet": "(fun n : ℕ => mu r n - (r / 2 : ℝ) * E n) =O[atTop]",
@@ -438,7 +438,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 177,
+      "line": 183,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
       "api": "Real.log",
@@ -453,7 +453,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 176,
+      "line": 182,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic",
       "snippet": "(fun n : ℕ => mu r n - (r / 2 : ℝ) * E n) =O[atTop]",
@@ -464,7 +464,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 145,
+      "line": 148,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.proportion",
       "snippet": "(Set.ncard {x | x ∈ I ∧ LocallyAdmissible r n x ∧ x ∈ V r n} : ℝ) /",
@@ -479,7 +479,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 145,
+      "line": 148,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.proportion",
       "api": "Set.ncard",
@@ -494,7 +494,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 130,
+      "line": 131,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
       "snippet": "Real.sqrt ((∑ᶠ t ∈ Tuples r n, (X r n t - mu r n) ^ 2) / (Tuples r n).ncard)",
@@ -509,7 +509,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 130,
+      "line": 131,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
       "api": "Real.sqrt",
@@ -526,7 +526,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 130,
+      "line": 131,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma",
       "snippet": "Real.sqrt ((∑ᶠ t ∈ Tuples r n, (X r n t - mu r n) ^ 2) / (Tuples r n).ncard)",
@@ -537,7 +537,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 191,
+      "line": 197,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic",
       "snippet": "∀ᶠ n in atTop, sigma r n = (n : ℝ) ^ (-(1 / 2 : ℝ)) * u n ^ ((3 / 2 : ℝ) + ε n)",
@@ -552,7 +552,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 165,
+      "line": 171,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
       "snippet": "(Set.ncard {y | y ∈ I ∧ SignedLocallyAdmissible n y ∧ y ∈ signedSumset n} : ℝ) /",
@@ -567,7 +567,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 165,
+      "line": 171,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
       "api": "Set.ncard",
@@ -582,7 +582,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 155,
+      "line": 158,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset",
       "snippet": "{y | ∃ ε : ℕ → ℤ, (∀ k, -1 ≤ ε k ∧ ε k ≤ 1) ∧ ∑ k ∈ Icc 1 n, (ε k : ℝ) / k = y}",
@@ -597,7 +597,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 229,
+      "line": 238,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq",
       "snippet": "signedSumset n = (fun x => x - (harmonic n : ℝ)) '' V 2 n",
@@ -608,7 +608,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 244,
+      "line": 255,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
       "snippet": "Tendsto (fun n => h n / sigma 2 n) atTop (𝓝 0) →",
@@ -623,7 +623,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 255,
+      "line": 268,
       "kind": "junk_value_api",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
       "api": ".ncard",
@@ -640,7 +640,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 246,
+      "line": 257,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer",
       "snippet": "(∀ n, Set.Ioo (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) - h n / 2)",
@@ -651,7 +651,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 215,
+      "line": 224,
       "kind": "division_operator",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
       "snippet": "(∀ᶠ n in atTop, ∀ x ∈ Set.Icc (c * u n ^ 2 / l n) ((r : ℝ) * (harmonic n : ℝ) - c * u n ^ 2 / l n),",
@@ -666,7 +666,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 215,
+      "line": 224,
       "kind": "nat_truncating_sub",
       "declaration": "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold",
       "snippet": "(∀ᶠ n in atTop, ∀ x ∈ Set.Icc (c * u n ^ 2 / l n) ((r : ℝ) * (harmonic n : ℝ) - c * u n ^ 2 / l n),",
@@ -721,12 +721,27 @@
       "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic": "∀ (r : Nat),   instLENat.le 1 r →     Asymptotics.IsBigO Filter.atTop       (fun n =>         instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)           (instHMul.hMul (instHDiv.hDiv r.cast 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))       fun n =>       instHDiv.hDiv         (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)           (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))         (HarmonicDigitSumsGaussianEdgeAndThreshold.l n)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic": "∀ (r : Nat),   instLENat.le 1 r →     Asymptotics.IsBigO Filter.atTop       (fun n =>         instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.W r n)           (instHMul.hMul r.cast (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))       fun n =>       instHDiv.hDiv         (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)           (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))         (HarmonicDigitSumsGaussianEdgeAndThreshold.l n)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic": "∀ (r : Nat),   instLENat.le 1 r →     Exists fun ε =>       And (Filter.Tendsto ε Filter.atTop (nhds 0))         (Filter.Eventually           (fun n =>             Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)               (instHMul.hMul (instHPow.hPow n.cast (Real.instNeg.neg (1 / 2)))                 (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (instHAdd.hAdd (3 / 2) (ε n)))))           Filter.atTop)",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "∀ (r : Nat),   instLENat.le 1 r →     And       (Exists fun h =>         And           (Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n))             Filter.atTop (nhds 0))           (Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop             Filter.atTop))       (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),         Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)) Filter.atTop             (nhds 0) →           Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop               Filter.atTop →             (∀ (n : Nat),                 And                   (Set.instLE.le                     (Set.Ioo                       (instHSub.hSub                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))                       (instHAdd.hAdd                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2)))                     (I n))                   (Set.instLE.le (I n)                     (Set.Icc                       (instHSub.hSub                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))                       (instHAdd.hAdd                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))))) →               Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop                 (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z)))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "∀ (r : Nat),   instLENat.le 1 r →     And       (Exists fun h =>         And           (Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n))             Filter.atTop (nhds 0))           (Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop             Filter.atTop))       (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),         Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)) Filter.atTop             (nhds 0) →           Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop               Filter.atTop →             (∀ (n : Nat),                 And                   (Set.instLE.le                     (Set.Ioo                       (instHSub.hSub                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))                       (instHAdd.hAdd                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2)))                     (I n))                   (Set.instLE.le (I n)                     (Set.Icc                       (instHSub.hSub                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))                       (instHAdd.hAdd                         (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                           (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                         (instHDiv.hDiv (h n) 2))))) →               And                 (Filter.Eventually                   (fun n =>                     And                       (Set.ofPred fun x =>                           And (Set.instMembership.mem (I n) x)                             (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Finite                       (Set.ofPred fun x =>                           And (Set.instMembership.mem (I n) x)                             (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Nonempty)                   Filter.atTop)                 (Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop                   (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))))",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold": "∀ (r : Nat),   instLENat.le 1 r →     ∀ (c : Real),       Real.instLT.lt 0 c →         Iff           (Filter.Eventually             (fun n =>               ∀ (x : Real),                 Set.instMembership.mem                     (Set.Icc                       (instHDiv.hDiv (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                         (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))                       (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)                         (instHDiv.hDiv                           (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))))                     x →                   HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x →                     Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) x)             Filter.atTop)           (Real.instLT.lt (instHDiv.hDiv r.cast 2) c)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.count": "∀ (r : Nat),   instLENat.le 1 r →     Asymptotics.IsBigO Filter.atTop       (fun n =>         instHSub.hSub           (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard.cast             (HarmonicDigitSumsGaussianEdgeAndThreshold.K r n).cast)           (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)             (instHMul.hMul 2 (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n))))       fun n => instHDiv.hDiv (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (5 / 4)) n.cast.sqrt",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq": "∀ (n : Nat),   Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n)     (Set.image (fun x => instHSub.hSub x (harmonic n).cast) (HarmonicDigitSumsGaussianEdgeAndThreshold.V 2 n))",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "And   (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),     Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)) Filter.atTop         (nhds 0) →       Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop           Filter.atTop →         (∀ (n : Nat),             And               (Set.instLE.le                 (Set.Ioo                   (instHSub.hSub                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))                   (instHAdd.hAdd                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2)))                 (I n))               (Set.instLE.le (I n)                 (Set.Icc                   (instHSub.hSub                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))                   (instHAdd.hAdd                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))))) →           Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion n (I n)) Filter.atTop             (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z)))   (And     (∀ (c : Real),       Real.instLT.lt 0 c →         Iff           (Filter.Eventually             (fun n =>               ∀ (y : Real),                 Set.instMembership.mem                     (Set.Icc                       (instHSub.hSub                         (instHDiv.hDiv                           (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))                         (harmonic n).cast)                       (instHSub.hSub (harmonic n).cast                         (instHDiv.hDiv                           (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))))                     y →                   HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y →                     Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n) y)             Filter.atTop)           (Real.instLT.lt 1 c))     (Asymptotics.IsBigO Filter.atTop       (fun n =>         instHSub.hSub           (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n).ncard.cast             (HarmonicDigitSumsGaussianEdgeAndThreshold.K 2 n).cast)           (instHSub.hSub (instHMul.hMul 2 (harmonic n).cast)             (instHMul.hMul 2 (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n))))       fun n => instHDiv.hDiv (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (5 / 4)) n.cast.sqrt))",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "∀ (r : Nat),   instLENat.le 1 r →     And       (Asymptotics.IsBigO Filter.atTop         (fun n =>           instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)             (instHMul.hMul (instHDiv.hDiv r.cast 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))         fun n =>         instHDiv.hDiv           (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)             (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))       (And         (Asymptotics.IsBigO Filter.atTop           (fun n =>             instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.W r n)               (instHMul.hMul r.cast (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))           fun n =>           instHDiv.hDiv             (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)               (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))             (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))         (And           (Exists fun ε =>             And (Filter.Tendsto ε Filter.atTop (nhds 0))               (Filter.Eventually                 (fun n =>                   Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)                     (instHMul.hMul (instHPow.hPow n.cast (Real.instNeg.neg (1 / 2)))                       (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (instHAdd.hAdd (3 / 2) (ε n)))))                 Filter.atTop))           (And             (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),               Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n))                   Filter.atTop (nhds 0) →                 Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast)                     Filter.atTop Filter.atTop →                   (∀ (n : Nat),                       And                         (Set.instLE.le                           (Set.Ioo                             (instHSub.hSub                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))                             (instHAdd.hAdd                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2)))                           (I n))                         (Set.instLE.le (I n)                           (Set.Icc                             (instHSub.hSub                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))                             (instHAdd.hAdd                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))))) →                     Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n))                       Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z)))             (And               (∀ (c : Real),                 Real.instLT.lt 0 c →                   Iff                     (Filter.Eventually                       (fun n =>                         ∀ (x : Real),                           Set.instMembership.mem                               (Set.Icc                                 (instHDiv.hDiv                                   (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                                   (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))                                 (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)                                   (instHDiv.hDiv                                     (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                                     (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))))                               x →                             HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x →                               Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) x)                       Filter.atTop)                     (Real.instLT.lt (instHDiv.hDiv r.cast 2) c))               (Asymptotics.IsBigO Filter.atTop                 (fun n =>                   instHSub.hSub                     (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard.cast                       (HarmonicDigitSumsGaussianEdgeAndThreshold.K r n).cast)                     (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)                       (instHMul.hMul 2 (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n))))                 fun n =>                 instHDiv.hDiv (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (5 / 4)) n.cast.sqrt)))))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "And   (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),     Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)) Filter.atTop         (nhds 0) →       Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast) Filter.atTop           Filter.atTop →         (∀ (n : Nat),             And               (Set.instLE.le                 (Set.Ioo                   (instHSub.hSub                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))                   (instHAdd.hAdd                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2)))                 (I n))               (Set.instLE.le (I n)                 (Set.Icc                   (instHSub.hSub                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))                   (instHAdd.hAdd                     (instHSub.hSub                       (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)                         (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n)))                       (harmonic n).cast)                     (instHDiv.hDiv (h n) 2))))) →           And             (Filter.Eventually               (fun n =>                 And                   (Set.ofPred fun y =>                       And (Set.instMembership.mem (I n) y)                         (HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y)).Finite                   (Set.ofPred fun y =>                       And (Set.instMembership.mem (I n) y)                         (HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y)).Nonempty)               Filter.atTop)             (Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion n (I n)) Filter.atTop               (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))))   (And     (∀ (c : Real),       Real.instLT.lt 0 c →         Iff           (Filter.Eventually             (fun n =>               ∀ (y : Real),                 Set.instMembership.mem                     (Set.Icc                       (instHSub.hSub                         (instHDiv.hDiv                           (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))                         (harmonic n).cast)                       (instHSub.hSub (harmonic n).cast                         (instHDiv.hDiv                           (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))))                     y →                   HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y →                     Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n) y)             Filter.atTop)           (Real.instLT.lt 1 c))     (Asymptotics.IsBigO Filter.atTop       (fun n =>         instHSub.hSub           (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n).ncard.cast             (HarmonicDigitSumsGaussianEdgeAndThreshold.K 2 n).cast)           (instHSub.hSub (instHMul.hMul 2 (harmonic n).cast)             (instHMul.hMul 2 (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n))))       fun n => instHDiv.hDiv (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (5 / 4)) n.cast.sqrt))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "∀ (r : Nat),   instLENat.le 1 r →     And       (Asymptotics.IsBigO Filter.atTop         (fun n =>           instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)             (instHMul.hMul (instHDiv.hDiv r.cast 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))         fun n =>         instHDiv.hDiv           (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)             (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))           (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))       (And         (Asymptotics.IsBigO Filter.atTop           (fun n =>             instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.W r n)               (instHMul.hMul r.cast (HarmonicDigitSumsGaussianEdgeAndThreshold.E n)))           fun n =>           instHDiv.hDiv             (instHMul.hMul (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)               (Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n))))             (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))         (And           (Exists fun ε =>             And (Filter.Tendsto ε Filter.atTop (nhds 0))               (Filter.Eventually                 (fun n =>                   Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)                     (instHMul.hMul (instHPow.hPow n.cast (Real.instNeg.neg (1 / 2)))                       (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (instHAdd.hAdd (3 / 2) (ε n)))))                 Filter.atTop))           (And             (∀ (z : Real) (h : Nat → Real) (I : Nat → Set Real),               Filter.Tendsto (fun n => instHDiv.hDiv (h n) (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n))                   Filter.atTop (nhds 0) →                 Filter.Tendsto (fun n => instHDiv.hDiv (instHMul.hMul (h n) n.lcmUpto.cast) (primorial n).cast)                     Filter.atTop Filter.atTop →                   (∀ (n : Nat),                       And                         (Set.instLE.le                           (Set.Ioo                             (instHSub.hSub                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))                             (instHAdd.hAdd                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2)))                           (I n))                         (Set.instLE.le (I n)                           (Set.Icc                             (instHSub.hSub                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))                             (instHAdd.hAdd                               (instHAdd.hAdd (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)                                 (instHMul.hMul z (HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n)))                               (instHDiv.hDiv (h n) 2))))) →                     And                       (Filter.Eventually                         (fun n =>                           And                             (Set.ofPred fun x =>                                 And (Set.instMembership.mem (I n) x)                                   (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Finite                             (Set.ofPred fun x =>                                 And (Set.instMembership.mem (I n) x)                                   (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Nonempty)                         Filter.atTop)                       (Filter.Tendsto (fun n => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n))                         Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))))             (And               (∀ (c : Real),                 Real.instLT.lt 0 c →                   Iff                     (Filter.Eventually                       (fun n =>                         ∀ (x : Real),                           Set.instMembership.mem                               (Set.Icc                                 (instHDiv.hDiv                                   (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                                   (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))                                 (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)                                   (instHDiv.hDiv                                     (instHMul.hMul c (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) 2))                                     (HarmonicDigitSumsGaussianEdgeAndThreshold.l n))))                               x →                             HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x →                               Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) x)                       Filter.atTop)                     (Real.instLT.lt (instHDiv.hDiv r.cast 2) c))               (Asymptotics.IsBigO Filter.atTop                 (fun n =>                   instHSub.hSub                     (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard.cast                       (HarmonicDigitSumsGaussianEdgeAndThreshold.K r n).cast)                     (instHSub.hSub (instHMul.hMul r.cast (harmonic n).cast)                       (instHMul.hMul 2 (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n))))                 fun n =>                 instHDiv.hDiv (instHPow.hPow (HarmonicDigitSumsGaussianEdgeAndThreshold.u n) (5 / 4)) n.cast.sqrt)))))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.Phi_pos": "∀ (z : Real), Real.instLT.lt 0 (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z)",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.eventually_finite_nonempty_of_tendsto": "∀ {A B : Nat → Set Real} {z : Real},   Filter.Tendsto (fun n => instHDiv.hDiv (A n).ncard.cast (B n).ncard.cast) Filter.atTop       (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z)) →     Filter.Eventually (fun n => And (B n).Finite (B n).Nonempty) Filter.atTop",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_finite_of_subset_Icc": "∀ (r n : Nat) {I : Set Real} {a c : Real},   Set.instLE.le I (Set.Icc a c) →     (Set.ofPred fun x =>         And (Set.instMembership.mem I x) (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Finite",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_intCast": "∀ (r n : Nat) (k : Int), HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n k.cast",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_infinite_of_not_bddAbove": "∀ (r n : Nat) {I : Set Real},   I.OrdConnected →     I.Nonempty →       Not (BddAbove I) →         (Set.ofPred fun x =>             And (Set.instMembership.mem I x)               (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Infinite",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_infinite_of_not_bddBelow": "∀ (r n : Nat) {I : Set Real},   I.OrdConnected →     I.Nonempty →       Not (BddBelow I) →         (Set.ofPred fun x =>             And (Set.instMembership.mem I x)               (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x)).Infinite",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.mem_S_of_mp_eq_one": "∀ {r n p : Nat} [NeZero p],   Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.mp n p) 1 →     instLENat.le p (instHAdd.hAdd r 1) →       ∀ (s : ZMod p), Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.S r n p) s",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.admissible_two_iff": "∀ {r : Nat},   instLENat.le 1 r →     ∀ (x : Real),       Iff (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r 2 x)         (Exists fun b => Eq x (instHDiv.hDiv b.cast 2))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.no_admissible_Icc_eighth_quarter": "∀ (r : Nat),   Not     (Exists fun x =>       And (Set.instMembership.mem (Set.Icc (1 / 8) (1 / 4)) x)         (HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r 2 x))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.sixth_not_mem_V": "Not (Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.V 2 3) (1 / 6))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.neg_five_thirds_not_mem_signedSumset": "Not (Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset 3) (-5 / 3))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.neg_five_thirds_signedAdmissible": "HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible 3 (-5 / 3)",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.d_zero": "∀ (r n p : Nat), Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.d r n p 0) 0",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.E0_zero": "∀ (r n : Nat), Eq (HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks.E0 r n 0) 0",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.d_div_le_dilate_two": "∀ {r n : Nat},   instLENat.le 1 r →     ∀ {F : Nat},       instLENat.le 1 F →         HarmonicDigitSumsGaussianEdgeAndThreshold.CoverAt n F →           ∀ {p : Nat},             SetLike.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.largePrimes n) p →               instLENat.le p (instHDiv.hDiv n F) →                 ∀ (s : ZMod p),                   Real.instLE.le (instHDiv.hDiv (HarmonicDigitSumsGaussianEdgeAndThreshold.d r n p s) p.cast)                     (instHDiv.hDiv (instHMul.hMul 2 F.cast) n.cast)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.AL_ge": "∀ {N : Nat},   instLENat.le 1 N → Real.instLE.le (instHSub.hSub (Real.log N.cast) 1) (HarmonicDigitSumsGaussianEdgeAndThreshold.AL N)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.AL_le": "∀ {N : Nat},   instLENat.le 1 N →     Real.instLE.le (HarmonicDigitSumsGaussianEdgeAndThreshold.AL N)       (instHAdd.hAdd (Real.log N.cast) (instHAdd.hAdd (Real.log 4) 4))",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.AL_sub_AP_le": "∀ (N : Nat),   Real.instLE.le     (instHSub.hSub (HarmonicDigitSumsGaussianEdgeAndThreshold.AL N) (HarmonicDigitSumsGaussianEdgeAndThreshold.AP N)) 16",
@@ -1306,7 +1321,7 @@
       "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.zero_mem_S": "∀ (r n p : Nat), Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.S r n p) 0",
       "HarmonicDigitSumsGaussianEdgeAndThresholdSanity.zero_mem_Tuples": "Set.instMembership.mem (HarmonicDigitSumsGaussianEdgeAndThreshold.Tuples 1 3) fun x => 0"
     },
-    "verify_axiom_queries_count": 594,
+    "verify_axiom_queries_count": 609,
     "trusted_definition_surface": [
       "HarmonicDigitSumsGaussianEdgeAndThreshold.AL (HarmonicDigitSumsGaussianEdgeAndThreshold.Mertens)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.AP (HarmonicDigitSumsGaussianEdgeAndThreshold.Mertens)",
@@ -1443,23 +1458,23 @@
       "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic": "∀ (r : ℕ), 1 ≤ r → (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n - ↑r / 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic": "∀ (r : ℕ), 1 ≤ r → (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.W r n - ↑r * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic": "∀ (r : ℕ), 1 ≤ r → ∃ (ε : ℕ → ℝ), Filter.Tendsto ε Filter.atTop (nhds 0) ∧ ∀ᶠ (n : ℕ) in Filter.atTop, HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n = ↑n ^ (-(1 / 2)) * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (3 / 2 + ε n)",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "∀ (r : ℕ), 1 ≤ r → (∃ (h : ℕ → ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop) ∧ ∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2)) → Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "∀ (r : ℕ), 1 ≤ r → (∃ (h : ℕ → ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop) ∧ ∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2)) → (∀ᶠ (n : ℕ) in Filter.atTop, {x : ℝ | x ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x}.Finite ∧ {x : ℝ | x ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x}.Nonempty) ∧ Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold": "∀ (r : ℕ), 1 ≤ r → ∀ (c : ℝ), 0 < c → ((∀ᶠ (n : ℕ) in Filter.atTop, ∀ x ∈ Set.Icc (c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) (↑r * ↑(harmonic n) - c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n), HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x → x ∈ HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) ↔ ↑r / 2 < c)",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.count": "∀ (r : ℕ), 1 ≤ r → (fun (n : ℕ) => ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard / ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.K r n) - (↑r * ↑(harmonic n) - 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (5 / 4) / √↑n",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq": "∀ (n : ℕ), HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n = (fun (x : ℝ) => x - ↑(harmonic n)) '' HarmonicDigitSumsGaussianEdgeAndThreshold.V 2 n",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "(∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) + h n / 2)) → Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))) ∧ (∀ (c : ℝ), 0 < c → ((∀ᶠ (n : ℕ) in Filter.atTop, ∀ y ∈ Set.Icc (c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n - ↑(harmonic n)) (↑(harmonic n) - c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n), HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y → y ∈ HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n) ↔ 1 < c)) ∧ (fun (n : ℕ) => ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n).ncard / ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.K 2 n) - (2 * ↑(harmonic n) - 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (5 / 4) / √↑n",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "∀ (r : ℕ), 1 ≤ r → ((fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n - ↑r / 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) ∧ ((fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.W r n - ↑r * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) ∧ (∃ (ε : ℕ → ℝ), Filter.Tendsto ε Filter.atTop (nhds 0) ∧ ∀ᶠ (n : ℕ) in Filter.atTop, HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n = ↑n ^ (-(1 / 2)) * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (3 / 2 + ε n)) ∧ (∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2)) → Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))) ∧ (∀ (c : ℝ), 0 < c → ((∀ᶠ (n : ℕ) in Filter.atTop, ∀ x ∈ Set.Icc (c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) (↑r * ↑(harmonic n) - c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n), HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x → x ∈ HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) ↔ ↑r / 2 < c)) ∧ (fun (n : ℕ) => ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard / ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.K r n) - (↑r * ↑(harmonic n) - 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (5 / 4) / √↑n"
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "(∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma 2 n - ↑(harmonic n) + h n / 2)) → (∀ᶠ (n : ℕ) in Filter.atTop, {y : ℝ | y ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y}.Finite ∧ {y : ℝ | y ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y}.Nonempty) ∧ Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))) ∧ (∀ (c : ℝ), 0 < c → ((∀ᶠ (n : ℕ) in Filter.atTop, ∀ y ∈ Set.Icc (c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n - ↑(harmonic n)) (↑(harmonic n) - c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n), HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible n y → y ∈ HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n) ↔ 1 < c)) ∧ (fun (n : ℕ) => ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset n).ncard / ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.K 2 n) - (2 * ↑(harmonic n) - 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.mu 2 n)) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (5 / 4) / √↑n",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "∀ (r : ℕ), 1 ≤ r → ((fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n - ↑r / 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) ∧ ((fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.W r n - ↑r * HarmonicDigitSumsGaussianEdgeAndThreshold.E n) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n * Real.log (Real.log (HarmonicDigitSumsGaussianEdgeAndThreshold.u n)) / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) ∧ (∃ (ε : ℕ → ℝ), Filter.Tendsto ε Filter.atTop (nhds 0) ∧ ∀ᶠ (n : ℕ) in Filter.atTop, HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n = ↑n ^ (-(1 / 2)) * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (3 / 2 + ε n)) ∧ (∀ (z : ℝ) (h : ℕ → ℝ) (I : ℕ → Set ℝ), Filter.Tendsto (fun (n : ℕ) => h n / HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => h n * ↑n.lcmUpto / ↑(primorial n)) Filter.atTop Filter.atTop → (∀ (n : ℕ), Set.Ioo (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2) ⊆ I n ∧ I n ⊆ Set.Icc (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n - h n / 2) (HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n + z * HarmonicDigitSumsGaussianEdgeAndThreshold.sigma r n + h n / 2)) → (∀ᶠ (n : ℕ) in Filter.atTop, {x : ℝ | x ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x}.Finite ∧ {x : ℝ | x ∈ I n ∧ HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x}.Nonempty) ∧ Filter.Tendsto (fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.proportion r n (I n)) Filter.atTop (nhds (HarmonicDigitSumsGaussianEdgeAndThreshold.Phi z))) ∧ (∀ (c : ℝ), 0 < c → ((∀ᶠ (n : ℕ) in Filter.atTop, ∀ x ∈ Set.Icc (c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n) (↑r * ↑(harmonic n) - c * HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ 2 / HarmonicDigitSumsGaussianEdgeAndThreshold.l n), HarmonicDigitSumsGaussianEdgeAndThreshold.LocallyAdmissible r n x → x ∈ HarmonicDigitSumsGaussianEdgeAndThreshold.V r n) ↔ ↑r / 2 < c)) ∧ (fun (n : ℕ) => ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.V r n).ncard / ↑(HarmonicDigitSumsGaussianEdgeAndThreshold.K r n) - (↑r * ↑(harmonic n) - 2 * HarmonicDigitSumsGaussianEdgeAndThreshold.mu r n)) =O[Filter.atTop] fun (n : ℕ) => HarmonicDigitSumsGaussianEdgeAndThreshold.u n ^ (5 / 4) / √↑n"
     },
     "statement_sha256": {
       "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic": "406b6fbfe1bb08b5bcbe5a5f31b56f8a3adab94a763642b46e71a99d7fe88f70",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.W_asymptotic": "db7e6f6715a801a30508ed46c297d3d0880af26e25a7815612f9f447defc3e40",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.sigma_asymptotic": "c4736cdcb681f092e0df4858598461792731235de717fc96d8787bc3cfa470bd",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "47c459dd5cb028a2f06a2b84e0f8974b5b2059e54a812b674ef4e9371a40a358",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.gaussian_edge": "ad0cb64141525c93422fbea36c9d8bb2aefffd20662ac10f9f5075688ad9722b",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.threshold": "9b886de76b12326998d7fd5ff52e598a1d6b7c1b6635b0c58ddb163ba30d04d5",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.count": "251a54b8fdf8250747294c64020da144bb3767fa772e932cb70abfbeb77f15b7",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset_eq": "4b8ac876c6b3162c7bd9af7d0eb9e64efa4319091e3042ac5c52e266c9523e29",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "1ae55259802e39c27e70c0a072081ae3d2374a27a4037624fde38a3fc12f46f4",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "ff2d088bff9765384d743c38d907c5bbe5f185b8416cb7b017aeef4baa65a152"
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.signed_transfer": "a036e01fbe155695eefe39d546d48197d759a9ed608032edd9c1b85b80a93d28",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.harmonic_digit_sums_edge": "624b42c173ea8c5d406f01a8e51104f3d056c53bdd98417a45b44167e5df3fc2"
     },
     "binders": {
       "HarmonicDigitSumsGaussianEdgeAndThreshold.mu_asymptotic": 2,
@@ -1572,8 +1587,8 @@
       "HarmonicDigitSumsGaussianEdgeAndThreshold.cp",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.K",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion"
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible"
     ],
     "domain_model_surface": [
       "HarmonicDigitSumsGaussianEdgeAndThreshold.l",
@@ -1598,8 +1613,8 @@
       "HarmonicDigitSumsGaussianEdgeAndThreshold.cp",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.K",
       "HarmonicDigitSumsGaussianEdgeAndThreshold.signedSumset",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible",
-      "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion"
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.signedProportion",
+      "HarmonicDigitSumsGaussianEdgeAndThreshold.SignedLocallyAdmissible"
     ],
     "footguns": [
       {
@@ -3119,15 +3134,15 @@
   "target": "HarmonicDigitSumsGaussianEdgeAndThreshold",
   "spec_file": "Challenge.lean",
   "sanity_file": "HarmonicDigitSumsGaussianEdgeAndThreshold/Sanity.lean",
-  "source_files": 52,
-  "sources_sha256": "573c3c388404aabef06b4b09866a84d5547500977da7e8f270506831f70bd904",
+  "source_files": 53,
+  "sources_sha256": "7e1c544fdc25dd0a5b327f7d1a9ae6a919805949c0f6730c4e51259420953f15",
   "per_file_sha256": {
     "HarmonicDigitSumsGaussianEdgeAndThreshold.lean": "b3445075d3643dc03b6968eee2794ce6da168b4f9be1841c01e84e71913650e8",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean": "441a167443ecf2e136f63e02e47bac22f415b76ca5552a67e1f7949e8da83fd7",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsAsymp.lean": "3772fa361c809599610d4ea03996a5e6d52f606c46c4576571e7e9846d114b76",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsHeight.lean": "99c62582fec8d58358548c78f4bf8b14774c9eac9828d347b0195d2984c43f78",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLocal.lean": "166bef5463ed41bf0b14d3929c6082ab3e7a89c075203d4151cf2c25101569ef",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLower.lean": "45609ac39b69522b8fe6b726fd6b8ce1427d36806947110469c4cee7d8309259",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLower.lean": "969cc36149235cf57ae2b948f896043be856635fd7e6fa9d15755563693b79e3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsMain.lean": "897aa656f5cea82fd5493b919f4351b9509a694a23199d5d5ba8a8fd6d7624e6",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsUpper.lean": "7575cca05f362117d08b168e2293f391e9cc710a992bd4aabeb1b7d073625714",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsVar.lean": "84cec3a7b7e58f73ec18721c71623ccf23b74aba3b1c5e9a269144ac4e642462",
@@ -3136,53 +3151,54 @@
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CLTFactor.lean": "dfafbf3335d0d04c8393bd8e99b12ac3606a86c202082832c06b7c1a37388046",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesA.lean": "f74adc027060bee9b774803ef7164ae527d9afff922c5b0425f0dc17193fddd3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesB.lean": "205f7ac58a351963c12cfd6b39058e848115f43023dbe67e8be1f7c7d14ac971",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesC.lean": "1e521f536df2551e6d9537831b500386feb80836ac4e645f5c364b21406b8467",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesC.lean": "0c4293e959e73ace45ff3ffe25e19f9cd69e1f4b11240d105f24f79755ebf7df",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionA.lean": "b0ce9ef17848462413d96439974b248bb76c8b7bfd938531d46c45f774be13b4",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionB.lean": "a721f68d7c882db8c853f334f13747d293094fec88bb4a2c4496b684c2271bfd",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionB.lean": "6680b3a899f4d005319dec1a15e9d624d7bad4daa1dd03cfe7580ccb527766b8",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionC.lean": "1dd01d355c0718af9f5ee8609f195a53e963bf68dfbda68527dddb2fe9bb4dda",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionD.lean": "193a9f95fa5545a72239f35321dc69ca1db0b821bec2681b53363fc2b868ca52",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionE.lean": "3b54f6858bcc3bd879527a9bc8a7496a50481afa6f7cf6cb22a869447b9949d3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionF.lean": "f6871fa5a0e70c4ad227c09504dcbf7aa0dd5b44a56a127b0a1715ba5f9e0d62",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionG.lean": "0c924b0319af318b80faf8128d02b080d4f3cb22885ba6d25679b420eea2dc4a",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionH.lean": "3308cb3aa8afd1a96c8d0240ce047e3375d6067e880293d1ce84b628d922eddb",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionG.lean": "17c4eb50ad0ee916f5f58d435057f44714cf0786a3bb479e4fbfc810cc193df5",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionH.lean": "1f46289ff2de26064d73975d85cdbc18c81cc9a033c9966524791e42e5a502ab",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionI.lean": "2d2bfd784f90d50067c2c7f2f97520bc2689a9be34da4f911a57448e64c8e854",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingA.lean": "6a5bb4845d63f4640495d96d0ea827404eee6f85ce3996a317b90d893516beda",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingB.lean": "0d2e8e381820253f5c5d8a5f5e30e0ac79eea1eb9e10b0b57ad67140aa5867a4",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingC.lean": "eb063361377099bf14e0524444903859c1162725b90e706010c1e183a53427df",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingC.lean": "03a6541e468c7aae5702f778bfb7e60beae93f3b35a3227b9efb9a01af3bb1da",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseA.lean": "47302991ad3155b4ee074b55c34d9ec8cb93b854c530614c42a137d1107d6ecf",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseB.lean": "3c98925dc3ff7b3ff27d4cded668aa38ff2430357845b51745e9d003a1a6c47d",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseC.lean": "60163a4bca05d1fb300dc04cf66806b9ddec42bdd1b1841f522ca78dca847c5b",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverFinal.lean": "d007815adb313033de64e374f8042436306459be086855d22c415f42da804c4b",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverGrid.lean": "3aa9b48033fb30e6fb302092a908bb95e5f239c1ea218808ab48b0b81c2f95d5",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverRound.lean": "8fd640b7142d0d39ac92de529960531f0f42aca2875d48094898e6688f1cdf2e",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverStep.lean": "5895737576c14c2f0a6654c6f06d2fd0023a2bc61c6c65192872dc10d10fd730",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean": "0fe2910733ca95ad070984b60f198b0faebd99d2f9378f3bdcb7058b95fe6695",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverRound.lean": "35c89421319bb543426a588d82b15d38c4c8c88f03910bacfb924f6b6bb5538f",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverStep.lean": "c517f795bf0d199bd0a10c49b427d3eb18456303637f96c3e73096ad6b59ed61",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean": "10bc9a65f499bd18b26b5ed599ea40f66a7879c27939ebdb380b02898db0abbf",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeA.lean": "6c3b6089b2380c28581bdc48477f55d8d05a7a16c3435310faea1a6bb5e6d390",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeCount.lean": "ebe639e92a010e2d99f6249ad5c491a39a21ff8a033d228a8b2e70188692e61f",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean": "cd6a0f52fe0458b3365b509d5040dfc2cd4476d1e18383666e324b7f0b16a50c",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeCount.lean": "62fb61c42868a75e18d226e8a17ed37ce37a8b51c0a7395385d50f1cf3d8f453",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigma.lean": "914754ad947781aeeb7c10dbb9f4c7a9b363e5271f1715c4f59b86ee49b272e0",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigned.lean": "5726f54b050d24d2d2b7484aa9fd865b1ca9439f7623d47dbe254393d5e0004b",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeThreshold.lean": "ecac3e1777a968fe96149427defb83dde322d42f071059aeb4c16f9293032662",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": "14b0bc37e0bf126b6a326c4a3f4505d63b7dc078d05c74a6441f7c73987f6a8e",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigned.lean": "70ba0eb57599791272b7934f98d3acd0cc67f0796240dd67e0ce13ef6f86bae1",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeThreshold.lean": "21a40907edfbb0123db5ea6eccf5057665190dddbd267abdd05a29e62770bbcb",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeWindow.lean": "6fd3abf7b5a82c8f3dd2a8c3752616cea8c4cf9f5b91039091f0281ef557a67a",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": "62f8ac1333fa58e277c378ed33caf8da4467d70ea8d34cca2a7feaefd260f474",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Mertens.lean": "94acde9c78cc6ae916970e0c290fb2847c8496cf65b8b0a5ae3fc20fd0dc937f",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Necessity.lean": "8cac5abfb38662f75556cc7b4e979d50f4fa528380639c0e902ea49bbf0ce0df",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsA.lean": "9d82fd8b4b52cfb94a976df4a7a61115717917aec26fb98f11a3a3b6449a8e9c",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsA.lean": "8e65306f6c590bfac5cacca059fc476dcc0ca25824d7423ed9476e04239aabb1",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsB.lean": "e11aecd3817e39e2c4b8e2f6a2414a86646dd34d725190b7db8c5942c04a4c8a",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Product.lean": "56f537d7defaab63c5add5218c882fcd89f62ca39c8ee7c9bd4fd597a488cc18",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Remarks.lean": "6338faa4294105067259b66a4d8624ddf35f4c4470a987e743ad00f879102013",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Sanity.lean": "0232691d32ae6bbe69bd4bdfb8d3c22f40312eb5a590a78f999d11f73a7ad70d",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Statements.lean": "49596a14a2e97be27e9b79556fa742dd793170e8095c17c5655b07a59b0ae714",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/StepFour.lean": "b4455f56d5c1bc1e8264761ad6bdd467b25acdf33e1cc40f76d1783d54e46d0f",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean": "8569f4ee7ed8f637f53a8024fe6067cf0b85d827719ef74fd2d063d3e174cbc4"
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean": "8799c5e0b381080bd7e23b73003fe2753126c63e9c59ea26d92f3b5da20b2559"
   },
   "inputs_sha256": {
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean": "8569f4ee7ed8f637f53a8024fe6067cf0b85d827719ef74fd2d063d3e174cbc4",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean": "8799c5e0b381080bd7e23b73003fe2753126c63e9c59ea26d92f3b5da20b2559",
     "HarmonicDigitSumsGaussianEdgeAndThreshold.lean": "b3445075d3643dc03b6968eee2794ce6da168b4f9be1841c01e84e71913650e8",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean": "441a167443ecf2e136f63e02e47bac22f415b76ca5552a67e1f7949e8da83fd7",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsAsymp.lean": "3772fa361c809599610d4ea03996a5e6d52f606c46c4576571e7e9846d114b76",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsHeight.lean": "99c62582fec8d58358548c78f4bf8b14774c9eac9828d347b0195d2984c43f78",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLocal.lean": "166bef5463ed41bf0b14d3929c6082ab3e7a89c075203d4151cf2c25101569ef",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLower.lean": "45609ac39b69522b8fe6b726fd6b8ce1427d36806947110469c4cee7d8309259",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLower.lean": "969cc36149235cf57ae2b948f896043be856635fd7e6fa9d15755563693b79e3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsMain.lean": "897aa656f5cea82fd5493b919f4351b9509a694a23199d5d5ba8a8fd6d7624e6",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsUpper.lean": "7575cca05f362117d08b168e2293f391e9cc710a992bd4aabeb1b7d073625714",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsVar.lean": "84cec3a7b7e58f73ec18721c71623ccf23b74aba3b1c5e9a269144ac4e642462",
@@ -3191,37 +3207,38 @@
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CLTFactor.lean": "dfafbf3335d0d04c8393bd8e99b12ac3606a86c202082832c06b7c1a37388046",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesA.lean": "f74adc027060bee9b774803ef7164ae527d9afff922c5b0425f0dc17193fddd3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesB.lean": "205f7ac58a351963c12cfd6b39058e848115f43023dbe67e8be1f7c7d14ac971",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesC.lean": "1e521f536df2551e6d9537831b500386feb80836ac4e645f5c364b21406b8467",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesC.lean": "0c4293e959e73ace45ff3ffe25e19f9cd69e1f4b11240d105f24f79755ebf7df",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionA.lean": "b0ce9ef17848462413d96439974b248bb76c8b7bfd938531d46c45f774be13b4",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionB.lean": "a721f68d7c882db8c853f334f13747d293094fec88bb4a2c4496b684c2271bfd",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionB.lean": "6680b3a899f4d005319dec1a15e9d624d7bad4daa1dd03cfe7580ccb527766b8",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionC.lean": "1dd01d355c0718af9f5ee8609f195a53e963bf68dfbda68527dddb2fe9bb4dda",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionD.lean": "193a9f95fa5545a72239f35321dc69ca1db0b821bec2681b53363fc2b868ca52",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionE.lean": "3b54f6858bcc3bd879527a9bc8a7496a50481afa6f7cf6cb22a869447b9949d3",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionF.lean": "f6871fa5a0e70c4ad227c09504dcbf7aa0dd5b44a56a127b0a1715ba5f9e0d62",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionG.lean": "0c924b0319af318b80faf8128d02b080d4f3cb22885ba6d25679b420eea2dc4a",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionH.lean": "3308cb3aa8afd1a96c8d0240ce047e3375d6067e880293d1ce84b628d922eddb",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionG.lean": "17c4eb50ad0ee916f5f58d435057f44714cf0786a3bb479e4fbfc810cc193df5",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionH.lean": "1f46289ff2de26064d73975d85cdbc18c81cc9a033c9966524791e42e5a502ab",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionI.lean": "2d2bfd784f90d50067c2c7f2f97520bc2689a9be34da4f911a57448e64c8e854",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingA.lean": "6a5bb4845d63f4640495d96d0ea827404eee6f85ce3996a317b90d893516beda",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingB.lean": "0d2e8e381820253f5c5d8a5f5e30e0ac79eea1eb9e10b0b57ad67140aa5867a4",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingC.lean": "eb063361377099bf14e0524444903859c1162725b90e706010c1e183a53427df",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingC.lean": "03a6541e468c7aae5702f778bfb7e60beae93f3b35a3227b9efb9a01af3bb1da",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseA.lean": "47302991ad3155b4ee074b55c34d9ec8cb93b854c530614c42a137d1107d6ecf",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseB.lean": "3c98925dc3ff7b3ff27d4cded668aa38ff2430357845b51745e9d003a1a6c47d",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverBaseC.lean": "60163a4bca05d1fb300dc04cf66806b9ddec42bdd1b1841f522ca78dca847c5b",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverFinal.lean": "d007815adb313033de64e374f8042436306459be086855d22c415f42da804c4b",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverGrid.lean": "3aa9b48033fb30e6fb302092a908bb95e5f239c1ea218808ab48b0b81c2f95d5",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverRound.lean": "8fd640b7142d0d39ac92de529960531f0f42aca2875d48094898e6688f1cdf2e",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverStep.lean": "5895737576c14c2f0a6654c6f06d2fd0023a2bc61c6c65192872dc10d10fd730",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean": "0fe2910733ca95ad070984b60f198b0faebd99d2f9378f3bdcb7058b95fe6695",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverRound.lean": "35c89421319bb543426a588d82b15d38c4c8c88f03910bacfb924f6b6bb5538f",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverStep.lean": "c517f795bf0d199bd0a10c49b427d3eb18456303637f96c3e73096ad6b59ed61",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean": "10bc9a65f499bd18b26b5ed599ea40f66a7879c27939ebdb380b02898db0abbf",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeA.lean": "6c3b6089b2380c28581bdc48477f55d8d05a7a16c3435310faea1a6bb5e6d390",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeCount.lean": "ebe639e92a010e2d99f6249ad5c491a39a21ff8a033d228a8b2e70188692e61f",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean": "cd6a0f52fe0458b3365b509d5040dfc2cd4476d1e18383666e324b7f0b16a50c",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeCount.lean": "62fb61c42868a75e18d226e8a17ed37ce37a8b51c0a7395385d50f1cf3d8f453",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigma.lean": "914754ad947781aeeb7c10dbb9f4c7a9b363e5271f1715c4f59b86ee49b272e0",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigned.lean": "5726f54b050d24d2d2b7484aa9fd865b1ca9439f7623d47dbe254393d5e0004b",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeThreshold.lean": "ecac3e1777a968fe96149427defb83dde322d42f071059aeb4c16f9293032662",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": "14b0bc37e0bf126b6a326c4a3f4505d63b7dc078d05c74a6441f7c73987f6a8e",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigned.lean": "70ba0eb57599791272b7934f98d3acd0cc67f0796240dd67e0ce13ef6f86bae1",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeThreshold.lean": "21a40907edfbb0123db5ea6eccf5057665190dddbd267abdd05a29e62770bbcb",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeWindow.lean": "6fd3abf7b5a82c8f3dd2a8c3752616cea8c4cf9f5b91039091f0281ef557a67a",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": "62f8ac1333fa58e277c378ed33caf8da4467d70ea8d34cca2a7feaefd260f474",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Mertens.lean": "94acde9c78cc6ae916970e0c290fb2847c8496cf65b8b0a5ae3fc20fd0dc937f",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Necessity.lean": "8cac5abfb38662f75556cc7b4e979d50f4fa528380639c0e902ea49bbf0ce0df",
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsA.lean": "9d82fd8b4b52cfb94a976df4a7a61115717917aec26fb98f11a3a3b6449a8e9c",
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsA.lean": "8e65306f6c590bfac5cacca059fc476dcc0ca25824d7423ed9476e04239aabb1",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsB.lean": "e11aecd3817e39e2c4b8e2f6a2414a86646dd34d725190b7db8c5942c04a4c8a",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Product.lean": "56f537d7defaab63c5add5218c882fcd89f62ca39c8ee7c9bd4fd597a488cc18",
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Remarks.lean": "6338faa4294105067259b66a4d8624ddf35f4c4470a987e743ad00f879102013",
@@ -5855,17 +5872,22 @@
       "unclosed_comment": false,
       "unclosed_string": false
     },
-    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": {
-      "code_sha256": "87e23fb8835fe80d4350bb764772febbd2dd8de056da544bc34bcca5185ec67f",
-      "code_lines": 93,
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeWindow.lean": {
+      "code_sha256": "7b1a8229abd95a64631121ceafe800c9740f73d678d2153559f4685ad7e4f03f",
+      "code_lines": 148,
       "doc_slots": [
         [
-          12,
+          4,
           false,
           "mod_doc"
         ],
         [
-          15,
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
           false,
           "decl_doc"
         ],
@@ -5875,29 +5897,19 @@
           "decl_doc"
         ],
         [
-          20,
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
           false,
           "mod_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
         ],
         [
           43,
@@ -5905,7 +5917,116 @@
           "decl_doc"
         ],
         [
-          47,
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "mod_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "mod_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HarmonicDigitSumsGaussianEdgeAndThreshold/Main.lean": {
+      "code_sha256": "8034114e50eea305eaeca317877f3be76a1ab990bb585ca0c70947003f57a731",
+      "code_lines": 111,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
           false,
           "decl_doc"
         ],
@@ -5915,12 +6036,22 @@
           "decl_doc"
         ],
         [
-          54,
+          55,
           false,
           "decl_doc"
         ],
         [
-          71,
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
           false,
           "decl_doc"
         ]
@@ -6751,8 +6882,8 @@
       "unclosed_string": false
     },
     "HarmonicDigitSumsGaussianEdgeAndThreshold/Verify.lean": {
-      "code_sha256": "437a86b240662b73c92af0087838fdb022faabc109f231b516b5118969b3109d",
-      "code_lines": 596,
+      "code_sha256": "9ae5f7b92c8342725c24eede0174c8fe52d10c7783bbd7c758e4b326d13ba74c",
+      "code_lines": 611,
       "doc_slots": [
         [
           2,

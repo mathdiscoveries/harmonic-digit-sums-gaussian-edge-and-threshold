@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -11,35 +11,1358 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean",
+      "source_sha256": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
+      "source_lines": 285,
+      "reader_sha256": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
+      "reader_lines": 285,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "441a167443ecf2e136f63e02e47bac22f415b76ca5552a67e1f7949e8da83fd7",
+      "dossier_code_sha256": "7996385dba37798dfcb2703045cff1c898bd04184b24cf42075dd3f8cd21ee1c",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "mod_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/BoundsLower.lean",
+      "source_sha256": "969cc36149235cf57ae2b948f896043be856635fd7e6fa9d15755563693b79e3",
+      "source_lines": 267,
+      "reader_sha256": "969cc36149235cf57ae2b948f896043be856635fd7e6fa9d15755563693b79e3",
+      "reader_lines": 267,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "45609ac39b69522b8fe6b726fd6b8ce1427d36806947110469c4cee7d8309259",
+      "dossier_code_sha256": "89d8728934e19b3f4b405bbd870f8085ed920730b973eb3a8c154e5b6794e235",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/ClassesC.lean",
+      "source_sha256": "0c4293e959e73ace45ff3ffe25e19f9cd69e1f4b11240d105f24f79755ebf7df",
+      "source_lines": 371,
+      "reader_sha256": "0c4293e959e73ace45ff3ffe25e19f9cd69e1f4b11240d105f24f79755ebf7df",
+      "reader_lines": 371,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1e521f536df2551e6d9537831b500386feb80836ac4e645f5c364b21406b8467",
+      "dossier_code_sha256": "b183463065f1508c26a3785e410907f1bd5f349666903a1444970a2c856ab21b",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionB.lean",
+      "source_sha256": "6680b3a899f4d005319dec1a15e9d624d7bad4daa1dd03cfe7580ccb527766b8",
+      "source_lines": 454,
+      "reader_sha256": "6680b3a899f4d005319dec1a15e9d624d7bad4daa1dd03cfe7580ccb527766b8",
+      "reader_lines": 454,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a721f68d7c882db8c853f334f13747d293094fec88bb4a2c4496b684c2271bfd",
+      "dossier_code_sha256": "b878953d3ce2fdb8ed02d14070e501b9bbf90cfe7e5323ad8d69565f0b3f017b",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "mod_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "mod_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          269,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionG.lean",
+      "source_sha256": "17c4eb50ad0ee916f5f58d435057f44714cf0786a3bb479e4fbfc810cc193df5",
+      "source_lines": 185,
+      "reader_sha256": "17c4eb50ad0ee916f5f58d435057f44714cf0786a3bb479e4fbfc810cc193df5",
+      "reader_lines": 185,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0c924b0319af318b80faf8128d02b080d4f3cb22885ba6d25679b420eea2dc4a",
+      "dossier_code_sha256": "4cfe5e0417497429316852614b80260943317cf8b06f5519dfe8e6317411451e",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CompletionH.lean",
+      "source_sha256": "1f46289ff2de26064d73975d85cdbc18c81cc9a033c9966524791e42e5a502ab",
+      "source_lines": 260,
+      "reader_sha256": "1f46289ff2de26064d73975d85cdbc18c81cc9a033c9966524791e42e5a502ab",
+      "reader_lines": 260,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3308cb3aa8afd1a96c8d0240ce047e3375d6067e880293d1ce84b628d922eddb",
+      "dossier_code_sha256": "de0d5e23ba77ab18ce6733dfb995c6113bf27fa170a7d1d563ec77209e8029b6",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CountingC.lean",
+      "source_sha256": "03a6541e468c7aae5702f778bfb7e60beae93f3b35a3227b9efb9a01af3bb1da",
+      "source_lines": 294,
+      "reader_sha256": "03a6541e468c7aae5702f778bfb7e60beae93f3b35a3227b9efb9a01af3bb1da",
+      "reader_lines": 294,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "eb063361377099bf14e0524444903859c1162725b90e706010c1e183a53427df",
+      "dossier_code_sha256": "b3761842ece4daad094189269153275cfd83f15ec19d0edcb3bcecb11c837db3",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverRound.lean",
+      "source_sha256": "35c89421319bb543426a588d82b15d38c4c8c88f03910bacfb924f6b6bb5538f",
+      "source_lines": 455,
+      "reader_sha256": "35c89421319bb543426a588d82b15d38c4c8c88f03910bacfb924f6b6bb5538f",
+      "reader_lines": 455,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8fd640b7142d0d39ac92de529960531f0f42aca2875d48094898e6688f1cdf2e",
+      "dossier_code_sha256": "d4d6ffb4ceaf99538832e9a036abbb3c3f89a90bdb2b570447dcceed5c528900",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "mod_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "mod_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/CoverStep.lean",
+      "source_sha256": "c517f795bf0d199bd0a10c49b427d3eb18456303637f96c3e73096ad6b59ed61",
+      "source_lines": 270,
+      "reader_sha256": "c517f795bf0d199bd0a10c49b427d3eb18456303637f96c3e73096ad6b59ed61",
+      "reader_lines": 270,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5895737576c14c2f0a6654c6f06d2fd0023a2bc61c6c65192872dc10d10fd730",
+      "dossier_code_sha256": "db29805c727b54566bfcfe9fb36ebfcb04de196c6b3a12907f783264c4a365f9",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/Defs.lean",
+      "source_sha256": "10bc9a65f499bd18b26b5ed599ea40f66a7879c27939ebdb380b02898db0abbf",
+      "source_lines": 173,
+      "reader_sha256": "10bc9a65f499bd18b26b5ed599ea40f66a7879c27939ebdb380b02898db0abbf",
+      "reader_lines": 173,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0fe2910733ca95ad070984b60f198b0faebd99d2f9378f3bdcb7058b95fe6695",
+      "dossier_code_sha256": "f6806265b6ee610bed6845455f00678d9cc01008cbeeae7c151df22aa6d21a55",
+      "dossier_doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeCount.lean",
+      "source_sha256": "62fb61c42868a75e18d226e8a17ed37ce37a8b51c0a7395385d50f1cf3d8f453",
+      "source_lines": 294,
+      "reader_sha256": "62fb61c42868a75e18d226e8a17ed37ce37a8b51c0a7395385d50f1cf3d8f453",
+      "reader_lines": 294,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ebe639e92a010e2d99f6249ad5c491a39a21ff8a033d228a8b2e70188692e61f",
+      "dossier_code_sha256": "2e8a15e1765aa8846a1b9aa7b62d89802d755bddac1ef7cc65394396a76d96f4",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean",
+      "source_sha256": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
+      "source_lines": 621,
+      "reader_sha256": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
+      "reader_lines": 621,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "cd6a0f52fe0458b3365b509d5040dfc2cd4476d1e18383666e324b7f0b16a50c",
+      "dossier_code_sha256": "300844dd76594cdae76f6c467811f95b2b6017ceed3796cc5f8f8effe10a4771",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "mod_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "mod_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "mod_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ],
+        [
+          386,
+          false,
+          "mod_doc"
+        ],
+        [
+          386,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "mod_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigned.lean",
+      "source_sha256": "70ba0eb57599791272b7934f98d3acd0cc67f0796240dd67e0ce13ef6f86bae1",
+      "source_lines": 155,
+      "reader_sha256": "70ba0eb57599791272b7934f98d3acd0cc67f0796240dd67e0ce13ef6f86bae1",
+      "reader_lines": 155,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5726f54b050d24d2d2b7484aa9fd865b1ca9439f7623d47dbe254393d5e0004b",
+      "dossier_code_sha256": "b56be51f3e3a7c3b10e6490479b77d82b4c8dd7690938d04115348ef94346761",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeThreshold.lean",
+      "source_sha256": "21a40907edfbb0123db5ea6eccf5057665190dddbd267abdd05a29e62770bbcb",
+      "source_lines": 311,
+      "reader_sha256": "21a40907edfbb0123db5ea6eccf5057665190dddbd267abdd05a29e62770bbcb",
+      "reader_lines": 311,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ecac3e1777a968fe96149427defb83dde322d42f071059aeb4c16f9293032662",
+      "dossier_code_sha256": "0cc5ad01971c58be90606295f219609c485cd379ab0d723b7500d4c9839c2367",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/PrimeSumsA.lean",
+      "source_sha256": "8e65306f6c590bfac5cacca059fc476dcc0ca25824d7423ed9476e04239aabb1",
+      "source_lines": 326,
+      "reader_sha256": "8e65306f6c590bfac5cacca059fc476dcc0ca25824d7423ed9476e04239aabb1",
+      "reader_lines": 326,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9d82fd8b4b52cfb94a976df4a7a61115717917aec26fb98f11a3a3b6449a8e9c",
+      "dossier_code_sha256": "ed0890b68c44ba3d8004f1e63310253ee24dde739596c1722d1dd3c5428fc161",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/fidelity.json",
-      "source_sha256": "e541f7586c144b94f84fd8651a371664729f09a1534f5461d1c9323f4648ca7a",
-      "source_lines": 398,
-      "reader_sha256": "add6d6ec749c73d6733d677cefa88e92225dbc37a988f4e85c72b694f890bcb8",
-      "reader_lines": 370,
+      "source_sha256": "4d59203fc359d9a2da2e4a9e07b05f84041564f0d04655fb318c73d0dcc2de25",
+      "source_lines": 396,
+      "reader_sha256": "61a5f949baef9caa86408e9fd7fe6e265504f13e3b9e887d0ff824cc3573aee4",
+      "reader_lines": 369,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json",
-      "source_sha256": "75cf7912f6f2703b2542a88e0336ef543efe237990db8b31cbf8aa3adaccbd74",
-      "source_lines": 7257,
-      "reader_sha256": "c15e4fd026dea488071fe10817fa0131697d560060afaf7ed6dc2bbcac771f2c",
-      "reader_lines": 6865,
+      "source_sha256": "806436c26bfe1b6ebf9fdd5e6cdf13d8735a1da5e7e5cbff90c79d65a72d63b3",
+      "source_lines": 7389,
+      "reader_sha256": "4bdd1559bba1c787e19693ac2d421c9d8b3c16a0cc30b226330066b42fa14972",
+      "reader_lines": 6996,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "e47191b4029b4034576fd2d1724b2d6c9476a881d3ad2ff4e3ddb35d6f1e062d",
-      "source_lines": 121,
-      "reader_sha256": "973734313d3a09e3757db9fc0c3e3de82874bd1e0ce13e9712f5313391992378",
-      "reader_lines": 123,
+      "source_sha256": "ea25d61210bc7467d6dcc6a530dd852cdbc66c2f5e6a699362f7ee7548c8dcef",
+      "source_lines": 124,
+      "reader_sha256": "fb68cbaee4467688cfe06dd59a10eb742c59a9bce35e9d9f7b56beee26e1dccc",
+      "reader_lines": 126,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "16535ef92645217837a901b0a991dac1daa46a3c775e77aa8292974480d8f075",
+      "source_sha256": "bbad50a7e2121fd3771cfe2397c85ef042168c0f5aa12f7f9586edc8f9b95e6b",
       "source_lines": 234,
-      "reader_sha256": "e32575a808085d2a1584b631af2339dc210a4f6e0953318245112de1515c1306",
+      "reader_sha256": "a5451fe10c08c421ad13c7f77414e7bfae8e3ce534eaa4079283820d8eb44868",
       "reader_lines": 234,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lean-proof.md",
+      "source_sha256": "1120537b795119ccb4c54f919de95372817efe1e9ee87be5ebf04843a3180681",
+      "source_lines": 268,
+      "reader_sha256": "477f14262f9209de3769158a508d692550512d81135389149a51c5815c9e7e12",
+      "reader_lines": 268,
       "summary": "standalone reader metadata export"
     },
     {

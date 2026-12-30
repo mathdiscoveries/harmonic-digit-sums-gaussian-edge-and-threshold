@@ -8,7 +8,7 @@ modulo every prime `p ≤ n`. A point that passes all these tests is *locally ad
 question is which admissible points are attained, especially near the ends of the range
 `[0, r H_n]`.
 
-The tests at the primes `p > √n` force a cost: an attained point `x` is at least
+The tests at the primes `√n < p ≤ n` force a cost: an attained point `x` is at least
 `X = ∑_{√n < p ≤ n} d_p(s_p(x))/p`. Here `s_p(x)` is the residue of `x` tested at `p`, `S_p` is the set
 of residues modulo `p` of the sums `∑_{1 ≤ j ≤ ⌊n/p⌋} a_j/j` with digits `a_j ∈ {0, …, r}`, and `d_p(s)` is
 the least real value of such a sum with residue `s`. With independent residues, the one at `p` uniform
@@ -26,15 +26,18 @@ cites, are not assumed: they are replaced by proved results (see below).
 2. `W_asymptotic`. `W = rE + O_r(u log log u / l)`.
 3. `sigma_asymptotic`. `σ = n^(-1/2) u^(3/2 + ε_n)` for all large `n`, with `ε_n → 0`.
 4. `gaussian_edge`. Window lengths `h_n` with `h_n/σ → 0` and `h_n L_n / rad(L_n) → ∞` exist. For every
-   real `z` and every interval `I_n` of length `h_n` centred at `μ + zσ` (open, closed or half-open), the
-   proportion of admissible points of `I_n` that lie in `V_r(n)` tends to `Φ(z)`.
+   real `z`, every such `h_n` and every interval `I_n` of length `h_n` centred at `μ + zσ` (open, closed or
+   half-open), `I_n` contains at least one and only finitely many admissible points for all large `n`, and
+   the proportion of admissible points of `I_n` that lie in `V_r(n)` tends to `Φ(z)`.
 5. `threshold`. For every `c > 0`: every admissible point of `[cu²/l, rH_n − cu²/l]` lies in `V_r(n)`
    for all large `n` if and only if `c > r/2`.
 6. `count`. `|V_r(n)|/K = rH_n − 2μ + O_r(u^(5/4)/√n)`, where `K` counts the admissible points of `[0, 1)`.
 7. `signedSumset_eq`. The signed sums `∑ ε_k/k` with `ε_k ∈ {−1, 0, 1}` form `V_2(n) − H_n`.
-8. `signed_transfer`. For `r = 2`, the limit in 4 and assertions 5 and 6 transfer to the signed sums by
-   translation by `−H_n`. Window existence follows separately from 4.
-9. `harmonic_digit_sums_edge`. Assertions 1–3, the limit in 4, and assertions 5–6 in one statement.
+8. `signed_transfer`. For `r = 2`, the conclusion of 4 for every sequence of windows and assertions 5 and 6
+   transfer to the signed sums by translation by `−H_n`. A real `y`, a signed sum or not, is admissible for
+   the signed sums when `y + H_n` is admissible for `r = 2`. Window existence follows separately from 4.
+9. `harmonic_digit_sums_edge`. Assertions 1–3, the conclusion of 4 for every sequence of windows, and
+   assertions 5–6 in one statement.
 
 ## How the proof goes
 
@@ -111,7 +114,7 @@ correspond to the first source in `formalization.yaml`. The package includes the
 - **P. Chen (2026)**, [Rényi entropies of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01227v1). Theorem 1.3 and Section 6. Exceptional primes for injectivity.
 - **P. Chen (2026)**, [Recursive entropy and optimal modular coverage of harmonic subset sums](https://hexagonmath.org/pdf/2611.01291v1). Theorem 1.6. Cost for prescribed residues. For r = 1, Theorem 1.6 estimates the cost of the full-block residue `H_(m_p)` mod p at the primes p > √N, which gives a lower bound on W. `lower_at` in `BoundsLower.lean` (Step 6a of the written proof) takes this construction at every r ≥ 1, the tuple σ_p = r·`H_(m_p)` mod p at every large prime, bounds its cost from below on the injective primes and applies `X_le_W`; this gives the lower half of `W_asymptotic`.
 - **P. Chen (2026)**, [Prime-power capacity, optimal approximation and critical height obstructions for Egyptian fractions](https://hexagonmath.org/pdf/2611.01293v1). Theorem 1.1. Prime-square correction for integer extrema.
-- **P. Chen and M. Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir.
+- **Pengcheng Chen and Meihong Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir.
 - **P. Chen (2026)**, [Arithmetic concentration and random matrix structure of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01300v2). Theorem 4.1. Gaussian projections conditional on modular labels.
 - **Pengcheng Chen (2026)**, [Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations](https://hexagonmath.org/abs/2611.01225v1). Entry C3 in [the search log](sources/litsearch.md) links to the [PDF of this version](https://hexagonmath.org/pdf/2611.01225v1). The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background.
 - **Ark Deliev and AI systems**, *"A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"* (`https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with`) — For binary digits its Theorem 3 gives the prime tests of local admissibility and the class count K. Step 1 of the written proof proves these again by its own argument for digits 0..r, and Necessity.lean and ClassesC.lean (locallyAdmissible_of_mem_V, K_eq) prove them in Lean. For r = 1, local admissibility decides membership away from the ends, with an unspecified constant at distance of order u²/l. `threshold` contains this case and determines the constant for every r ≥ 1: for fixed c > 0, all admissible points at distance at least cu²/l from the ends are attained for all large n exactly when c > r/2.

@@ -10,8 +10,11 @@ public import HarmonicDigitSumsGaussianEdgeAndThreshold.CompletionG
 /-!
 # Completion, part H: the total cost of Step 3b (3c)
 
-With `a = n^{1/6}` (so `√n = a³`, `n^{1/3} = a²`) and `W = u (log u)^{12}`, the total cost of
-the levels is at most `(16 C_π C + 3) W / √n`. The written proof uses (P5) exactly; here (P5)
+`cost_le` bounds the total cost of the levels by `(16 C_π C + 3) W / √n` under its hypotheses:
+the prime estimates with constants `C_π, C_s ≥ 0`, `n ≥ 16`, `log n ≥ 4`, `C > 0`, `1 ≤ F ≤ C · log n · W`,
+`1 + log F ≤ 3U` with `0 ≤ U ≤ W ≤ log n`, and two growth conditions on `n`. The proof writes
+`a = n^{1/6}` (so `√n = a³`, `n^{1/3} = a²`). `CompletionI` applies it with `W = u (log u)^{12}`
+and checks these hypotheses for all large `n`. The written proof uses (P5) exactly; here (P5)
 is used up to a constant (`SqRecipProp`). The level count uses the upper bound in (P2)
 (`PiUpperProp`) and the bound `n^{1/3}` on the number of odd primes with at least three levels.
 -/

@@ -25,9 +25,9 @@ bounds in Mathlib and Mertens' first estimate `|A(N) − log N| ≤ 21` (`AP_sub
 * `recip_bound`: `∑_{y < p ≤ N} 1/p ≤ (log N − log y + 42) / log y` for integers `2 ≤ y ≤ N`, the
   form of (3.3); `recip_prop` states it with an unspecified constant;
 * `piUpper_prop`: `π(x) ≤ (2 log 4 + 2) x / log x`, the upper half of (P2);
-* `primeCount_prop`: `(x, 4x]` holds at least `x / (2 log x)` primes for large `x`, which
-  replaces the lower half of (P2) (the interval `(x, 2x]` would need the prime number
-  theorem);
+* `primeCount_prop`: `(x, 4x]` holds at least `x / (2 log x)` primes for large natural `x`,
+  which replaces the lower half of (P2) (for `(x, 2x]` the Chebyshev estimates used in
+  `theta_sub_ge` cancel at leading order);
 * `sqRecip_prop`: `∑_{y < p ≤ N} 1/p² ≤ 3 C / (y log y)` for natural `y ≥ 2` and all natural `N`,
   with the constant `C` of `piUpper_prop`, which replaces (P5): the
   constant factor `1 + o(1)` of (P5) becomes an absolute constant, which is all that the

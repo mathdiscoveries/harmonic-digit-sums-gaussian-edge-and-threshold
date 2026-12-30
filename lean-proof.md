@@ -33,9 +33,15 @@ proposition itself does not record it.
 
 | Written step | Lean | Status |
 |---|---|---|
-| 0.1–0.3 the statement and its reading | `Challenge.lean`; `sources/target.md` | Eight results cover (a)–(e). The ninth, `harmonic_digit_sums_edge`, combines (a), the limit in (b), (c) and (d). The existence of window lengths is in `gaussian_edge`. |
+| 0.1–0.3 the statement and its reading | `Challenge.lean`; `sources/target.md` | Eight results cover (a)–(e). The ninth, `harmonic_digit_sums_edge`, combines (a), the conclusion of (b) for every sequence of windows, (c) and (d). The existence of window lengths is in `gaussian_edge`. |
 | 0.2: `Q_p ≤ n < p Q_p`, `1 ≤ m_p ≤ p − 1`, `c_p` an integer prime to `p` | `Qp_le`, `lt_mul_Qp`, `one_le_mp`, `mp_lt`, `cp_mul_Qp`, `coprime_cp` (`Basic`) | proved |
-| 0.2: for `p > √n`, `Q_p = p` and `m_p = ⌊n/p⌋` | `Qp_eq_self`, `mp_eq_div` (`Basic`) | proved |
+| 0.2: for a prime `√n < p ≤ n`, `Q_p = p` and `m_p = ⌊n/p⌋` | `Qp_eq_self`, `mp_eq_div` (`Basic`) | proved, for a prime `p` with `p ≤ n` and `n < p²` |
+| 0.2: every rational `y`, in the signed sumset or not, is locally admissible for it when `y + H_n` is locally admissible for `r = 2` | `SignedLocallyAdmissible` (`Defs`) | the definition, for every real `y` |
+| 0.2: the example at `n = 3`: `1/6 ∉ V_2(3)`, so `−5/3` is not a signed sum, but `1/6 = −5/3 + H_3` is locally admissible for `r = 2` | `sixth_not_mem_V`, `neg_five_thirds_not_mem_signedSumset`, `neg_five_thirds_signedAdmissible`, `mem_S_of_mp_eq_one` (`EdgeWindow`) | proved; the least nonzero elements `1/3` and `1/2` of `V_2(3)` are not computed, as `1/6 ∉ V_2(3)` is what the example uses |
+| 0.3: the proportion is defined for an interval with at least one and only finitely many admissible points | `proportion`, `signedProportion` (`Defs`) | the Lean quotients are defined for every set, with value `0` when the count `Set.ncard` is `0` (no or infinitely many admissible points); `gaussian_edge` and `signed_transfer` prove that the windows have at least one and only finitely many for all large `n` |
+| 0.3: a bounded interval contains only finitely many admissible points | `admissible_finite_of_subset_Icc` (`EdgeWindow`) | proved, for every set contained in a closed bounded interval `[a, c]` |
+| 0.3: for `n = 2` the admissible points are the integers and half-integers, and `[1/8, 1/4]` contains none | `admissible_two_iff` (for `r ≥ 1`), `no_admissible_Icc_eighth_quarter` (for every `r`) (`EdgeWindow`) | proved |
+| 0.3: an unbounded interval contains infinitely many admissible points | `admissible_intCast`, `admissible_infinite_of_not_bddAbove`, `admissible_infinite_of_not_bddBelow` (`EdgeWindow`) | proved, for a nonempty order-connected set that is not bounded above, or not bounded below: it contains infinitely many integers, and every integer is admissible. The written proof uses the invariance under `x ↦ x + 1`; Lean shifts the admissible point `0` by integers (`Remarks.locallyAdmissible_add_int`) |
 | 0.3: the admissible set is invariant under `x ↦ x + 1`, so `K` counts the admissible points of every interval `[a,a+1)` | see the section "Invariance and Remark 5.2" below | proved |
 | 0.4: `d ∣ K_y` iff every prime power dividing `d` is `≤ y` | used through Mathlib's `Nat.factorization_lcmUpto` (`factorization_lcmUpto'`, `factorization_le_log` in `Basic`; `lcmUpto_succ_of_eq_pow`, `not_pow_dvd_lcmUpto_pred` in `CoverGrid`) | proved where used |
 
@@ -69,7 +75,7 @@ proposition itself does not record it.
 | (2.1): small products give every residue | `exists_subset_sum_of_prod_le` (`CoverBaseB`) | proved |
 | Lemma 2.1, the bad primes | `card_prime_dvd_le`, `card_bad_le` (`CoverBaseB`) | proved |
 | Lemma 2.1, the margins | `eventually_params` (`CoverBaseC`) | **replaced:** Lean takes `L = ⌊log s⌋ + 1`, `M = L¹²`, `k = L¹⁰` primes in `(L¹², 4L¹²]` (from `primeCount_prop`), and its own margins for `L ≥ L₀` |
-| Lemma 2.1 | `lemma_2_1` (`CoverBaseC`) | proved, for primes `s` with `L ≥ L₀` |
+| Lemma 2.1 | `lemma_2_1` (`CoverBaseC`) | **replaced.** The written lemma holds for every prescribed set `P`. Lean proves existence: for a prime `s` with `L = ⌊log s⌋ + 1` satisfying the parameter bounds of the preceding row, there is a set `P` of `L¹⁰` primes `b` with `L¹² < b ≤ 4L¹²` and `b < s` whose inverses have every residue modulo `s` as a subset sum. Only such an existence is used later |
 | Lemma 2.1′ | `trivial_cover`, `baseCover_prop` (`CoverBaseC`) | **replaced:** the cover function is `(4 + e^{L₀})(1 + |log t|)^12` in place of `s_0 + 2 + 2(log t)^12` |
 | 2.4: `K_q = s K_{q−1}` at `q = s^a`, else `K_m = K_{m−1}` | `lcmUpto_succ_of_eq_pow`, `lcmUpto_succ_of_not_isPrimePow` (`CoverGrid`) | proved |
 | Lemma 2.2 (mixed radix) | `mixed_radix` (`CoverGrid`) | **replaced:** for `0 ≤ N < K_m`, `N/K_m = ∑_{d∈D} 1/d` with distinct `d ∣ K_m`; the bound `P*(d) ≤ m` is carried as `d ∣ K_m` |
@@ -120,14 +126,14 @@ proposition itself does not record it.
 | (1d) `D` is constant on classes, `D(t) = X(t)` | `X_largeTuple`, `largeTuple_mem_TF` (`ClassesC`) | proved |
 | (1d) `U` uniform on `𝒯` has independent uniform coordinates; `μ = E D(U)`, `σ² = Var D(U)` | definitions of `Tuples`, `mu`, `sigma` (`Challenge.lean`); `mu_eq_sum`, `sigma_sq_eq_sum` (`Product`) | proved: `μ = ∑_p E d_p(U_p)/p` and `σ² = ∑_p Var(d_p(U_p)/p)` |
 | (1d) `W = max_t D(t) = ∑_p max_s d_p(s)/p` | `X_le_W`, `W_le` (`BoundsLocal`), `exists_X_eq_W` (`EdgeThreshold`) | **replaced:** Lean uses `W = max_{t ∈ 𝒯} X(t)` (its definition) and that the maximum is attained; the product formula is not needed |
-| (1d) `t ↦ t̃` is a bijection of `𝒯`, `x ∈ C_t ⇔ rH_n − x ∈ C_{t̃}`, `E D̃(U) = μ` | `reflT`, `reflT_mem`, `reflT_reflT`, `largeTuple_reflect`, `sum_X_reflT` (`EdgeCount`) | proved |
+| (1d) `t ↦ t̃` is a bijection of `𝒯`, `x ∈ C_t ⇔ rH_n − x ∈ C_{t̃}`, `E D̃(U) = μ` | `sres_sub`, `sres_numerN_const`, `sigmaP_sub_mem` (`Necessity`); `reflT`, `reflT_mem`, `reflT_reflT`, `largeTuple_reflect`, `sum_X_reflT` (`EdgeCount`) | **replaced.** At every prime `p ≤ n`, `sres_sub` and `sres_numerN_const` give `s_p(rH_n − x) = σ_p − s_p(x)`, and `sigmaP_sub_mem` gives `σ_p − t_p ∈ S_p` (Step 1c). The involution `reflT` acts on the tuples of the large primes `√n < p ≤ n` only, with `0` elsewhere, on which `D` and `X` depend: `largeTuple_reflect` is the class statement for these coordinates and `sum_X_reflT` gives `E D̃(U) = μ`. The bijection of the full `𝒯` is not formed |
 | (1e) removing the large primes; `den(x_1) ∣ M_0` | `completion_det` (`CompletionD`), with `blockN_eq`, `sres_sum` (`CompletionD`), `blockDigits`, `digitSum_blockDigits`, `Qp_dvd_numerN`, `sres_numerN_eq_zero` (`CompletionA`), `mem_Nall_of_dvd`, `Nall_not_Qdvd` (`CompletionB`) | **replaced:** Lean subtracts the block digits from the integer numerator and records the divisibility of the remainder by `Q_p` for `p > √n` |
 
 ## Step 2. Levels, pools, the reservoir `G`
 
 | Written step | Lean | Status |
 |---|---|---|
-| (2a) levels, ordinary and exceptional; (4.6) | `smallOdd`, `Fp`, `Tq`, `pool`, `F_lt_Qp` (`CompletionB`) | proved, with one height `F` for all primes (Corollary 2.7 row) |
+| (2a) levels, ordinary and exceptional; (4.6) | `smallOdd`, `Fp`, `Tq`, `pool`, `ord_le`, `pool_shape`, `F_lt_Qp` (`CompletionB`); `levelCost_le` (`CompletionF`) | proved, with one height `F` for all primes (Corollary 2.7 row). A level is exceptional when it is `Q_p` and `n < Q_p F_p`, which is the first inequality of (4.6); `ord_le` gives `p^a F_p ≤ n` at every other level. `m_p < F_p ≤ F` is proved inside `pool_shape` and `levelCost_le`. `F_lt_Qp` gives `F < Q_p` at an exceptional prime when `F² ≤ n` |
 | (2b) pools | `pool`, `poolsUpTo` (`CompletionB`) | definitions |
 | (2c) properties (i)–(iv); pools of different levels are disjoint | `pool_shape`, `pool_dvd`, `pool_prime_le`, `pool_not_Qdvd`, `pool_not_R2`, `pool_disjoint_poolsLE` (same prime), `poolsOf_disjoint_poolsUpTo` (different primes) (`CompletionB`) | proved |
 | (2d) `R_2`, `G` and the partition of `[n]` | `R2`, `Nall`, `Gset`, `Nall_disjoint_pools`, `Nall_disjoint_R2`, `pools_disjoint_R2`, `Gset_subset`, `three_le_of_mem_Gset` (`CompletionB`) | proved |
@@ -148,7 +154,7 @@ proposition itself does not record it.
 | Proposition 4.1 | `completion_at` (`CompletionI`, one fixed large `n`), `completion_prop` (`CompletionI`), `completion` (`Main`) | proved: with `η = C* u (log u)^12/√n` and `C* = 16 C_π C + 3`, for all large `n`, every admissible `b/L_n` with `D + η ≤ b/L_n ≤ rH_n/2` lies in `V_r(n)` (`CompletionProp r`) |
 | the sandwich (i) | (4.4) row | proved |
 | the sandwich (ii) | `CompletionProp r` | proved |
-| the sandwich (iii) | `mem_V_of_bounds` (`EdgeCount`), `mem_V_of_window` (`EdgeThreshold`) | proved: (ii) at `rH_n − x`, then `mem_V_reflect_iff` |
+| the sandwich (iii) | `locallyAdmissible_reflect`, `mem_V_reflect_iff` (`Necessity`), with (ii) | proved inside the upper-half branches of `mem_V_of_bounds` (`EdgeCount`) and `mem_V_of_window` (`EdgeThreshold`): (ii) at `rH_n − x`, which is locally admissible, then `mem_V_reflect_iff`. Both theorems state it within two-sided ranges: `mem_V_of_bounds` for `X(t) + η ≤ x ≤ rH_n − X(t̃) − η`, and `mem_V_of_window` for `x ∈ [c₀, rH_n − c₀]` with `W + η ≤ c₀` |
 
 ## Step 4. Upper bounds for `W` and `μ`
 
@@ -162,6 +168,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 | (4b) the dilated cover | `d_le_of_cover` (`BoundsLocal`), `mem_S_of_cover` (`StepFour`) | proved |
 | (4b) `S_p = ℤ/p` for `√n < p ≤ n/F` | `S_eq_univ_of_dilate` (`StepFour`) | proved |
 | (4.9) `d_p(s)/p ≤ 4F/n` for `√n < p ≤ n/F` | `d_div_le_dilate` (`BoundsUpper`) | proved |
+| the remark after (4.9): `d_p(s)/p ≤ 2F/n`, with no divisibility condition on `m` | `d_div_le_dilate_two` (`EdgeWindow`) | proved, under the hypotheses of `d_div_le_dilate`, from `T = ⌊n/(pF)⌋ ≥ 1` and `n < 2TpF`; the later steps use only the bound `4F/n` |
 | (4b) these primes add `≤ 16/l` | `pi_term_le` (`BoundsW`) | **replaced:** `π(n/F)·4F/n ≤ 8 C_π/l` |
 | (4c) (3.5) at `Z′ = F` and `(log F)²/(2l) = E + O(u log log u/l)` | `log_FnC_bounds`, `MS_at` (`BoundsW`), `MS_near_E` (`BoundsMain`) | **replaced:** `|∑_{n/F<p≤n} H_{⌊n/p⌋}/p − E| ≤ K·u log log u/l` for a constant `K`; the coefficient 12 is not computed |
 | (4c) the split of `W` and `μ` at `n/F` | `largePrimes_filter_gt`, `sum_largePrimes_split_le`, `X_le_split`, `mu_le_split`, `W_at`, `mu_at` (`BoundsUpper`, `BoundsW`) | proved |
@@ -179,7 +186,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 | (4.13) | `card_noninj_le` (`CountingB`), `few_noninjective` (`CountingC`) | **replaced:** at most `√n` primes `p ∈ (n/Z, n]` are not injective, for all large `n` (in place of `n^{ε_n}`) |
 | (5b) for injective `p`, `d_p(s)` is the digit sum, `E d_p(U_p) = rH_m/2`, `max_s d_p(s) = rH_m` | `d_eq_of_inj`, `d_reflect_inj`, `meanP_inj`, `d_sigmaP_inj`, `d_le_rH` (`BoundsLocal`, `Necessity`) | proved |
 | (5b) `Var d_p(U_p) = 𝒱_r(m)` | `VarV`, `varP_inj` (`BoundsLocal`) | proved: `Var(d_p(U_p)/p) = 𝒱_r(m_p)/p²` when `m_p < p` |
-| Lemma 5.1, at one height | `VarV_ge_at` (`BoundsVar`) | **replaced:** if `W_m + η + δ_m ≤ A/4` with `A = rH_m/2 > 0` and Proposition 4.1 holds at height `m` with slack `η`, then `𝒱_r(m) ≥ A²/24`. The upper count `|V_r(m)| ≤ N_small|𝒯_m|(2A/δ_m + 1)`, the lower count on `[W_m + η, A/2]` and its reflection to `[3A/2, 2A]` are as written; Lean concludes that `12|V_r(m) ∩ [0, A/2]| ≥ |V_r(m)|` instead of the proportion `1/2 − o(1)` |
+| Lemma 5.1, at one height | `VarV_ge_at` (`BoundsVar`) | **replaced:** if `η ≥ 0`, `W_m + η + δ_m ≤ A/4` with `A = rH_m/2 > 0` and Proposition 4.1 holds at height `m` with slack `η`, then `𝒱_r(m) ≥ A²/24`. The upper count `|V_r(m)| ≤ N_small|𝒯_m|(2A/δ_m + 1)`, the lower count on `[W_m + η, A/2]` and its reflection to `[3A/2, 2A]` are as written; Lean proves `12·|V_r(m) ∩ [0, A/2]| ≥ |V_r(m)|` and, by the reflection, `|V_r(m) ∩ [3A/2, 2A]| = |V_r(m) ∩ [0, A/2]|`, so the two tails together hold at least `1/6` of `V_r(m)`, where the written proof has at least `1/2 − o(1)` |
 | Lemma 5.1 | `VarV_lower` (`EdgeSigma`), with `tendsto_E`, `tendsto_errU`, `tendsto_eta`, `tendsto_delta`, `one_le_harmonic` | **replaced:** `𝒱_r(m) ≥ H_m²/96` for all large `m` (in place of `liminf 𝒱_r(m)/H_m² ≥ r²/32`); it uses Step 4 at height `m` (`upper_asymp`) and Proposition 4.1 at height `m` |
 
 ## Step 6. Lower bounds for `W` and `μ`; the size of `σ`
@@ -210,6 +217,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 | (7b) the two-sided bound and the ratios | `Gauss.ratio_bounds`, `Gauss.tendsto_ratios`, `Gauss.proportion_bounds_at` (`EdgeGauss`) | proved |
 | (7b) `η/σ → 0` | `Gauss.eta_ratio_sq_eq`, `Gauss.eta_div_sigma` (`EdgeGauss`) | proved |
 | (7b) the limit `Φ(z)` | `Gauss.window_tendsto` (`EdgeGauss`) | proved |
+| (7b) `0 < 𝒩 < ∞` for all large `n`, so the proportion is defined there | `Phi_pos`, `eventually_finite_nonempty_of_tendsto` (`EdgeWindow`), used in `gaussian_edge` and `signed_transfer` (`Main`) | **replaced:** the written proof bounds `𝒩` below by `|𝒯|(h/δ − 1) > 0`. Lean derives the same conclusion from the limit: `Φ(z) > 0`, so for all large `n` the quotient is positive, its denominator `Set.ncard` is not `0`, and the set of admissible points of `I_n` is finite and nonempty |
 | (7b) such `h_n` exist | `Gauss.n_div_four_le`, `Gauss.exists_window` (`EdgeGauss`) | proved, with `h_n = σ/log n` |
 | (b) | `gaussian_edge_of` (`EdgeGauss`), `gaussian_edge` (`Main`) | proved |
 | (7c) `c > r/2` | `mem_V_of_W`, `mem_V_of_window`, `ineq_up`, `eventually_W_add_eta` (`EdgeThreshold`) | proved |
@@ -224,7 +232,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 | (7e) `(log u)^12 ≤ (48/e)^12 u^{1/4}` and the final bound | `lv12_le`, `err_le` (`EdgeCount`) | **replaced:** `(log u)^12 ≤ u^{1/4}` once `(log u)^48 ≤ u`, so `2η + 4/n ≤ (2C + 4) u^{5/4}/√n` for large `n` |
 | (d) | `count_of` (`EdgeCount`), `count` (`Main`) | proved |
 | (7f) the signed sumset is `V_2(n) − H_n` | `signedSumset_eq_of`, `mem_signedSumset_iff` (`EdgeSigned`) | proved |
-| (7f) the transfer of the limit in (b), (c) and (d) at `r = 2` by translation by `−H_n` | `signedProportion_eq`, `signed_edge_iff`, `ncard_signedSumset`, `signed_transfer_of` (`EdgeSigned`) | proved |
+| (7f) the transfer of the limit in (b), (c) and (d) at `r = 2` by translation by `−H_n` | `signedProportion_eq`, `signed_edge_iff`, `ncard_signedSumset`, `signed_transfer_of` (`EdgeSigned`) | proved; `signed_transfer` (`Main`) adds, by `eventually_finite_nonempty_of_tendsto`, that the translated windows have at least one and only finitely many admissible points for all large `n` |
 | (e) | `signedSumset_eq`, `signed_transfer` (`Main`) | proved |
 
 ## Section 5. Remarks
@@ -237,7 +245,7 @@ prime, with `CoverAt n F` (`BoundsUpper`) the cover property at height `F`.
 
 ## Invariance and Remark 5.2
 
-All in `Remarks` (namespace `HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks`).
+All in `Remarks` (namespace `HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks`), except the row that names `EdgeWindow`.
 
 | Written step | Lean | Status |
 |---|---|---|
@@ -247,7 +255,8 @@ All in `Remarks` (namespace `HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks`)
 | 5.2 `x ∈ V_r(n) ⇒ x ≥ D(x) + E_0(x)` | `blockQ_subset`, `blockQ_ge`, `Dnum_add_E0_eq`, `Dnum_add_E0_le_of_mem_V`, with `E0` and `lowPrimes` | proved |
 | 5.2 `0 ≤ E_0(x)` | `d_nonneg'`, `E0_nonneg` | proved |
 | 5.2 `E_0(x) ≤ η` for `n` large, uniformly in `x`: the prime 2, the non-exceptional odd primes (dilation), the exceptional ones (the cost of (3c)) | `d_div_Q2_le`, `levelCost_nonneg`, `levelCost_top_le`, `d_div_Qp_le_cost`, `E0_le_cost`, `E0_le_at`, `E0_le` | **replaced:** Lean proves `0 ≤ E_0 ≤ C′ u (log u)^12/√n` for all large `n` and every numerator `b`, with `C′ = 4(16 C_π C + 3) + 2r`; this is the order of `η` (whose constant is `16 C_π C + 3`) rather than `η` itself, and the remark uses it only to say that `E_0` is negligible |
-| 5.2 "nothing in (a)–(e) changes"; the finite experiments | — | commentary; no claim |
+| 5.2 `E_0(0) = 0` for every `n`, as `s_p(0) = 0` and `d_p(0) = 0` | `d_zero`, `E0_zero` (`EdgeWindow`) | proved |
+| 5.2 "nothing in (a)–(e) changes"; the values of `E E_0(U)/σ` and `max E_0/σ` that reported external computations (not included in this standalone package) computes at three `n` | — | commentary and finite computations; no claim of the theorem |
 
 ## Section 6. Dependencies and checks
 

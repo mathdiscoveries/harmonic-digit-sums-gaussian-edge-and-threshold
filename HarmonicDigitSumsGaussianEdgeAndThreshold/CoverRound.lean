@@ -384,11 +384,11 @@ theorem round_cover {Ψ : ℝ → ℝ} (hΨ : IsCoverFn Ψ) {J₁ : ℝ}
       linarith
 
 
-/-- **Lemma 2.5 (one round).** Let `Ψ` be a cover function with (2.2). There is `p₁ ≥ 1`
-such that `Ψ⁺(t) = p₁ + 3 y_t Ψ(y_t)` is a cover function; moreover for every prime
-`p ≥ p₁` and every residue `h` the set `B` can be taken with all elements `≤ 3 y_p Ψ(y_p)`,
-prime to `p`, and real sum in `[1/4, 1/2]` (the full Lemma 2.5: Lemma 2.3 gives
-`ρ₀ = N / K_y ∈ [1/4, 1/2]` and Lemma 2.4 writes `ρ₀ = ∑_{d ∈ 𝒟} 1/d` exactly). -/
+/-- **Lemma 2.5 (one round), as Lean states it.** Here `y_t = ⌈4 log t⌉` (`ylog`), where the
+written lemma has `⌈2 log t⌉`. The conclusion keeps the size bound, the primality to `p`,
+the residue and the two mass bounds of the written lemma; the divisibility `b ∣ K_{y_p}` is
+used inside the proof (Lemma 2.3 gives `ρ₀ = N / K_y ∈ [1/4, 1/2]` and Lemma 2.4 writes
+`ρ₀ = ∑_{d ∈ 𝒟} 1/d` exactly) but is not part of the conclusion. -/
 theorem round_cover_ge {Ψ : ℝ → ℝ} (hΨ : IsCoverFn Ψ) {J₁ : ℝ}
     (h22 : ∀ q : ℝ, J₁ < q → Ψ q * (Real.sqrt q + 2) < q) (hpi : PiUpperProp) :
     ∃ p₁ : ℕ, 1 ≤ p₁ ∧ IsCoverFn (fun t => (p₁ : ℝ) + 3 * ylog t * Ψ (ylog t)) ∧

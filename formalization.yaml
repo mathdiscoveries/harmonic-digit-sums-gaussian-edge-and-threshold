@@ -204,7 +204,7 @@ automation:
   notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
 
 fidelity:
-  divergences: "The statements are those of the source. The independent uniform residues U_p are modelled by the uniform probability on the finite set of residue tuples. An interval of length h_n centred at a is any set between the open and the closed interval with end points a ∓ h_n/2. The proof differs from the written one in several steps, listed in lean-proof.md: the prime number theorem is replaced by Chebyshev's bounds and a proved Mertens estimate, the Lindeberg–Feller theorem by a proved central limit theorem for bounded summands on a finite product, and several constants are larger."
+  divergences: "The statements are those of the source. The independent uniform residues U_p are modelled by the uniform probability on the finite set of residue tuples. An interval of length h_n centred at a is any set between the open and the closed interval with end points a ∓ h_n/2. The proportion is defined in Lean for every set, with value 0 when the set has no or infinitely many admissible points; the theorems of (b) and (e) prove that the windows have at least one and only finitely many for all large n. The proof differs from the written one in several steps, listed in lean-proof.md: the prime number theorem is replaced by Chebyshev's bounds and a proved Mertens estimate, the Lindeberg–Feller theorem by a proved central limit theorem for bounded summands on a finite product, and several constants are larger."
 
 review:
   status: unchecked
@@ -221,7 +221,7 @@ alignment:
     - name: "sigma_asymptotic"
       informal: "(a) For every r ≥ 1, σ = n^(-1/2) u^(3/2+ε_n) for all large n, with ε_n → 0."
     - name: "gaussian_edge"
-      informal: "(b) For each integer r ≥ 1, window lengths h_n with h_n/σ → 0 and h_n L_n/rad(L_n) → ∞ exist, and for every real z, every such sequence h_n and every sequence of intervals I_n of length h_n centred at μ + zσ (with any choice of endpoints included), the proportion of locally admissible points of I_n that lie in V_r(n) tends to Φ(z)."
+      informal: "(b) For each integer r ≥ 1, window lengths h_n with h_n/σ → 0 and h_n L_n/rad(L_n) → ∞ exist, and for every real z, every such sequence h_n and every sequence of intervals I_n of length h_n centred at μ + zσ (with any choice of endpoints included), I_n contains at least one and only finitely many locally admissible points for all large n, and the proportion of locally admissible points of I_n that lie in V_r(n) tends to Φ(z)."
     - name: "threshold"
       informal: "(c) For each integer r ≥ 1 and fixed real c > 0, every locally admissible point of [cu²/l, rH_n − cu²/l] lies in V_r(n) for all large n if and only if c > r/2."
     - name: "count"
@@ -229,6 +229,6 @@ alignment:
     - name: "signedSumset_eq"
       informal: "(e) For every n, the signed harmonic sumset {∑_{1 ≤ k ≤ n} ε_k/k : ε_k ∈ {−1,0,1}} equals V_2(n) − H_n."
     - name: "signed_transfer"
-      informal: "(e) At r = 2, y is admissible for signed sums when y + H_n is admissible. The limit in (b) holds at centres μ + zσ − H_n under the same window conditions. For fixed real c > 0, all admissible points of [cu²/l − H_n,H_n − cu²/l] are signed sums for all large n exactly when c > 1. The normalized count in (d) is unchanged by translation."
+      informal: "(e) At r = 2, a real y, whether or not it is a signed sum, is admissible for signed sums when y + H_n is admissible. The conclusion of (b) for every sequence of windows, at least one and only finitely many admissible points for all large n and the limit Φ(z), holds at centres μ + zσ − H_n under the same window conditions. For fixed real c > 0, all admissible points of [cu²/l − H_n,H_n − cu²/l] are signed sums for all large n exactly when c > 1. The normalized count in (d) is unchanged by translation."
     - name: "harmonic_digit_sums_edge"
-      informal: "For fixed r ≥ 1, the conjunction of (a), the limit in (b), (c) and (d). Window existence is in gaussian_edge."
+      informal: "For fixed r ≥ 1, the conjunction of (a), the conclusion of (b) for every sequence of windows, (c) and (d). Window existence is in gaussian_edge."

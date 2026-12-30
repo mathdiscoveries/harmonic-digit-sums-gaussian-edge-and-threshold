@@ -35,8 +35,8 @@ cut-off of the harmonic sums and `r` the largest digit.
   the set of residues `∑_{j ≤ m_p} a_j / j mod p` with digits `0 ≤ a_j ≤ r`.
 * `LocallyAdmissible r n x`: `x = b / L_n` with `b ∈ ℤ` and `b / c_p mod p ∈ S_p`
   for every prime `p ≤ n`.
-* `d r n p s`: the least real value `∑_{j ≤ m_p} a_j / j` over digit vectors of
-  residue `s`.
+* `d r n p s`: for `s ∈ S_p`, the least real value `∑_{j ≤ m_p} a_j / j` over digit
+  vectors of residue `s`; for `s ∉ S_p` no vector has residue `s`, and the value is `0`.
 * `X`, `mu`, `sigma`, `W`: the forced cost `X = ∑_{√n < p ≤ n} d_p(U_p) / p` of
   independent uniform residues `U_p ∈ S_p`, its mean, its standard deviation and
   its largest value.
@@ -67,8 +67,9 @@ noncomputable def E (n : ℕ) : ℝ := (u n ^ 2 / 2 + u n * Real.log (u n)) / l 
 noncomputable def digitSum (M : ℕ) (a : ℕ → ℕ) : ℝ :=
   ∑ j ∈ Icc 1 M, (a j : ℝ) / j
 
-/-- The residue `∑_{1 ≤ j ≤ M} a_j · j⁻¹` in `ZMod p`, where `j⁻¹` is the inverse
-of `j` modulo `p` (used only for `M < p`, where every such `j` is invertible). -/
+/-- The sum `∑_{1 ≤ j ≤ M} a_j · j⁻¹` in `ZMod p`, with Mathlib's `ZMod` inverse `j⁻¹`
+(defined for all natural `p` and `M`). The local tests use it for a prime `p` and
+`M = m_p < p`, where every such `j` is invertible modulo `p` and `j⁻¹` is its inverse. -/
 def digitResidue (p M : ℕ) (a : ℕ → ℕ) : ZMod p :=
   ∑ j ∈ Icc 1 M, (a j : ZMod p) * (j : ZMod p)⁻¹
 
@@ -139,8 +140,10 @@ noncomputable def K (r n : ℕ) : ℕ :=
   Set.ncard {x : ℝ | LocallyAdmissible r n x ∧ 0 ≤ x ∧ x < 1}
 
 /-- The proportion of locally admissible points of `I` that belong to `V_r(n)`:
-their number divided by the number of locally admissible points of `I` (and `0`
-when `I` has none). -/
+their number divided by the number of locally admissible points of `I`. It is meant
+for a set `I` with at least one and only finitely many locally admissible points;
+when `I` has none or infinitely many, the count `Set.ncard` in the denominator is
+`0` and the value is `0`. -/
 noncomputable def proportion (r n : ℕ) (I : Set ℝ) : ℝ :=
   (Set.ncard {x | x ∈ I ∧ LocallyAdmissible r n x ∧ x ∈ V r n} : ℝ) /
     (Set.ncard {x | x ∈ I ∧ LocallyAdmissible r n x} : ℝ)
@@ -154,13 +157,16 @@ noncomputable def Phi (z : ℝ) : ℝ :=
 def signedSumset (n : ℕ) : Set ℝ :=
   {y | ∃ ε : ℕ → ℤ, (∀ k, -1 ≤ ε k ∧ ε k ≤ 1) ∧ ∑ k ∈ Icc 1 n, (ε k : ℝ) / k = y}
 
-/-- A point `y` is locally admissible for the signed sums when `y + H_n` is
-locally admissible for `r = 2`. -/
+/-- A real `y`, whether or not it lies in the signed sumset, is locally admissible
+for the signed sums when `y + H_n` is locally admissible for `r = 2`. Such a `y` is
+rational, since `y + H_n = b / L_n` and `H_n` is rational. -/
 def SignedLocallyAdmissible (n : ℕ) (y : ℝ) : Prop :=
   LocallyAdmissible 2 n (y + harmonic n)
 
 /-- The proportion of signed-admissible points of `I` that belong to the signed
-sumset: their number divided by the number of signed-admissible points of `I`. -/
+sumset: their number divided by the number of signed-admissible points of `I`
+(`0` when that count `Set.ncard` is `0`, which it is when `I` has none or
+infinitely many). -/
 noncomputable def signedProportion (n : ℕ) (I : Set ℝ) : ℝ :=
   (Set.ncard {y | y ∈ I ∧ SignedLocallyAdmissible n y ∧ y ∈ signedSumset n} : ℝ) /
     (Set.ncard {y | y ∈ I ∧ SignedLocallyAdmissible n y} : ℝ)
@@ -195,8 +201,9 @@ theorem sigma_asymptotic (r : ℕ) (hr : 1 ≤ r) :
 `h_n / σ → 0` and `h_n · L_n / rad(L_n) → ∞` exist. For every real `z`, every such
 sequence `h_n`, and every sequence of intervals `I_n` of length `h_n` centred at
 `μ + zσ` (open, closed or half-open: any set between the open and the closed
-interval with these end points), the proportion of locally admissible points of
-`I_n` that belong to `V_r(n)` tends to `Φ(z)`. -/
+interval with these end points), `I_n` contains at least one and only finitely
+many locally admissible points for all large `n`, and the proportion of locally
+admissible points of `I_n` that belong to `V_r(n)` tends to `Φ(z)`. -/
 theorem gaussian_edge (r : ℕ) (hr : 1 ≤ r) :
     (∃ h : ℕ → ℝ, Tendsto (fun n => h n / sigma r n) atTop (𝓝 0) ∧
         Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop) ∧
@@ -205,7 +212,9 @@ theorem gaussian_edge (r : ℕ) (hr : 1 ≤ r) :
       Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop →
       (∀ n, Set.Ioo (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2)) →
-      Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z)) :=
+      (∀ᶠ n in atTop, {x | x ∈ I n ∧ LocallyAdmissible r n x}.Finite ∧
+          {x | x ∈ I n ∧ LocallyAdmissible r n x}.Nonempty) ∧
+        Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z)) :=
   sorry
 
 /-- **(c), the sharp threshold.** Fix an integer `r ≥ 1` and a real `c > 0`. For all
@@ -232,10 +241,12 @@ theorem signedSumset_eq (n : ℕ) :
 /-- **(e), the assertions for signed sums.** Assertions (b), (c) and (d) for `r = 2`,
 translated by `−H_n`, with `μ = mu 2 n`, `σ = sigma 2 n` and `K = K 2 n`, and with a
 point `y` called locally admissible when `y + H_n` is locally admissible for
-`r = 2`. (i) For every real `z`, every sequence `h_n` with `h_n / σ → 0` and
-`h_n · L_n / rad(L_n) → ∞`, and every sequence of intervals `I_n` of length `h_n`
-centred at `μ + zσ − H_n` (any set between the open and the closed interval), the
-proportion of admissible points of `I_n` in the signed sumset tends to `Φ(z)`.
+`r = 2`, whether or not `y` is a signed sum. (i) For every real `z`, every sequence
+`h_n` with `h_n / σ → 0` and `h_n · L_n / rad(L_n) → ∞`, and every sequence of
+intervals `I_n` of length `h_n` centred at `μ + zσ − H_n` (any set between the open
+and the closed interval), `I_n` contains at least one and only finitely many
+admissible points for all large `n`, and the proportion of admissible points of
+`I_n` in the signed sumset tends to `Φ(z)`.
 (ii) For every real `c > 0`: for all large `n` every admissible point of
 `[c·u²/l − H_n, H_n − c·u²/l]` is a signed sum, if and only if `c > 1` (`= r/2`).
 (iii) `|signed sumset| / K = 2·H_n − 2μ + O(u^(5/4) / √n)`. -/
@@ -247,7 +258,9 @@ theorem signed_transfer :
             (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) - h n / 2)
             (mu 2 n + z * sigma 2 n - (harmonic n : ℝ) + h n / 2)) →
-      Tendsto (fun n => signedProportion n (I n)) atTop (𝓝 (Phi z))) ∧
+      (∀ᶠ n in atTop, {y | y ∈ I n ∧ SignedLocallyAdmissible n y}.Finite ∧
+          {y | y ∈ I n ∧ SignedLocallyAdmissible n y}.Nonempty) ∧
+        Tendsto (fun n => signedProportion n (I n)) atTop (𝓝 (Phi z))) ∧
     (∀ c : ℝ, 0 < c →
       ((∀ᶠ n in atTop, ∀ y ∈ Set.Icc (c * u n ^ 2 / l n - (harmonic n : ℝ))
             ((harmonic n : ℝ) - c * u n ^ 2 / l n),
@@ -260,8 +273,10 @@ theorem signed_transfer :
 `O(u · log log u / l)`, and `σ = n^(-1/2) · u^(3/2 + ε_n)` for large `n` with
 `ε_n → 0`; (b) for every real `z`, every sequence `h_n` with `h_n / σ → 0` and
 `h_n · L_n / rad(L_n) → ∞`, and every sequence of intervals `I_n` of length `h_n`
-centred at `μ + zσ` (any set between the open and the closed interval), the
-proportion of locally admissible points of `I_n` in `V_r(n)` tends to `Φ(z)`;
+centred at `μ + zσ` (any set between the open and the closed interval), `I_n`
+contains at least one and only finitely many locally admissible points for all
+large `n`, and the proportion of locally admissible points of `I_n` in `V_r(n)`
+tends to `Φ(z)`;
 (c) for every real `c > 0`, every locally admissible point of
 `[c·u²/l, r·H_n − c·u²/l]` lies in `V_r(n)` for all large `n` if and only if
 `c > r/2`; (d) `|V_r(n)| / K − (r·H_n − 2μ) = O(u^(5/4) / √n)`. -/
@@ -277,7 +292,9 @@ theorem harmonic_digit_sums_edge (r : ℕ) (hr : 1 ≤ r) :
       Tendsto (fun n => h n * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ)) atTop atTop →
       (∀ n, Set.Ioo (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2) ⊆ I n ∧
         I n ⊆ Set.Icc (mu r n + z * sigma r n - h n / 2) (mu r n + z * sigma r n + h n / 2)) →
-      Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z))) ∧
+      (∀ᶠ n in atTop, {x | x ∈ I n ∧ LocallyAdmissible r n x}.Finite ∧
+          {x | x ∈ I n ∧ LocallyAdmissible r n x}.Nonempty) ∧
+        Tendsto (fun n => proportion r n (I n)) atTop (𝓝 (Phi z))) ∧
     (∀ c : ℝ, 0 < c →
       ((∀ᶠ n in atTop, ∀ x ∈ Set.Icc (c * u n ^ 2 / l n)
             ((r : ℝ) * (harmonic n : ℝ) - c * u n ^ 2 / l n),

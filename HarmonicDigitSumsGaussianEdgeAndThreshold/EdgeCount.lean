@@ -160,7 +160,7 @@ theorem mem_V_of_bounds {r n : ℕ} {η : ℝ}
     rw [← heq] at hin
     exact mem_V_reflect_iff.1 hin
 
-/-- The sum over `𝒯` of `(G(t) − c) · D − 1` for `G(t) = r H_n − X(t) − X(t̃)`. -/
+/-- The sum over `𝒯` of `(G(t) − 2a) · D − 1` for `G(t) = r H_n − X(t) − X(t̃)`. -/
 theorem sum_reflect_form (r n : ℕ) (a D : ℝ) :
     ∑ t ∈ TF r n, (((r : ℝ) * (harmonic n : ℝ) - X r n (reflT r n t) - a - (X r n t + a)) * D - 1) =
       (TF r n).card * (((r : ℝ) * (harmonic n : ℝ) - 2 * a - 2 * mu r n) * D - 1) := by

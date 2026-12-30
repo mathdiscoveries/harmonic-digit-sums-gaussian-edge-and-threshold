@@ -211,8 +211,9 @@ theorem count_window_true (r n : ℕ) (α β : ℝ) (hαβ : α ≤ β) (I : Set
   push_cast at h1' h2'
   exact ⟨h1', h2'⟩
 
-/-- Step 7b at one `n`: the proportion lies between `P(X ≤ lo − η)(ρ − 1)/(ρ + 1)` and
-`P(X ≤ hi)(ρ + 1)/(ρ − 1)`, where `ρ = (hi − lo) L_n / rad(L_n) > 1`. -/
+/-- Step 7b at one `n`, for a window between `(lo, hi)` and `[lo, hi]` with `hi ≤ r H_n / 2`,
+completion at `n` with slack `η`, and `ρ = (hi − lo) L_n / rad(L_n) > 1`: the proportion lies
+between `P(X ≤ lo − η)(ρ − 1)/(ρ + 1)` and `P(X ≤ hi)(ρ + 1)/(ρ − 1)`. -/
 theorem proportion_bounds_at {r n : ℕ} {I : Set ℝ} {lo hi η : ℝ}
     (h1 : Set.Ioo lo hi ⊆ I) (h2 : I ⊆ Set.Icc lo hi)
     (hρ : 1 < (hi - lo) * (Nat.lcmUpto n : ℝ) / (primorial n : ℝ))

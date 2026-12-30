@@ -18,8 +18,8 @@ public import Mathlib.Tactic.IntervalCases
 # Step 1 of the proof: prime powers, residues and necessity
 
 Facts about `Q_p`, `m_p`, `c_p` for a prime `p ≤ n`; digit sums over a finite index
-set; the residue formula (4.1) of the written proof, Step 1a; and the consequence
-that every element of `V_r(n)` is locally admissible.
+set; and the residue formula (4.1) of the written proof, Step 1a. `Necessity` uses the
+formula to prove that every element of `V_r(n)` is locally admissible.
 -/
 
 @[expose] public section

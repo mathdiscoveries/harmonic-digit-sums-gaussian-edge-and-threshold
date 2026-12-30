@@ -46,8 +46,9 @@ theorem mem_V_of_W {r n : ℕ} {η : ℝ}
   rw [X_largeTuple] at hX
   exact hcomp b hb (by linarith) h2
 
-/-- Step 7c (`c > r/2`) at one height: if `W + η ≤ c₀`, every admissible point of
-`[c₀, r H_n − c₀]` lies in `V_r(n)` (the upper half by the reflection, Step 1c). -/
+/-- Step 7c (`c > r/2`) at one height, assuming completion at `n` with slack `η`: if
+`W + η ≤ c₀`, every admissible point of `[c₀, r H_n − c₀]` lies in `V_r(n)` (the upper half
+by the reflection, Step 1c). -/
 theorem mem_V_of_window {r n : ℕ} {η c₀ : ℝ}
     (hcomp : ∀ b : ℤ, AdmNum r n b →
       Dnum r n b + η ≤ (b : ℝ) / (Nat.lcmUpto n : ℝ) →

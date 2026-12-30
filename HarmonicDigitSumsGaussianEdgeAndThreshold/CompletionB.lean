@@ -21,7 +21,7 @@ Corollary 2.7 supplies covers by integers `b ≤ F`, `b < p`).
   `T · p^a · F_p ≤ n`, and the pools `pool n F p a` (Step 2b): `{p^a T b : 1 ≤ b ≤ F_p}` at
   an ordinary level, all multiples `Q_p j`, `1 ≤ j ≤ m_p`, at an exceptional one.
 * `poolsLE`, `poolsOf`, `poolsUpTo`: unions of pools; `R2 n`, the powers of two in
-  `[1, n]`; `Nall n`, the union of the blocks `N_p` for `√n < p ≤ n`; and the reservoir
+  `[1, n]` for `n ≥ 1` (and `R2 0 = {1}`); `Nall n`, the union of the blocks `N_p` for `√n < p ≤ n`; and the reservoir
   `Gset n F` (Step 2d), the rest of `[1, n]`.
 
 The properties (2c) of the pools are `pool_shape` and its consequences, and Fact (E) is
@@ -76,7 +76,8 @@ def poolsOf (n F p : ℕ) : Finset ℕ := poolsLE n F p (Nat.log p n)
 /-- The pools of all levels of the odd primes `p ≤ m`, `p² ≤ n`. -/
 def poolsUpTo (n F m : ℕ) : Finset ℕ := ((smallOdd n).filter (· ≤ m)).biUnion (poolsOf n F)
 
-/-- The powers of two `2^0, …, 2^{log₂ n}` in `[1, n]` (the set `R_2` of Step 2d). -/
+/-- The powers of two `2^0, …, 2^{log₂ n}` (the set `R_2` of Step 2d): for `n ≥ 1` the powers
+of two in `[1, n]`, and `{1}` for `n = 0`. -/
 def R2 (n : ℕ) : Finset ℕ := (range (Nat.log 2 n + 1)).image (fun i => 2 ^ i)
 
 /-- The union of the blocks `N_p`, `√n < p ≤ n`. -/
@@ -364,7 +365,8 @@ theorem R2_subset (n : ℕ) (hn : 1 ≤ n) : R2 n ⊆ Icc 1 n := by
 
 theorem Gset_subset (n F : ℕ) : Gset n F ⊆ Icc 1 n := Finset.sdiff_subset
 
-/-- Every element of the reservoir is at least `3` (`1, 2 ∈ R_2`). -/
+/-- Every element of the reservoir is at least `3`: each of `1, 2` that lies in `[1, n]` is in
+`R_2`. -/
 theorem three_le_of_mem_Gset {n F k : ℕ} (hk : k ∈ Gset n F) : 3 ≤ k := by
   simp only [Gset, mem_sdiff, mem_Icc, mem_union, not_or] at hk
   obtain ⟨⟨h1, hkn⟩, -, hR⟩ := hk

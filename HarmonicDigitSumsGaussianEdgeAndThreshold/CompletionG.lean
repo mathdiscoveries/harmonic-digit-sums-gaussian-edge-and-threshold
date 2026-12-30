@@ -33,8 +33,8 @@ theorem log_rpow_one_div {n k : ℕ} (hn : 1 ≤ n) :
     Real.log ((n : ℝ) ^ ((1 : ℝ) / k)) = Real.log n / k := by
   rw [Real.log_rpow (by exact_mod_cast (show 0 < n by omega))]; ring
 
-/-- The arithmetic behind (3a): with `l/2 − 1 ≤ A ≤ l/2` (`A = log √n`) and
-`3l/4 − 1 ≤ B ≤ 3l/4` (`B = log n^{3/4}`), the two ranges contribute at most `l/2 − 5/2`. -/
+/-- The arithmetic behind (3a), with `A` and `B` the logarithms of the two split points of
+the primes `√n < p ≤ n` (in (3a), `A = log ⌊√n⌋` and `B = log ⌊n^{3/4}⌋`). -/
 theorem nall_arith {l A B K : ℝ} (hK : 0 ≤ K) (hl : 24 * K + 70 ≤ l)
     (hA1 : l / 2 - 1 ≤ A) (hA2 : A ≤ l / 2) (hB1 : 3 * l / 4 - 1 ≤ B) (hB2 : B ≤ 3 * l / 4) :
     (1 + l - A) * (B - A + K) / A + (1 + l - B) * (l - B + K) / B ≤ l / 2 - 5 / 2 := by
