@@ -7,7 +7,7 @@ results are cited without proof: the prime number theorem with a remainder
 term, and the Lindeberg–Feller central limit theorem (Section 1). Every
 other lemma is stated and proved here.
 
-The companion the external script recomputes finite identities and finite
+The companion external script recomputes finite identities and finite
 cases that illustrate the steps below (Section 6.3). The proof does not
 rely on any computation.
 
@@ -44,14 +44,22 @@ n, m_p = ⌊n/Q_p⌋, c_p = L_n/Q_p, and
 S_p = {∑_{j≤m_p} a_j/j mod p : 0 ≤ a_j ≤ r}, with inverses modulo p. Since
 Q_p ≤ n < p·Q_p, we have 1 ≤ m_p ≤ p−1, and c_p is an integer prime to p.
 A rational x is locally admissible if x = b/L_n with b ∈ Z and
-s_p(x) := b/c_p mod p lies in S_p for every prime p ≤ n. For p > √n one has
-p² > n, so Q_p = p and m_p = ⌊n/p⌋; for s ∈ S_p, d_p(s) is the least real
+s_p(x) := b/c_p mod p lies in S_p for every prime p ≤ n. For a prime p with
+√n < p ≤ n one has p² > n ≥ p, so Q_p = p and m_p = ⌊n/p⌋ (Q_p, m_p and S_p
+are defined only for p ≤ n); for s ∈ S_p, d_p(s) is the least real
 value of ∑_{j≤m_p} a_j/j over vectors (a_j) ∈ {0,…,r}^{m_p} whose residue
 ∑ a_j/j mod p equals s. With (U_p)_{√n<p≤n} independent, U_p uniform on
 S_p, X = ∑_{√n<p≤n} d_p(U_p)/p, μ = E X, σ² = Var X (σ ≥ 0), W = max X.
 Φ is the standard normal distribution function. The signed harmonic sumset
-is {∑_{k≤n} ε_k/k : ε_k ∈ {−1,0,1}}; a point y of it is locally admissible
-when y + H_n is locally admissible for r = 2.
+is {∑_{k≤n} ε_k/k : ε_k ∈ {−1,0,1}}. Every rational y, whether or not it
+lies in the signed sumset, is called locally admissible (for the signed
+sumset) when y + H_n is locally admissible for r = 2; the test is the same
+translated test for points inside and outside the sumset. (For example, at
+n = 3 the point y = −5/3 is not in the signed sumset, since y + H_3 = 1/6
+is not in V_2(3), whose least nonzero elements are 1/3 and 1/2; but 1/6 is
+locally admissible for r = 2: here L_3 = 6, b = 1, s_2(1/6) = 1/3 ≡ 1 and
+S_2 = {0, 1}, s_3(1/6) = 1/2 ≡ 2 and S_3 = {0, 1, 2}. So y is locally
+admissible.)
 
 ### 0.3 How the statement is read
 
@@ -72,6 +80,18 @@ lies in V_r(n). "Locally admissible fractional parts" are the locally
 admissible points of [0,1); the admissible set is invariant under x → x+1
 (Step 1d), so K is the number of admissible points in any half-open
 interval of length 1.
+
+"The proportion of locally admissible points in I belonging to V_r(n)" is
+defined for an interval I that contains at least one and only finitely many
+locally admissible points; it is the quotient of the two counts. A bounded
+interval contains only finitely many admissible points (they lie in the
+discrete set L_n^(−1)Z), and it may contain none: for n = 2 the admissible
+points are the half-integers and integers, and I = [1/8, 1/4] contains
+none. An unbounded interval contains infinitely many (the admissible set is
+invariant under x → x+1). In (b), I_n has finite length h_n, and Step 7b
+shows that for all large n it contains at least one admissible point; the
+limit in (b) is the limit of the proportions at these n, which are defined
+for all large n.
 
 No detail of the statement needed to be changed.
 
@@ -165,9 +185,13 @@ tends to 0 by (P2). By partial summation,
 and ∫_y^∞ ds/(s² log s) ≤ (1/log y)∫_y^∞ s^(−2) ds = 1/(y log y). So
 ε_5 = 3ε* works.
 
-**(P6) Higher prime powers (elementary).** (i) The number of prime powers
-p^a ≤ t with a ≥ 2 is at most √t + t^(1/3) log t/log 2 (for a = 2 at most √t
-choices of p; for a ≥ 3, p ≤ t^(1/3) and a ≤ log t/log 2). (ii) For real
+**(P6) Higher prime powers (elementary).** (i) For real t ≥ 1, the number of
+prime powers p^a ≤ t with a ≥ 2 is at most √t + t^(1/3) log t/log 2 (for
+a = 2 at most √t choices of p; for a ≥ 3, p ≤ t^(1/3) and a ≤ log t/log 2;
+for t ≥ 1 the bound is ≥ 0, as log t ≥ 0). (For 0 < t < 1 the count is 0
+but the expression can be negative, e.g. 1/2 − 2(1/4)^(1/3) < 0 at
+t = 1/4; this range is never used: (i) is applied only at t = y ≥ 1 in
+Lemma 2.4.) (ii) For real
 Y ≥ 1, the sum of 1/p^a over prime powers p^a > Y with a ≥ 2 is at most
 6/√Y. Proof of (ii): for a prime p let a_0 ≥ 2 be least with p^(a_0) > Y;
 then ∑_{a≥a_0} p^(−a) ≤ 2p^(−a_0). If p ≤ √Y, then p^(−a_0) < 1/Y and there
@@ -350,8 +374,13 @@ prime power q′ < q satisfies K_{q′} = K_{q−1}, so (Inv) holds at its turn;
 after the least prime power q > J, K_{q−1} = K_J.
 
 *The new denominators* d = q t_q b. The exact power of s in d is q (s ∤ t_q,
-s ∤ b); every other prime power dividing d divides t_q b and is < q by
-(2.3). So P*(d) = q ≤ y and d | K_y. Denominators from different q have
+s ∤ b), so the powers of s dividing d are s^e with e ≤ a, and those with
+e < a are ≤ q/s < q (they divide d but need not divide t_q b: for
+y = q = 2^a with a ≥ 3 and ρ_0 = 1/4 + 1/q, the first step has
+τ = t_q = 1 and qρ_0 = q/4 + 1 odd, B = {1} is a valid choice, and it gives
+d = q, with 2 | d but 2 ∤ t_q b = 1). For a prime s′ ≠ s, the exact power of s′ in d is its exact
+power in t_q b, so every power of s′ dividing d divides t_q b and is
+≤ t_q b < q by (2.3). So P*(d) = q ≤ y and d | K_y. Denominators from different q have
 different P*; for the same q they differ because the b do. Moreover
 d ≤ q t_q Ψ(s) < (qτ + 2q)Ψ(y) ≤ 3yΨ(y), as qτ ≤ y and q ≤ y.
 
@@ -422,7 +451,8 @@ Fix the absolute cover function Φ = Φ_2 and the constants C_0, p_0 of
 
 **Corollary 2.7.** For every odd prime p and every residue h mod p there is
 B ⊆ [F_p] with w(B) ≡ h (mod p) and real w(B) ≤ 1. Moreover F_p < p,
-F_p ≤ Φ(p), and for n ≥ p_0 and every prime p ≤ n,
+F_p ≤ Φ(p), and for n ≥ p_0 and every odd prime p ≤ n (F_p is not defined
+at p = 2, and is never used there),
 
     F_p ≤ Φ(n) ≤ F := C_0·l·u·(log u)^12.                               (2.6)
 
@@ -487,8 +517,9 @@ with m = ⌊n/p⌋, for which m ≤ n/p < m + 1.
 log y = l − L ≥ l/2, |R_2(n) − R_2(y)| ≤ 2C_M/l + 4C_M/l, and
 log log n − log log y = −log(1 − L/l) ≤ 2L/l since L/l ≤ 1/2.
 
-(3.4): let g(t) = l/log t − 1 = log(n/t)/log t on [y, n]; it is positive,
-C¹ and decreasing, g(n) = 0, g(y) = L/(l − L) ≤ 2L/l. With A, R as in (P3),
+(3.4): let g(t) = l/log t − 1 = log(n/t)/log t on [y, n] (here
+y ≥ √n ≥ 4 > 1, so log t > 0); it is nonnegative (positive on [y, n) and
+zero at t = n), C¹ and decreasing, g(n) = 0, g(y) = L/(l − L) ≤ 2L/l. With A, R as in (P3),
 
     ∑_{y<p≤n} log(n/p)/p = ∑_{y<p≤n} g(p)(log p)/p = ∫_{(y,n]} g dA
                           = ∫_y^n g(t) dt/t + ∫_{(y,n]} g dR.
@@ -709,9 +740,15 @@ an index just used; those indices are ≤ n with prime factors ≤ √n by (2c).
 So every odd prime power dividing den(ρ′) is a level. At p: in Case 1,
 qρ′ = qρ − T^(−1)w(B) ≡ h − T^(−1)Th = 0; in Case 2, qρ′ = qρ − ∑ a_j/j ≡
 h − h = 0 (mod p). So v_p(qρ′) ≥ 1 and the power of p in den(ρ′) is ≤ q/p.
-At p″ ≠ p odd: its power in den(ρ) is a level ≤ q and ≠ q, so < q; its power
-in an index just used is < p ≤ q by (2c)(ii). So every odd prime power
-dividing den(ρ′) is a level < q, hence ≤ q_{i+1}. After q_N = 3, no odd
+At p″ ≠ p odd: the exact power of p″ in den(ρ) is either 1 (p″ need not
+divide den(ρ)) or, by (Inv_i), a level ≤ q, and it is ≠ q as q is a power
+of p; so it is < q. Its exact power in an index just used is 1 or < p ≤ q
+by (2c)(ii). The exact power of p″ in den(ρ′) is at most the larger of
+these, hence < q; so it is either 1 or a power p″^b (b ≥ 1) with p″^b < q.
+Likewise the exact power of p in den(ρ′) is either 1 or p^b with
+1 ≤ b ≤ a − 1. So for every odd prime the exact power dividing den(ρ′) is
+1 or < q; when it is not 1, it is an odd prime power dividing den(ρ′),
+hence a level (as shown above), and a level below q is ≤ q_{i+1}. After q_N = 3, no odd
 prime divides the denominator: with ρ_fin the final residual, den(ρ_fin)
 is a power of two dividing L_n, i.e. it divides Q_2.
 
@@ -783,7 +820,11 @@ d_p(s) ≤ 1/T ≤ 2F_p/m (⌊y⌋ ≥ y/2 for y ≥ 1). Also m ≥ n/(2p). Henc
 
     d_p(s)/p ≤ 4F/n   for every s and every prime √n < p ≤ n/F.          (4.9)
 
-(The constant is 4, from two uses of ⌊y⌋ ≥ y/2; 2F/n would need F_p | m.)
+(The constant 4 comes from two uses of ⌊y⌋ ≥ y/2 and suffices below. The
+sharper bound 2F/n also holds, with no divisibility condition on m: since
+⌊⌊y⌋/f⌋ = ⌊y/f⌋ for real y ≥ 0 and integers f ≥ 1, T = ⌊n/(pF_p)⌋, and
+n/(pF_p) ≥ F/F_p ≥ 1, so T ≥ n/(2pF_p) and d_p(s)/p ≤ 1/(pT) ≤ 2F_p/n ≤
+2F/n.)
 There are at most π(n/F) ≤ 2(n/F)/log(n/F) ≤ 4n/(Fl) such primes, so they
 contribute at most 16/l to W, and to μ.
 
@@ -800,7 +841,9 @@ and (log F)² = u² + 2u log u + 24u log log u + O(u), so
     W ≤ rE + (12 + o(1))·r·u log log u/l,
     μ ≤ (r/2)E + (6 + o(1))·r·u log log u/l.                            (4.10)
 
-This step uses only (4.3), Corollary 2.7 and Lemma 3.2.
+This step uses only (4.3), Corollary 2.7, Lemma 3.2 and (P2): the bound
+π(n/F) ≤ 2(n/F)/log(n/F) in (4b) is (P2) at t = n/F, which is ≥ √n ≥ t_π
+for large n (F ≤ √n/2).
 
 **(4d) The largest summand.** By (4.9), and d_p(s)/p ≤ rH_{m_p}/p ≤
 r(1 + log F)F/n for p > n/F (m_p < F there),
@@ -924,6 +967,9 @@ a + h/2 ≤ rH_n/2 and h/δ > 1. Let 𝒩 be the number of locally admissible
 points in I_n, and 𝒩_V the number of those in V_r(n). By (1d) and (4.5)
 each class C_t, t ∈ 𝒯, has between h/δ − 1 and h/δ + 1 points in I_n, so
 |𝒯|(h/δ − 1) ≤ 𝒩 ≤ |𝒯|(h/δ + 1).
+Since |𝒯| ≥ 1 (each S_p contains 0) and h/δ > 1, this gives 0 < 𝒩 < ∞
+for these n, so the proportion 𝒩_V/𝒩 is defined for all large n (Section
+0.3), and the assertion concerns these values.
 
 Upper bound: if x ∈ V_r(n) ∩ C_t ∩ I_n then D(t) = D(x) ≤ x ≤ a + h/2 by the
 sandwich (i), so 𝒩_V ≤ (h/δ + 1)·#{t ∈ 𝒯 : D(t) ≤ a + h/2} =
@@ -985,7 +1031,8 @@ for u ≥ 1 (the maximum of 12 log y − y/4 over y > 0 is at y = 48), so
 
 **(7f) Signed sums (assertion e).** {∑_{k≤n} ε_k/k : ε_k ∈ {−1,0,1}} =
 {∑_{k≤n}(a_k − 1)/k : a_k ∈ {0,1,2}} = V_2(n) − H_n. With the convention
-that y is locally admissible when y + H_n is (for r = 2), the translation
+that every rational y, in the signed sumset or not, is locally admissible
+when y + H_n is (for r = 2), the translation
 x → x − H_n maps admissible points to admissible points and V_2(n) onto the
 signed sumset, so each assertion for r = 2 becomes the corresponding
 assertion for the signed sumset (intervals centred at μ + zσ − H_n, the
@@ -1021,8 +1068,15 @@ the prime 2 contributes < 2/n; a non-exceptional odd p contributes
 ≤ 4F/n by the dilation argument of (4b) with Q_p in place of p; and the
 exceptional ones contribute at most the exceptional cost of (3c). So the
 statement could equally be made with D + E_0, and nothing in (a)–(e)
-changes. At computable n, however, E_0 is of the same order as σ (Section
-6.3), so finite experiments see a displaced edge.
+changes. E_0 is not of one size at all points: s_p(0) = 0 and d_p(0) = 0,
+so E_0(0) = 0 for every n. For a residue tuple U = (U_p)_{p≤√n} with
+independent U_p uniform on S_p, put E_0(U) = ∑_{p≤√n} d_p(U_p)/Q_p, and let
+σ be as in the statement at the same n. The external script (Section 6.3) computes
+E E_0(U)/σ ≈ 0.724, 0.576, 0.516 at n = 1500, ≈ 0.758, 0.622, 0.546 at
+n = 10^4 and ≈ 0.663, 0.584, 0.519 at n = 10^5, for r = 1, 2, 3, and
+max E_0/σ between 1.01 and 1.56 at these n. These are values of this one
+statistic at these three n; the edge profile of V_r(n) is not computed
+there.
 
 ### 5.3 The case c = r/2
 
@@ -1048,7 +1102,7 @@ uniform as c → r/2. (7d) depends on r only.
 
 - **(S1) The short cover.** Lemma 2.1: bad primes b with the same j all
   divide one non-zero integer N_j of size ≤ (2Mη + 2)x; the number of j is
-  4Mη + 3; the margins 9λ^9 ≤ λ^10/2 and (π²/4)λ² > λ hold for λ ≥ 40.
+  at most 4Mη + 3 (it can be smaller; there may be no bad b at all); the margins 9λ^9 ≤ λ^10/2 and (π²/4)λ² > λ hold for λ ≥ 40.
   Lemma 2.4: the three conditions on the multiplier — t_q b < q (from (2.2)
   via (2.3)), s ∤ t_q (choice among two consecutive integers), and
   q t_q ≥ min(q^(3/2), y) (from t_q ≥ τ) — are verified in the step.
@@ -1057,53 +1111,92 @@ uniform as c → r/2. (7d) depends on r only.
   factor > √n; so no index used before level Q_p is a multiple of Q_p
   (Fact (E)), and h = s_p(x) ∈ S_p.
 - **(S3) The completion cost.** The factor 1/log of (P5) at the levels
-  Q_p = p² is used in (3c). The ordinary cost (8 + o(1))C_0u(log u)^12/√n is
-  a fixed fraction of η, not o(η); only the total against η matters, and
-  the total is ≤ 9C_0u(log u)^12/√n = η.
+  Q_p = p² is used in (3c). The upper bound (8 + o(1))C_0u(log u)^12/√n
+  for the ordinary cost is a fixed fraction of η, not o(η); no lower bound
+  for the actual ordinary cost is claimed (it is 0 when every chosen B is
+  empty). Only the total upper bound against η matters, and it is
+  ≤ 9C_0u(log u)^12/√n = η.
 - **(S4) Injectivity.** (4.13): all but n^(o(1)) primes in (n/Z, n] are
   injective, with Z = ⌊lu/(log u)²⌋.
 - **(S5) c = r/2.** W ≥ rE − (2 + o(1))r u log log u/l, so
   W − (r/2)u²/l ≥ r u log u/l − (2 + o(1))r u log log u/l > 0.
 - **Dilation constant.** (4.9) has 4F/n, from two uses of ⌊y⌋ ≥ y/2;
   (4.11) carries it.
-- **Order of steps.** Step 4 uses only (4.3), Corollary 2.7 and Lemma 3.2;
+- **Order of steps.** Step 4 uses only (4.3), Corollary 2.7, Lemma 3.2 and
+  (P2);
   Lemma 5.1 uses Proposition 4.1 and Step 4 at height m; Step 6 uses Lemma
   5.1. There is no circularity.
-- **w(G) ≥ H_n/2.** This needs the exact value I(l/2) = (log 2 − 1/2)l
-  (Lemma 3.2 at L = l/2); the expansion L²/(2l) + O(L³/l²) is useless there.
+- **w(G) ≥ H_n/2.** The exact value I(l/2) = (log 2 − 1/2)l (Lemma 3.2 at
+  L = l/2) is convenient but not needed: the explicit upper bound in (3.4)
+  at L = l/2 gives I(l/2) ≤ (1/8 + 1/12)l = 5l/24 < l/2, which also
+  suffices; only an estimate with an unspecified error constant, such as
+  L²/(2l) + O(L³/l²), would be inconclusive there.
   It is an asymptotic fact with a non-explicit threshold n_1. At n = 2000
   it fails for the trivial covers F_p = p − 1 (w(G) ≈ 3.64 < H_n/2 ≈ 4.09)
   and holds for the least covers (w(G) ≈ 4.19); see the external script, check T1.
 
 ### 6.3 Finite checks (the external script)
 
-The external script recomputes, in exact arithmetic unless noted: the elementary
-inequalities and the Fourier identity of Lemma 2.1; Lemmas 2.2 and 2.3 on
-explicit inputs; the step of Lemma 2.4 with searched covers at y = 3000;
-I(l/2) = (log 2 − 1/2)l and sup_u (log u)^12/u^(1/4) = (48/e)^12 (checks P1–P7). On exact V_r(n), 2 ≤ n ≤ 13, r = 1, 2, 3, it checks
+The external script recomputes the following. Its checks run serially, one after
+another, in one Python worker process, which the parent process starts
+through a process pool of size 1; for T3 the worker compiles the block
+program with a C++ compiler in a subprocess and runs it as a separate
+executable with one computation thread. Part I (checks P1–P7): in floating point,
+cos y ≤ exp(−y²/2) on a grid of [0, π/2] (P1), the Fourier identity behind
+Lemma 2.1 for random subset sums of inverses in complex doubles with
+tolerance 10^(−9) (P2), and the numerical inequalities of Lemma 2.1 at
+λ = 40 only, in doubles (P3); exactly, Lemmas 2.2 and 2.3 on explicit
+inputs (P4, P5) and the step of Lemma 2.4 with searched covers at y = 3000
+(P6). In P6, t_q is chosen from ⌈τ⌉ = min(⌈√q⌉, ⌈y/q⌉) (the ceiling is
+monotone), with ⌈√q⌉ = ⌊√(q − 1)⌋ + 1 and ⌈y/q⌉ computed in integers, and
+the bounds τ ≤ t_q < τ + 2 and q t_q ≥ min(q^(3/2), y) are tested by the
+integer comparisons t_q² ≥ q or q t_q ≥ y; (t_q − 2 < 0 or
+(t_q − 2)² < q) and (t_q − 2)q < y; and (q t_q)² ≥ q³ or q t_q ≥ y. P7 checks the closed form
+I(l/2) = (log 2 − 1/2)l symbolically, and compares
+sup_{u≥1} (log u)^12/u^(1/4) with (48/e)^12 only on a grid of log u in
+[0, 200]; this sampling does not certify the supremum, which is proved in
+(7e) (the restriction u ≥ 1 matters: as u decreases to 0 the expression
+tends to infinity). On exact V_r(n), 2 ≤ n ≤ 13, r = 1, 2, 3, it checks
 necessity, (4.1), reflection, x ≥ D(x), rH_n − x ≥ D(rH_n − x),
 x ≥ D(x) + E_0(x), K = (L_n/rad L_n)∏|S_p| by direct count, and the
-per-class containment and counting identity of (7e), and reports the
-admissible points that pass the necessary tests but are absent (T2). It
+per-class containment and counting identity of (7e) (T2). For each of the
+36 cases it computes two counts: the admissible points x that satisfy
+x ≥ D(x) and rH_n − x ≥ D(rH_n − x) but are not in V_r(n), and those that
+also satisfy the sharper tests with E_0; it prints these two counts only
+for n ∈ {6, 10, 12, 13} at each r, and does not list or identify the absent
+points themselves. It
 runs the completion of Step 3 level by level (trivial covers F_p = p − 1
 and searched covers) at n ∈ {150, 600, 2000}, r ∈ {1, 2, 3}, on 500 random
 admissible x ∈ [rH_n/4, rH_n/2] each, checking digits ≤ r, disjoint index
 sets, the denominator invariant before every level, h = s_p(x) at every
 exceptional level and the final sum; samples where the realized cost or
 the greedy step exceeds the available slack (possible at these n) are
-counted, not treated as errors (T1). At n ∈ {1500, 10^4, 10^5} it computes
-d_p on every block by a min-cost dynamic program modulo p (in exact integer
-arithmetic when the scaled sums fit in 125 bits, which covers every block
-with m_p ≤ 80 and in particular every block of (n/Z, n]; in double
-precision with tolerance 10^(−9) for the about 140 blocks with larger m_p
-at n = 10^5) and checks (4.2),
-(4.3), (4.8), the injective-block identities of (5b), and the dilation bound
-d_p ≤ 1/⌊m/F*_p⌋ with the least cover height F*_p (T3); it reports μ, W, σ
-and the number of non-injective primes in (n/Z, n] as readings.
+counted, not treated as errors (T1).
+
+At n ∈ {1500, 10^4, 10^5} (T3) it computes d_p on every block √n < p ≤ n
+by a min-cost dynamic program modulo p, with m = m_p. A block is processed
+in exact integers (units 1/L_m; 64-bit when rL_mH_m < 2^61, 128-bit
+otherwise) when L_m ≤ 2^126, L_mH_m < 2^124 and rL_mH_m < 2^125/(p + 1);
+each product and sum in computing L_m and L_mH_m is tested against its
+cap before it is formed, so no 128-bit overflow occurs. Otherwise the
+block is processed in double precision with tolerance 10^(−9); this
+happens for 0, 5 and 140 blocks per r at n = 1500, 10^4 and 10^5. A block
+whose scaled sum fits in 125 bits can still fall in the double branch
+(for example n = 10^5, p = 1259, r = 1, m = 79). Every block of (n/Z, n]
+is required to be exact, and is. On these blocks it checks (4.2), (4.3),
+(4.8), the mean rH_m/2 and the maximum rH_m on injective blocks (5b), on
+every exact injective block the third identity of (5b) (|S_p| = |V_r(m)|,
+and the sum and the sum of squares of d_p over S_p equal those over the
+distinct elements of V_r(m), as exact integers, so the two variances
+agree), and the dilation bound d_p ≤ 1/⌊m/F*_p⌋ with the least cover
+height F*_p. It reports μ, W, σ, the number of non-injective primes in
+(n/Z, n], and the mean of E_0(U) over uniform residue tuples U and the
+maximum of E_0, each divided by σ (Section 5.2), as readings.
 
 These finite checks test identities and edge cases. They do not test the
 asymptotic statement, any threshold "n large", or Theorem 2.6 at the
 heights it asserts (the covers used at small n are trivial or found by
-search). At n = 1500 the mass E_0 left out of D is of the same order as σ,
-so at computable n the edge of V_r(n) is visibly displaced from μ; this
-does not contradict assertion (b), which concerns n → ∞.
+search). They do not compute the edge profile of V_r(n) at
+n ∈ {1500, 10^4, 10^5}, and no statement about the position of that edge
+at these n is made; the readings of E_0 in Section 5.2 concern one
+statistic of E_0 only, and assertion (b) concerns n → ∞.

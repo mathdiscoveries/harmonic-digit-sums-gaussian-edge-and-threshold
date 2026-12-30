@@ -21,7 +21,7 @@ infinity, p and p′ denote primes, and r ≥ 1 is a fixed integer.
   p ≤ n. The set of locally admissible points is invariant under x → x+1.
   A *locally admissible fractional part* is a locally admissible point of
   [0,1); K is their number. (One has K = (L_n/rad(L_n))∏_{p≤n}|S_p|.)
-- For p > √n (so Q_p = p and m_p = ⌊n/p⌋) and s ∈ S_p, d_p(s) is the
+- For √n < p ≤ n (so Q_p = p and m_p = ⌊n/p⌋) and s ∈ S_p, d_p(s) is the
   minimum of the real number ∑_{j≤m_p} a_j/j over integer vectors
   (a_j)_{j≤m_p} with 0 ≤ a_j ≤ r and ∑_{j≤m_p} a_j/j ≡ s (mod p).
 - (U_p)_{√n<p≤n} are independent random variables, U_p uniform on S_p, and
@@ -32,12 +32,15 @@ infinity, p and p′ denote primes, and r ≥ 1 is a fixed integer.
 - Asymptotic notation refers to n → ∞ with r, z, c fixed: O_r(f) is a
   quantity bounded in absolute value by a constant depending only on r
   times f; o(1) tends to 0; u^(3/2+o(1)) means u^(3/2+ε_n) with ε_n → 0.
-- For an interval I, "the proportion of locally admissible points in I
-  belonging to V_r(n)" is the number of locally admissible points of I that
-  lie in V_r(n) divided by the number of locally admissible points of I.
+- For an interval I that contains at least one and only finitely many
+  locally admissible points, "the proportion of locally admissible points in
+  I belonging to V_r(n)" is the number of locally admissible points of I that
+  lie in V_r(n) divided by the number of locally admissible points of I. In
+  (b) this holds for I_n for all large n, and the limit refers to these n.
 - The signed harmonic sumset is {∑_{k≤n} ε_k/k : ε_k ∈ {−1,0,1}}, which
-  equals V_2(n) − H_n; a point y of it is called locally admissible when
-  y + H_n is locally admissible for r = 2.
+  equals V_2(n) − H_n; a rational y, whether or not it lies in the signed
+  harmonic sumset, is called locally admissible when y + H_n is locally
+  admissible for r = 2.
 
 ## Quantifiers, spelled out
 
