@@ -1,13 +1,11 @@
 # Harmonic sums with digits 0..r: a Gaussian edge, a sharp threshold, and a count
 
-> This package omits the external script described here.
-
 This document proves the statement of Section 0.1 in full. Two classical
 results are cited without proof: the prime number theorem with a remainder
 term, and the Lindeberg–Feller central limit theorem (Section 1). Every
 other lemma is stated and proved here.
 
-The companion external script recomputes finite identities and finite
+The companion program `verify.py` recomputes finite identities and finite
 cases that illustrate the steps below (Section 6.3). The proof does not
 rely on any computation.
 
@@ -1071,7 +1069,7 @@ statement could equally be made with D + E_0, and nothing in (a)–(e)
 changes. E_0 is not of one size at all points: s_p(0) = 0 and d_p(0) = 0,
 so E_0(0) = 0 for every n. For a residue tuple U = (U_p)_{p≤√n} with
 independent U_p uniform on S_p, put E_0(U) = ∑_{p≤√n} d_p(U_p)/Q_p, and let
-σ be as in the statement at the same n. The external script (Section 6.3) computes
+σ be as in the statement at the same n. verify.py (Section 6.3) computes
 E E_0(U)/σ ≈ 0.724, 0.576, 0.516 at n = 1500, ≈ 0.758, 0.622, 0.546 at
 n = 10^4 and ≈ 0.663, 0.584, 0.519 at n = 10^5, for r = 1, 2, 3, and
 max E_0/σ between 1.01 and 1.56 at these n. These are values of this one
@@ -1133,11 +1131,11 @@ uniform as c → r/2. (7d) depends on r only.
   L²/(2l) + O(L³/l²), would be inconclusive there.
   It is an asymptotic fact with a non-explicit threshold n_1. At n = 2000
   it fails for the trivial covers F_p = p − 1 (w(G) ≈ 3.64 < H_n/2 ≈ 4.09)
-  and holds for the least covers (w(G) ≈ 4.19); see the external script, check T1.
+  and holds for the least covers (w(G) ≈ 4.19); see verify.py, check T1.
 
-### 6.3 Finite checks (the external script)
+### 6.3 Finite checks (verify.py)
 
-The external script recomputes the following. Its checks run serially, one after
+`verify.py` recomputes the following. Its checks run serially, one after
 another, in one Python worker process, which the parent process starts
 through a process pool of size 1; for T3 the worker compiles the block
 program with a C++ compiler in a subprocess and runs it as a separate

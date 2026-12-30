@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "A Gaussian edge and sharp coverage for harmonic sums with bounded digits"
+  name: "Harmonic digit sums: Gaussian edge and threshold"
   description: "Fix an integer r≥1. Let V_r(n) consist of sums ∑_{k=1}^n a_k/k with digits in {0,…,r}. Locally admissible points on the grid of step 1/L_n, L_n=lcm(1,…,n), pass the congruence tests at all primes p≤n. Let K count them in [0,1). With l=log n, u=log l and E=(u²/2+u log u)/l, the forced prime cost has mean μ=(r/2)E+O_r(u log log u/l), maximum W=rE+O_r(u log log u/l) and standard deviation σ=n^(-1/2)u^(3/2+o(1)). For fixed real z and windows centred at μ+zσ with lengths h satisfying h/σ→0 and hL_n/rad(L_n)→∞, the proportion of admissible points attained tends to Φ(z). For fixed real c>0, every admissible point of [cu²/l,rH_n−cu²/l] is attained for all large n exactly when c>r/2. Also |V_r(n)|/K=rH_n−2μ+O_r(u^(5/4)/√n). Translating V_2(n) by −H_n gives sums with digits in {−1,0,1}. Lean proves 9 of 9 compared statements without external hypotheses. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["11B75", "11D68", "11N37", "60F05"]
 
 sources:
-  - title: "A Gaussian edge and sharp coverage for harmonic sums with bounded digits"
+  - title: "Harmonic digit sums: Gaussian edge and threshold"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25616476"
@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25616476"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion archive corresponds to sources/target.md and sources/proof.md in this package. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold."
+    note: "The companion archive corresponds to sources/target.md and sources/proof.md in this package. The program verify.py at the package root reproduces the finite checks of Section 6.3 of that proof. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold."
   - title: "Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations"
     authors:
       - "Pengcheng Chen"
@@ -150,7 +150,7 @@ sources:
     location: Hexagon 2611.01295v1 (2026), Theorem 1.1
     relationship: background
     author_endorsement: not-contacted
-    note: The linked paper is by Pengcheng Chen and Meihong Ai. It concerns independent labels with a protected reservoir.
+    note: The note on entry C7 at the end of sources/litsearch.md credits both authors, Pengcheng Chen and Meihong Ai. It concerns independent labels with a protected reservoir.
   - title: Arithmetic concentration and random matrix structure of reciprocal subset sums
     authors:
     - P. Chen

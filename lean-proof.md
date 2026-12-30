@@ -14,8 +14,10 @@ All theorems are in the namespace `HarmonicDigitSumsGaussianEdgeAndThreshold` (t
    Mathlib (`Chebyshev.theta_ge`, `Chebyshev.theta_le_log4_mul_x`, `Chebyshev.pi_le_log4_mul_div`,
    `Chebyshev.psi_le_const_mul_self`, `Chebyshev.psi_eq_log_lcmUpto`,
    `Chebyshev.two_pow_le_mul_lcmUpto`) and Mertens' first estimate, which it proves
-   (`AP_sub_log_abs_le` in `Mertens`). Every consequence (P1)–(P6) is replaced by a statement with
-   absolute constants in place of `1 + o(1)`; the rows below say which.
+   (`AP_sub_log_abs_le` in `Mertens`). The table below compares (P1)–(P6) separately.
+   It records the exact lcm identity in (P1), the wider prime interval in (P2),
+   the Mertens and reciprocal bounds in (P3)–(P4), the constant in the finite
+   square tail bound in (P5) and the elementary counts used for (P6).
 2. **No Lindeberg–Feller theorem.** Section 1.2 cites (LF). Lean proves the only case used, a
    central limit theorem for centred, bounded, uniformly small summands on a finite product of
    finite sets (`clt_box` in `CLT`), through characteristic functions and Lévy's continuity theorem
@@ -121,7 +123,7 @@ proposition itself does not record it.
 | (1d) the residues depend only on `b mod rad(L_n)`; Chinese remainder theorem | `sres_emod`, `fullTuple_injOn`, `image_fullTuple` (`ClassesA`) | proved: a bijection from `[0, rad(L_n))` onto the residue vectors |
 | (1d) the admissible set is a disjoint union of classes | `sum_good`, `ncard_eq_sum_classes` (`ClassesA`, `ClassesB`) | proved |
 | (1d) `1/δ ∈ ℤ`; each class has `1/δ` points in `[0, 1)`; `K = |𝒯|/δ` | `class_count_exact`, `K_eq` (`ClassesB`, `ClassesC`) | proved: `K = N_small·|𝒯|·L_n/rad(L_n)`, where `N_small = ∏_{p ≤ √n}|S_p|` because Lean's tuples `𝒯` run over the primes `p > √n` only |
-| (1d) `δ < 4/n` | `delta_le` (`ClassesC`) | proved: `δ ≤ 4/n` for `n ≥ 1` |
+| (1d) `δ < 4/n` | `delta_le` (`ClassesC`) | **replaced.** The exported bound is `δ ≤ 4/n` for `n ≥ 1`, which suffices for the window and count estimates. |
 | (4.5) | `class_count_le`, `le_class_count` (`ClassesB`); summed over classes in `count_window`, `count_sum` (`ClassesC`) | proved |
 | (1d) `D` is constant on classes, `D(t) = X(t)` | `X_largeTuple`, `largeTuple_mem_TF` (`ClassesC`) | proved |
 | (1d) `U` uniform on `𝒯` has independent uniform coordinates; `μ = E D(U)`, `σ² = Var D(U)` | definitions of `Tuples`, `mu`, `sigma` (`Challenge.lean`); `mu_eq_sum`, `sigma_sq_eq_sum` (`Product`) | proved: `μ = ∑_p E d_p(U_p)/p` and `σ² = ∑_p Var(d_p(U_p)/p)` |
@@ -256,7 +258,7 @@ All in `Remarks` (namespace `HarmonicDigitSumsGaussianEdgeAndThreshold.Remarks`)
 | 5.2 `0 ≤ E_0(x)` | `d_nonneg'`, `E0_nonneg` | proved |
 | 5.2 `E_0(x) ≤ η` for `n` large, uniformly in `x`: the prime 2, the non-exceptional odd primes (dilation), the exceptional ones (the cost of (3c)) | `d_div_Q2_le`, `levelCost_nonneg`, `levelCost_top_le`, `d_div_Qp_le_cost`, `E0_le_cost`, `E0_le_at`, `E0_le` | **replaced:** Lean proves `0 ≤ E_0 ≤ C′ u (log u)^12/√n` for all large `n` and every numerator `b`, with `C′ = 4(16 C_π C + 3) + 2r`; this is the order of `η` (whose constant is `16 C_π C + 3`) rather than `η` itself, and the remark uses it only to say that `E_0` is negligible |
 | 5.2 `E_0(0) = 0` for every `n`, as `s_p(0) = 0` and `d_p(0) = 0` | `d_zero`, `E0_zero` (`EdgeWindow`) | proved |
-| 5.2 "nothing in (a)–(e) changes"; the values of `E E_0(U)/σ` and `max E_0/σ` that reported external computations (not included in this standalone package) computes at three `n` | — | commentary and finite computations; no claim of the theorem |
+| 5.2 "nothing in (a)–(e) changes"; the values of `E E_0(U)/σ` and `max E_0/σ` that `verify.py` computes at three `n` | — | commentary and finite computations; no claim of the theorem |
 
 ## Section 6. Dependencies and checks
 

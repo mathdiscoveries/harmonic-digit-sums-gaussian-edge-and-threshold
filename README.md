@@ -1,4 +1,4 @@
-# A Gaussian edge and sharp coverage for harmonic sums with bounded digits (Lean 4)
+# Harmonic digit sums: Gaussian edge and threshold (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
@@ -106,6 +106,8 @@ The comparator lists nine theorems and no separate definitions.
 The companion [paper and archive](https://mathdiscoveries.org/results/harmonic-digit-sums-gaussian-edge-and-threshold)
 correspond to the first source in `formalization.yaml`. The package includes the
 [statement](sources/target.md) and [written proof](sources/proof.md).
+The program [verify.py](verify.py) reproduces the finite checks of Section 6.3
+of that proof. It requires Python 3.9 or later, NumPy, SymPy and a C++17 compiler.
 
 - **M. N. Bleicher and P. Erdős (1975)**, [The number of distinct subsums of $\sum_{i=1}^N 1/i$](https://doi.org/10.1090/S0025-5718-1975-0366795-4). Abstract. Lower bounds for distinct binary sums.
 - **S. D. Kominers and J. Neu (2026)**, [Distinct reciprocal subset sums](https://github.com/joachimneu/distinct-reciprocal-subset-sums). See Proposition 3.1, `LargePrimeDecomposition.lean` and `CollisionLower.lean` (entry C11 in [the search log](sources/litsearch.md)). Binary decomposition and congruence collisions.
@@ -114,7 +116,7 @@ correspond to the first source in `formalization.yaml`. The package includes the
 - **P. Chen (2026)**, [Rényi entropies of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01227v1). Theorem 1.3 and Section 6. Exceptional primes for injectivity.
 - **P. Chen (2026)**, [Recursive entropy and optimal modular coverage of harmonic subset sums](https://hexagonmath.org/pdf/2611.01291v1). Theorem 1.6. Cost for prescribed residues. For r = 1, Theorem 1.6 estimates the cost of the full-block residue `H_(m_p)` mod p at the primes p > √N, which gives a lower bound on W. `lower_at` in `BoundsLower.lean` (Step 6a of the written proof) takes this construction at every r ≥ 1, the tuple σ_p = r·`H_(m_p)` mod p at every large prime, bounds its cost from below on the injective primes and applies `X_le_W`; this gives the lower half of `W_asymptotic`.
 - **P. Chen (2026)**, [Prime-power capacity, optimal approximation and critical height obstructions for Egyptian fractions](https://hexagonmath.org/pdf/2611.01293v1). Theorem 1.1. Prime-square correction for integer extrema.
-- **Pengcheng Chen and Meihong Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir.
+- **Pengcheng Chen and Meihong Ai (2026)**, [Robust multivariate local limit theorems for reciprocal subset sums](https://hexagonmath.org/pdf/2611.01295v1). Theorem 1.1. Independent labels with a protected reservoir. The note on entry C7 at the end of [the search log](sources/litsearch.md) credits both authors.
 - **P. Chen (2026)**, [Arithmetic concentration and random matrix structure of reciprocal subset sums](https://hexagonmath.org/pdf/2611.01300v2). Theorem 4.1. Gaussian projections conditional on modular labels.
 - **Pengcheng Chen (2026)**, [Sharp two-term capacity asymptotics for Egyptian fractions via rational grid representations](https://hexagonmath.org/abs/2611.01225v1). Entry C3 in [the search log](sources/litsearch.md) links to the [PDF of this version](https://hexagonmath.org/pdf/2611.01225v1). The proof of Theorem 2.6 follows Chen’s method to reprove the short modular cover of Theorem 1.3. Theorem 1.1 and Proposition 6.2 concern integer targets and serve only as background.
 - **Ark Deliev and AI systems**, *"A local-to-global criterion for reciprocal subset sums, with exact Erdős 311 minima through 200"* (`https://isitsolved.com/journal/2612.00596/a-local-to-global-criterion-for-reciprocal-subset-sums-with`) — For binary digits its Theorem 3 gives the prime tests of local admissibility and the class count K. Step 1 of the written proof proves these again by its own argument for digits 0..r, and Necessity.lean and ClassesC.lean (locallyAdmissible_of_mem_V, K_eq) prove them in Lean. For r = 1, local admissibility decides membership away from the ends, with an unspecified constant at distance of order u²/l. `threshold` contains this case and determines the constant for every r ≥ 1: for fixed c > 0, all admissible points at distance at least cu²/l from the ends are attained for all large n exactly when c > r/2.
