@@ -1,4 +1,4 @@
-# A Gaussian lower edge and a sharp coverage threshold for harmonic sums with digits 0..r, r ≥ 1 (Lean 4)
+# A Gaussian edge and sharp coverage for harmonic sums with bounded digits (Lean 4)
 
 > **Disclosure:** Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
