@@ -27,7 +27,7 @@ open scoped Classical
 
 /-! ## Small quantities -/
 
-/-- `E → 0`: `E ≤ (3/2) u² / l` once `log u ≤ u`. -/
+/-- `E` tends to zero. For large `n` we have `0 ≤ log u ≤ u` and `E ≤ (3/2) u² / l`. -/
 theorem tendsto_E : Tendsto E atTop (𝓝 0) := by
   refine squeeze_zero' ?_ ?_ (by simpa using (tendsto_pow_u_div_l 2).const_mul (3 / 2 : ℝ))
   · filter_upwards [eventually_scales] with n hsc
@@ -39,7 +39,8 @@ theorem tendsto_E : Tendsto E atTop (𝓝 0) := by
     rw [mul_div_assoc', div_le_div_iff_of_pos_right (by linarith)]
     nlinarith
 
-/-- `errU = u · log log u / l → 0`: `errU ≤ u² / l`. -/
+/-- For all sufficiently large `n`, `0 ≤ errU ≤ u² / l`, so `errU = u · log log u / l` tends to
+zero. -/
 theorem tendsto_errU : Tendsto errU atTop (𝓝 0) := by
   refine squeeze_zero' ?_ ?_ (tendsto_pow_u_div_l 2)
   · filter_upwards [eventually_scales] with n hsc
@@ -50,7 +51,8 @@ theorem tendsto_errU : Tendsto errU atTop (𝓝 0) := by
     rw [errU, div_le_div_iff_of_pos_right (by linarith)]
     nlinarith
 
-/-- The completion slack `η = C · u · (log u)^12 / √n → 0`: it is at most `C · l^13 / √n`. -/
+/-- For `C ≥ 0` and all sufficiently large `n` the completion slack `η = C · u · (log u)^12 / √n` is
+at most `C · l^13 / √n`, hence tends to zero. -/
 theorem tendsto_eta (C : ℝ) (hC : 0 ≤ C) :
     Tendsto (fun n : ℕ => C * u n * Real.log (u n) ^ 12 / Real.sqrt n) atTop (𝓝 0) := by
   refine squeeze_zero' ?_ ?_ (by simpa using (tendsto_pow_l_div_sqrt 13).const_mul C)

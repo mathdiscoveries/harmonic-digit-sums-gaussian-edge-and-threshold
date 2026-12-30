@@ -31,16 +31,21 @@ What is checked (exact integer/rational arithmetic unless said otherwise)
   T1  the completion algorithm of Proposition 4.1 (Step 3 of proof.md),
       level by level, with trivial covers (F_p = p - 1) and with searched
       covers, for n in {150, 600, 2000}, r in {1, 2, 3}, on 500 random
-      admissible x in [rH_n/4, rH_n/2] each: digits <= r, disjoint index
-      sets, the denominator invariant before every level, h = s_p(x) at
-      every exceptional level, output sum = x; realized costs against the
-      bounds, and w(G) against H_n/2.
+      admissible x in [rH_n/4, rH_n/2] each.  For each of the 500 samples:
+      disjoint index sets and the denominator invariant at every level
+      reached, and h = s_p(x) at every exceptional level reached.  Samples
+      whose greedy step is exhausted reach no level; they are counted, and
+      samples with insufficient slack are counted separately.  On
+      completed outputs only: digits <= r and output sum = x.  Readings:
+      realized costs against the bounds, and w(G) against H_n/2.
   T3  block data at n in {1500, 10^4, 10^5}, r in {1, 2, 3}: d_p by a
       min-cost dynamic program mod p on every block sqrt n < p <= n.
       Costs are exact integers (units 1/L_m, m = m_p) when L_m <= 2^126,
       L_m H_m < 2^124 and r L_m H_m < 2^125/(p+1) (int64 when
-      r L_m H_m < 2^61), every product and sum being tested against its
-      cap before it is formed; otherwise the block runs in double
+      r L_m H_m < 2^61).  The cap is tested before each lcm
+      multiplication and before each addition to L_m H_m; r L_m H_m is
+      then formed, which is safe for r <= 3, and selects the precision.
+      If a condition fails, the block runs in double
       precision with tolerance 1e-9 (0, 5 and 140 blocks per r at
       n = 1500, 10^4, 10^5).  Every block of (n/Z, n] must be exact.
       Checked: the pairing inequality, the symmetry of S_p,
@@ -167,7 +172,11 @@ def block_dict(p, m, r):
 
 
 def block_np(p, m, r):
-    """Exact block table with numpy (int64, or Python ints if too long).
+    """Exact block table with numpy for the T1 and M2 inputs (int64, or
+    Python ints in an object array if too long).
+
+    The object array requires all scaled costs to be below 2**400, and the
+    choice array requires digits that fit in int8.
 
     Returns (cost, choices, Lm): cost[s] = least real sum * Lm with residue
     s (INF if s is not reached), choices[j-1][s] = digit of j in one
@@ -504,8 +513,8 @@ def run_P6():
         'P6 Lemma 2.4 step with searched covers, y=3000', ok and trials ==
         25, '%d targets; J=%d (least J with t_q Psi(s) < q above J); '
         'invariant, s !| t_q, q t_q >= min(q^1.5, y), P*(d)=q, d | K_y, '
-        'grid part d <= 3 y Psi(y) = %d, exact sum and residue; total '
-        'subtracted <= %.4f' %
+        'grid part d <= 3 y Psi(y) = %d, exact sum and residue; maximum '
+        'total subtracted approximately %.4f' %
         (trials, J, 3 * y * Psi[prims[-1]], float(total_max)))
 
 

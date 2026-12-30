@@ -1165,11 +1165,12 @@ for n ∈ {6, 10, 12, 13} at each r, and does not list or identify the absent
 points themselves. It
 runs the completion of Step 3 level by level (trivial covers F_p = p − 1
 and searched covers) at n ∈ {150, 600, 2000}, r ∈ {1, 2, 3}, on 500 random
-admissible x ∈ [rH_n/4, rH_n/2] each, checking digits ≤ r, disjoint index
-sets, the denominator invariant before every level, h = s_p(x) at every
-exceptional level and the final sum; samples where the realized cost or
-the greedy step exceeds the available slack (possible at these n) are
-counted, not treated as errors (T1).
+admissible x ∈ [rH_n/4, rH_n/2] each, checking disjoint index sets and the
+denominator invariant at every level reached, h = s_p(x) at every
+exceptional level reached, and, on completed outputs only, digits ≤ r and
+the final sum; samples with an exhausted greedy step and samples with
+insufficient slack (both possible at these n) are counted separately, not
+treated as errors (T1).
 
 At n ∈ {1500, 10^4, 10^5} (T3) it computes d_p on every block √n < p ≤ n
 by a min-cost dynamic program modulo p, with m = m_p. A block is processed

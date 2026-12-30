@@ -275,7 +275,7 @@ theorem eventually_sigma_pos {r : ℕ} {c : ℝ} (hc : 0 < c)
   refine lt_of_le_of_ne (sigma_nonneg r n) fun h => ?_
   rw [← h] at h2; norm_num at h2; linarith
 
-/-- `u³ (log u)^12 ≤ l^15` once `log u ≤ u ≤ l`. -/
+/-- If `1 ≤ log u ≤ u ≤ l`, then `u³ (log u)^12 ≤ l^15`. -/
 theorem pow15_le {n : ℕ} (hlvu : lv n ≤ u n) (hlv1 : 1 ≤ lv n) (hul : u n ≤ l n) :
     u n ^ 3 * lv n ^ 12 ≤ l n ^ 15 := by
   calc u n ^ 3 * lv n ^ 12 ≤ l n ^ 3 * l n ^ 12 :=

@@ -62,6 +62,71 @@
       "identifier": "10.1112/S0025579300007828",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01225v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://isitsolved.com/files/d353af4b5c2cc2e6d8454ff3bc5aa7fdfab02d73b0a076674c9e30c32d1710c5/iis-2612-00597.pdf",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://isitsolved.com/files/bcf275d927a2124c6f727ffb565b4b9abe81a5aa6d8b846d6f9a3d72c75430c3/iis-2612-00600.pdf",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1906.11986",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2509.10030",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.26622",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/joachimneu/distinct-reciprocal-subset-sums",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01130v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01227v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01291v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01293v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01295v1",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2611.01300v2",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

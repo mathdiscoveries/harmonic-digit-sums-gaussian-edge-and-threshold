@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "e1bc6883d6998ab0db6d0e01598d77cebcda6f6d8956b93a4f1cb51763a77fea",
+      "source_lines": 63,
+      "reader_sha256": "fb5c6d11f1bf94229f6601a55b12620885710188a6b8b4ab91db145bf179913a",
+      "reader_lines": 133,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "CITATION.cff",
       "source_sha256": "3798dccb0822a4e55c1d23b16f9a651ee84a12b499283792328fac5fda0883bb",
       "source_lines": 10,
@@ -12,12 +20,12 @@
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/Basic.lean",
-      "source_sha256": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
-      "source_lines": 285,
-      "reader_sha256": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
-      "reader_lines": 285,
+      "source_sha256": "0a363f5b0b0a781c4f135814d4a414ee9a29ef16d49044a34dd1c05b2cbce1dd",
+      "source_lines": 287,
+      "reader_sha256": "0a363f5b0b0a781c4f135814d4a414ee9a29ef16d49044a34dd1c05b2cbce1dd",
+      "reader_lines": 287,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "441a167443ecf2e136f63e02e47bac22f415b76ca5552a67e1f7949e8da83fd7",
+      "dossier_sha256": "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
       "dossier_code_sha256": "7996385dba37798dfcb2703045cff1c898bd04184b24cf42075dd3f8cd21ee1c",
       "dossier_doc_slots": [
         [
@@ -95,6 +103,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "0591779c81847a3b9b6f9818de15bf7471add52a561e0ab170b1d66b9e4a6398",
+        "441a167443ecf2e136f63e02e47bac22f415b76ca5552a67e1f7949e8da83fd7"
       ]
     },
     {
@@ -924,12 +936,12 @@
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeGauss.lean",
-      "source_sha256": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
+      "source_sha256": "b311839a0870f55080103a4bb6f31ea66a1051dbcf15214cf481da89ca486852",
       "source_lines": 621,
-      "reader_sha256": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
+      "reader_sha256": "b311839a0870f55080103a4bb6f31ea66a1051dbcf15214cf481da89ca486852",
       "reader_lines": 621,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "cd6a0f52fe0458b3365b509d5040dfc2cd4476d1e18383666e324b7f0b16a50c",
+      "dossier_sha256": "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
       "dossier_code_sha256": "300844dd76594cdae76f6c467811f95b2b6017ceed3796cc5f8f8effe10a4771",
       "dossier_doc_slots": [
         [
@@ -1119,6 +1131,102 @@
         ],
         [
           483,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "dossier_sha256s": [
+        "a36d15bfbc60078e22507c23d15ede7619ce3d0f4523e4ab53434be6bbe4750d",
+        "cd6a0f52fe0458b3365b509d5040dfc2cd4476d1e18383666e324b7f0b16a50c"
+      ]
+    },
+    {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/EdgeSigma.lean",
+      "source_sha256": "9093dd950965ecae911cade710cb1df602017cb9c0377c0fe15455ffdc26f68c",
+      "source_lines": 380,
+      "reader_sha256": "9093dd950965ecae911cade710cb1df602017cb9c0377c0fe15455ffdc26f68c",
+      "reader_lines": 380,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "914754ad947781aeeb7c10dbb9f4c7a9b363e5271f1715c4f59b86ee49b272e0",
+      "dossier_code_sha256": "b4bb0ed56af2155ba458c4fe05b3173ff53d8957b8b8f3c82ef52b57fee32dfa",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "mod_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
           false,
           "decl_doc"
         ]
@@ -1329,16 +1437,16 @@
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/fidelity.json",
       "source_sha256": "4d59203fc359d9a2da2e4a9e07b05f84041564f0d04655fb318c73d0dcc2de25",
       "source_lines": 396,
-      "reader_sha256": "61a5f949baef9caa86408e9fd7fe6e265504f13e3b9e887d0ff824cc3573aee4",
-      "reader_lines": 369,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "8acbf63e4e8f5e7bbeb9b00de5fb67eff89522249c57d6e16b5d34b11c3bce8b",
+      "reader_lines": 370,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json",
-      "source_sha256": "806436c26bfe1b6ebf9fdd5e6cdf13d8735a1da5e7e5cbff90c79d65a72d63b3",
-      "source_lines": 7389,
-      "reader_sha256": "4bdd1559bba1c787e19693ac2d421c9d8b3c16a0cc30b226330066b42fa14972",
-      "reader_lines": 6996,
+      "source_sha256": "95ffbacfe39b2efc26b5be4cca40717cfc0166a2553d6de3a93a15883827dcd4",
+      "source_lines": 7406,
+      "reader_sha256": "a2ba5d4ffe8822f78ceff0a3479c14c1d553e9c6bd1c813d885646f0b2b0df0c",
+      "reader_lines": 6997,
       "summary": "standalone reader metadata export"
     },
     {

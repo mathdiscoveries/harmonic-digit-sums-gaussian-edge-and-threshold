@@ -95,7 +95,8 @@ theorem mp_eq_div (hp : p.Prime) (hpn : p ≤ n) (hn : n < p ^ 2) : mp n p = n /
 theorem dvd_lcmUpto {k : ℕ} (hk : k ∈ Icc 1 n) : k ∣ Nat.lcmUpto n :=
   Finset.dvd_lcm (s := Icc 1 n) (f := id) hk
 
-/-- If `p^a` divides `k ≤ n` then `a ≤ log_p n`; used for the residue formula. -/
+/-- For `1 ≤ k ≤ n` and `p` prime, if `p^a` divides `k` then `a ≤ Nat.log p n`; used for the
+residue formula. -/
 theorem factorization_le_log {k : ℕ} (hp : p.Prime) (hk : k ∈ Icc 1 n) :
     k.factorization p ≤ Nat.log p n := by
   rw [← factorization_lcmUpto' hp]
@@ -118,7 +119,8 @@ theorem prime_dvd_lcm_div {k : ℕ} (hp : p.Prime) (hk : k ∈ Icc 1 n) (hQ : ¬
   simp only [Finsupp.coe_tsub, Pi.sub_apply, factorization_lcmUpto' hp]
   omega
 
-/-- Step 1a: for `k = Q_p · j ≤ n`, `L_n / k = c_p / j` and `j ∣ c_p`. -/
+/-- Step 1a. For `p` prime, `1 ≤ j ≤ m_p` and `k = Q_p · j` we have `j ∣ c_p` (this lemma) and
+`L_n / k = c_p / j` (`lcm_div_Qp_mul`). -/
 theorem dvd_cp {j : ℕ} (hp : p.Prime) (hj : j ∈ Icc 1 (mp n p)) : j ∣ cp n p := by
   have hjn : Qp n p * j ∈ Icc 1 n := by
     simp only [mem_Icc] at hj ⊢
