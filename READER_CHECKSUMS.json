@@ -1605,7 +1605,7 @@
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json",
-      "source_sha256": "fcebd77ced8143b0336598ee9df3e2daae905723d356f04d6f35f7cffc9d8a84",
+      "source_sha256": "8c8bee9da8757a21a865b29d89bdb3f20279c366394e59c64ea8dab7ec403811",
       "source_lines": 7405,
       "reader_sha256": "e66745951e0f45b5013a38071dbc99527da6256c12d90d519e1f191f4abab836",
       "reader_lines": 6997,
