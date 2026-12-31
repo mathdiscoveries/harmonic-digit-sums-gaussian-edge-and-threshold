@@ -12,8 +12,9 @@ public import HarmonicDigitSumsGaussianEdgeAndThreshold.BoundsLocal
 /-!
 # Side claims of the written proof
 
-No compared theorem uses these results; they are proved so that every claim of the written
-proof has a Lean counterpart.
+No compared theorem uses these results; they formalize the side claims of Step 1d, Section 0.3,
+and Remark 5.2 of the written proof (see lean-proof.md for which steps are proved verbatim and
+which are replaced).
 
 * Step 1d and Section 0.3: the locally admissible set is invariant under `x ↦ x + 1`
   (`locallyAdmissible_add_one_iff`, and under every integer shift), so `K` is the number of

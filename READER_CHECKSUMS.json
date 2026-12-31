@@ -1434,18 +1434,180 @@
       ]
     },
     {
+      "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/Remarks.lean",
+      "source_sha256": "680cb733162c8238a5e854857256ab022bfb6e3a095bf88400dcff56b8a800db",
+      "source_lines": 525,
+      "reader_sha256": "680cb733162c8238a5e854857256ab022bfb6e3a095bf88400dcff56b8a800db",
+      "reader_lines": 525,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6338faa4294105067259b66a4d8624ddf35f4c4470a987e743ad00f879102013",
+      "dossier_code_sha256": "68b685b943a8bb0a28f831eaa20a3583ed2253cc365cdc36b0ea1c77b18f7485",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          290,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/fidelity.json",
       "source_sha256": "4d59203fc359d9a2da2e4a9e07b05f84041564f0d04655fb318c73d0dcc2de25",
       "source_lines": 396,
-      "reader_sha256": "8acbf63e4e8f5e7bbeb9b00de5fb67eff89522249c57d6e16b5d34b11c3bce8b",
+      "reader_sha256": "85d09e256338a5ab6edda539dd79784ee60b68056a6693d273b16b5ece3123aa",
       "reader_lines": 370,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "HarmonicDigitSumsGaussianEdgeAndThreshold/receipt.json",
-      "source_sha256": "95ffbacfe39b2efc26b5be4cca40717cfc0166a2553d6de3a93a15883827dcd4",
-      "source_lines": 7406,
-      "reader_sha256": "a2ba5d4ffe8822f78ceff0a3479c14c1d553e9c6bd1c813d885646f0b2b0df0c",
+      "source_sha256": "fcebd77ced8143b0336598ee9df3e2daae905723d356f04d6f35f7cffc9d8a84",
+      "source_lines": 7405,
+      "reader_sha256": "e66745951e0f45b5013a38071dbc99527da6256c12d90d519e1f191f4abab836",
       "reader_lines": 6997,
       "summary": "standalone reader metadata export"
     },
